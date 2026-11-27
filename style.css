@@ -7,7 +7,7 @@ html {
 }
 
 body {
-  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   max-width: 900px;
   margin: 0 auto;
   padding: 20px;
@@ -858,5 +858,89 @@ body {
   .mini-list li {
     font-size: 0.85rem;
     padding: 6px 0;
+  }
+}
+
+h1, h2, h3 {
+  font-family: "Barlow Condensed", "Inter", sans-serif;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* Numbers line up in columns instead of jumping around */
+td, .rank-stat {
+  font-variant-numeric: tabular-nums;
+}
+
+.hub-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);   /* removes the green bar */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hub-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 255, 133, 0.6);
+  box-shadow: 0 12px 32px rgba(0, 255, 133, 0.12);
+}
+
+.hub-card:active {
+  transform: translateY(0) scale(0.99);   /* feels pressed on a phone */
+}
+
+/* Table: mark the top 4 with a green edge, like the real Premier League graphic */
+.league tbody tr:nth-child(-n+4) td:first-child {
+  box-shadow: inset 3px 0 0 #00ff85;
+}
+
+/* Cards rise in one after another when the dashboard opens */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.hub-card {
+  animation: rise 0.5s ease both;
+}
+.hub-grid > .hub-card:nth-child(1) { animation-delay: 0.05s; }
+.hub-grid > .hub-card:nth-child(2) { animation-delay: 0.12s; }
+.hub-grid > .hub-card:nth-child(3) { animation-delay: 0.19s; }
+.hub-grid > .hub-card:nth-child(4) { animation-delay: 0.26s; }
+.hub-grid > .hub-card:nth-child(5) { animation-delay: 0.33s; }
+.hub-grid > .hub-card:nth-child(6) { animation-delay: 0.40s; }
+.hub-grid > .hub-card:nth-child(7) { animation-delay: 0.47s; }
+
+/* Switching between Home and a section: quick fade and slide */
+@keyframes viewIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+.view:not([hidden]) {
+  animation: viewIn 0.25s ease;
+}
+
+/* Shimmering placeholder while the previews load */
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to   { background-position: -200% 0; }
+}
+.mini-list:empty::before,
+.mini-clip:empty::before {
+  content: "";
+  display: block;
+  height: 5em;
+  border-radius: 8px;
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.12) 50%, rgba(255,255,255,0.04) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+/* Respect people who turn animations off in their phone settings */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
   }
 }
