@@ -914,3 +914,25 @@ body {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+/* ---------- Transfer rumours: phone layout ---------- */
+@media (max-width: 699px) {
+  /* full-width on phones, like League Table and Latest News */
+  .hub-card[data-open="transfers"] { grid-column: span 2; }
+}
+
+/* photo beside the name (beats the generic list-item styles) */
+.mini-list li.transfer,
+.transfer-list li.transfer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 12px;
+}
+.transfer img.player-photo {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
