@@ -1,38 +1,70 @@
 {
-  "updated": "2026-11-28T13:58:58.724Z",
-  "lastChange": "2026-11-28T13:58:56.959Z",
-  "summary": "Nottingham climbed three places to 14th after a 3-2 home win over Chelsea. Coventry City, Fulham, and Ipswich Town each dropped one position to 15th, 16th, and 17th respectively.",
+  "updated": "2026-11-28T19:16:04.615Z",
+  "lastChange": "2026-11-28T19:16:01.734Z",
+  "summary": "Brentford climbed one spot to 5th after a 4-0 win at Manchester United. Leeds United moved up to 6th with a 3-0 home win over Coventry City. Bournemouth dropped to 7th, Aston Villa rose to 11th, and Hull City fell to 12th. Ipswich Town advanced to 15th, while Coventry City slipped to 16th following their loss to Leeds United. Fulham moved down to 17th.",
   "items": [
-    "Nottingham moved from 17 to 14 (Beat Chelsea 3-2 at home)",
-    "Coventry City moved from 14 to 15",
-    "Fulham moved from 15 to 16",
-    "Ipswich Town moved from 16 to 17"
+    "Brentford moved from 6 to 5 (Beat Man United 4-0 away)",
+    "Leeds United moved from 7 to 6 (Beat Coventry City 3-0 at home)",
+    "Bournemouth moved from 5 to 7",
+    "Aston Villa moved from 12 to 11",
+    "Hull City moved from 11 to 12",
+    "Ipswich Town moved from 17 to 15",
+    "Coventry City moved from 15 to 16 (Lost 0-3 to Leeds United away)",
+    "Fulham moved from 16 to 17"
   ],
   "moves": [
     {
-      "club": "Nottingham",
-      "crest": "https://crests.football-data.org/351.png",
-      "from": 17,
-      "to": 14,
-      "reason": "Beat Chelsea 3-2 at home"
+      "club": "Brentford",
+      "crest": "https://crests.football-data.org/402.png",
+      "from": 6,
+      "to": 5,
+      "reason": "Beat Man United 4-0 away"
     },
     {
-      "club": "Coventry City",
-      "crest": "https://crests.football-data.org/1076.png",
-      "from": 14,
-      "to": 15,
+      "club": "Leeds United",
+      "crest": "https://crests.football-data.org/341.png",
+      "from": 7,
+      "to": 6,
+      "reason": "Beat Coventry City 3-0 at home"
+    },
+    {
+      "club": "Bournemouth",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "from": 5,
+      "to": 7,
       "reason": null
     },
     {
-      "club": "Fulham",
-      "crest": "https://crests.football-data.org/63.png",
-      "from": 15,
-      "to": 16,
+      "club": "Aston Villa",
+      "crest": "https://crests.football-data.org/58.png",
+      "from": 12,
+      "to": 11,
+      "reason": null
+    },
+    {
+      "club": "Hull City",
+      "crest": "https://crests.football-data.org/322.png",
+      "from": 11,
+      "to": 12,
       "reason": null
     },
     {
       "club": "Ipswich Town",
       "crest": "https://crests.football-data.org/349.png",
+      "from": 17,
+      "to": 15,
+      "reason": null
+    },
+    {
+      "club": "Coventry City",
+      "crest": "https://crests.football-data.org/1076.png",
+      "from": 15,
+      "to": 16,
+      "reason": "Lost 0-3 to Leeds United away"
+    },
+    {
+      "club": "Fulham",
+      "crest": "https://crests.football-data.org/63.png",
       "from": 16,
       "to": 17,
       "reason": null

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T13:58:45.935Z",
+  "updated": "2026-11-28T19:15:46.179Z",
   "week": {
     "since": "2026-11-21",
     "leaders": [
@@ -24,32 +24,32 @@
         "goals": 2
       },
       {
-        "name": "Vitaly Janelt",
+        "name": "Sean Longstaff",
+        "team": "Leeds United",
+        "goals": 2
+      },
+      {
+        "name": "Callum Wilson",
+        "team": "Brentford",
+        "goals": 2
+      },
+      {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United",
+        "goals": 1
+      },
+      {
+        "name": "Kevin Schade",
         "team": "Brentford",
         "goals": 1
       },
       {
-        "name": "Víctor Muñoz",
-        "team": "Liverpool",
+        "name": "Emersonn",
+        "team": "Ipswich Town",
         "goals": 1
       },
       {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
-        "goals": 1
-      },
-      {
-        "name": "Dominik Szoboszlai",
-        "team": "Liverpool",
-        "goals": 1
-      },
-      {
-        "name": "Igor Jesus",
-        "team": "Nottingham",
-        "goals": 1
-      },
-      {
-        "name": "Fabio Carvalho",
+        "name": "Vitaly Janelt",
         "team": "Brentford",
         "goals": 1
       }
@@ -62,6 +62,11 @@
         "name": "Emanuel Emegha",
         "team": "Chelsea",
         "goals": 3
+      },
+      {
+        "name": "Dominic Calvert-Lewin",
+        "team": "Leeds United",
+        "goals": 2
       },
       {
         "name": "Keane Lewis-Potter",
@@ -84,28 +89,23 @@
         "goals": 2
       },
       {
+        "name": "Sean Longstaff",
+        "team": "Leeds United",
+        "goals": 2
+      },
+      {
+        "name": "Callum Wilson",
+        "team": "Brentford",
+        "goals": 2
+      },
+      {
         "name": "Evanilson",
         "team": "Bournemouth",
         "goals": 1
       },
       {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United",
-        "goals": 1
-      },
-      {
-        "name": "Vitaly Janelt",
+        "name": "Kevin Schade",
         "team": "Brentford",
-        "goals": 1
-      },
-      {
-        "name": "Víctor Muñoz",
-        "team": "Liverpool",
-        "goals": 1
-      },
-      {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
         "goals": 1
       }
     ]

@@ -1444,7 +1444,7 @@
   },
   {
     "date": "2026-11-28T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 341,
     "home": "Leeds United",
@@ -1452,12 +1452,12 @@
     "awayId": 1076,
     "away": "Coventry City",
     "awayCrest": "https://crests.football-data.org/1076.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 3,
+    "awayGoals": 0
   },
   {
     "date": "2026-11-28T15:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 66,
     "home": "Man United",
@@ -1465,12 +1465,12 @@
     "awayId": 402,
     "away": "Brentford",
     "awayCrest": "https://crests.football-data.org/402.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 4
   },
   {
     "date": "2026-11-28T17:30:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 12,
     "homeId": 349,
     "home": "Ipswich Town",
@@ -1478,8 +1478,8 @@
     "awayId": 58,
     "away": "Aston Villa",
     "awayCrest": "https://crests.football-data.org/58.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 2
   },
   {
     "date": "2026-11-29T12:00:00Z",
