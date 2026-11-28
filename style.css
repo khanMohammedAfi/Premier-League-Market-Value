@@ -936,3 +936,20 @@ body {
   border-radius: 50%;
   object-fit: cover;
 }
+
+.zone-ucl  td:first-child { border-left: 4px solid #00c2ff; }
+.zone-uel  td:first-child { border-left: 4px solid #ff8a00; }
+.zone-uecl td:first-child { border-left: 4px solid #3ddc84; }
+.zone-rel  td:first-child { border-left: 4px solid #ff3b3b; }
+
+.zone-legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; font-size: 0.85rem; }
+.zone-legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+.zone-ucl-bg  { background: #00c2ff; }
+.zone-uel-bg  { background: #ff8a00; }
+.zone-uecl-bg { background: #3ddc84; }
+.zone-rel-bg  { background: #ff3b3b; }
+
+.predict-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+#season-predictions ul { list-style: none; padding: 0; margin: 0; }
+#season-predictions li { display: flex; align-items: center; gap: 8px; padding: 6px 0; }
+#season-predictions li span { flex: 1; }

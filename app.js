@@ -1,7 +1,20 @@
 // Fetch and display Premier League table data
 const tableBody = document.getElementById("table-body");
+let CL_SPOTS = 4;
 
-fetch("data/table.json")
+function zoneClass(position) {
+  const zones = [
+    { cls: "zone-ucl",  from: 1,            to: CL_SPOTS },
+    { cls: "zone-uel",  from: CL_SPOTS + 1, to: CL_SPOTS + 1 },
+    { cls: "zone-uecl", from: CL_SPOTS + 2, to: CL_SPOTS + 2 },
+    { cls: "zone-rel",  from: 18,           to: 20 },
+  ];
+  const z = zones.find(z => position >= z.from && position <= z.to);
+  return z ? z.cls : null;
+}
+fetch("data/config.json")
+  .then(r => r.json())
+  .then(cfg => { CL_SPOTS = cfg.clSpots; return fetch("data/table.json"); })
   .then(response => response.json())
     .then(clubs => {
     tableData = clubs;
@@ -18,6 +31,8 @@ fetch("data/table.json")
         <td>${club.points}</td>
       `;
             row.classList.add("club-row");
+            const zone = zoneClass(club.position);
+if (zone) row.classList.add(zone);
       row.addEventListener("click", () => showClubFixtures(club.id, club.club));
       tableBody.appendChild(row);
     });
@@ -1098,3 +1113,26 @@ function showH2H(match) {
 document.getElementById("close-h2h").addEventListener("click", () => {
   document.getElementById("h2h-panel").hidden = true;
 });
+
+Promise.all([
+  fetch("data/season-predictions.json").then(r => r.json()),
+  fetch("data/table.json").then(r => r.json()),
+]).then(([preds, table]) => {
+  const byId = {};
+  table.forEach(c => byId[c.id] = c);
+
+  function fill(listId, key, count) {
+    const list = document.getElementById(listId);
+    preds.slice().sort((a, b) => b[key] - a[key]).slice(0, count).forEach(p => {
+      const club = byId[p.id];
+      if (!club) return;
+      const li = document.createElement("li");
+      li.innerHTML = `<img class="team-crest" src="${club.crest}" alt=""> <span>${club.club}</span> <strong>${p[key]}%</strong>`;
+      list.appendChild(li);
+    });
+  }
+
+  fill("pred-title", "title", 5);
+  fill("pred-europe", "europe", 8);
+  fill("pred-relegation", "relegation", 5);
+}).catch(err => console.error("Could not load predictions:", err));
