@@ -888,22 +888,29 @@ body {
 
 .muted { opacity: 0.6; }
 @media (max-width: 700px) {
-  .hub-grid { grid-template-columns: 1fr; align-items: start; }
-  .hub-card.wide { grid-column: auto; }
+  .hub-grid { align-items: start; }
+}
+/* Dashboard card spacing fix */
+.dashboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+}
 
-  /* keep the photo beside the name */
-  .mini-list li.transfer,
-  .transfer-list li.transfer {
+.dashboard-column {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
+    flex-direction: column;
     gap: 12px;
-  }
-  .transfer img.player-photo {
-    width: 44px;
-    height: 44px;
-    flex: 0 0 44px;
-    border-radius: 50%;
-    object-fit: cover;
-  }
+    min-width: 0;
+}
+
+.dashboard-card {
+    height: fit-content;
+    min-height: 0;
+}
+
+/* Keep two columns on mobile */
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
