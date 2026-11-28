@@ -1135,4 +1135,14 @@ Promise.all([
   fill("pred-title", "title", 5);
   fill("pred-europe", "europe", 8);
   fill("pred-relegation", "relegation", 5);
+    const homeList = document.getElementById("home-pred");
+  function addHome(p, label, key) {
+    const club = byId[p.id];
+    if (!club) return;
+    const li = document.createElement("li");
+    li.innerHTML = `<img class="team-crest" src="${club.crest}" alt=""> <span>${club.club}</span> <strong>${label} ${p[key]}%</strong>`;
+    homeList.appendChild(li);
+  }
+  preds.slice().sort((a, b) => b.title - a.title).slice(0, 2).forEach(p => addHome(p, "Title", "title"));
+  preds.slice().sort((a, b) => b.relegation - a.relegation).slice(0, 2).forEach(p => addHome(p, "Relegation", "relegation"));
 }).catch(err => console.error("Could not load predictions:", err));
