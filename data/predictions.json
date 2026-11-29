@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:15:53.826Z",
+  "updated": "2026-11-29T03:54:14.737Z",
   "model": {
     "type": "ridge regression on log(market value)",
     "inputs": "age, position, goals per 90, assists per 90, minutes played, club strength",
@@ -5455,8 +5455,8 @@
       "club": "Man City",
       "position": "FW",
       "value": 20000000,
-      "fair": 37500000,
-      "diffPct": 88,
+      "fair": 37000000,
+      "diffPct": 85,
       "label": null,
       "ageOutlook": "Up",
       "ageOutlookPct": 5

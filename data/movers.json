@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:16:04.615Z",
+  "updated": "2026-11-29T03:54:22.960Z",
   "lastChange": "2026-11-28T19:16:01.734Z",
   "summary": "Brentford climbed one spot to 5th after a 4-0 win at Manchester United. Leeds United moved up to 6th with a 3-0 home win over Coventry City. Bournemouth dropped to 7th, Aston Villa rose to 11th, and Hull City fell to 12th. Ipswich Town advanced to 15th, while Coventry City slipped to 16th following their loss to Leeds United. Fulham moved down to 17th.",
   "items": [
@@ -71,7 +71,7 @@
     }
   ],
   "players": {
-    "windowDays": 3,
+    "windowDays": 4,
     "risers": [],
     "fallers": []
   }

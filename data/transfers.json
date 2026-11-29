@@ -1,30 +1,6 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
-    {
-      "player": "Bruno Fernandes",
-      "from": "Man United",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p141746.png",
-      "to": "Manchester United",
-      "type": "contract",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United triggered Bruno Fernandes' contract extension until 2028.",
-      "date": "2026-11-28"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "RB Leipzig",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0NKNzVBemNWMm1yeHBSVGk1aWpsNWx5T2VzZjNWbVhTUTdBLWxUc1dMaHhvZ24tNVUwaXlwUmVnczJYNndKYVdYM1NqVVRENEtxd05DRC1CTWxMVnRPaXBDdG5CYVhjNkJ0cXFIWmpSd2VMVDB5QjhMdWYyeEFIUnJxcUFjbFBDTER0SzdvQjl4WWR0aThUcHhDbXp4XzNRT3diRzhVMnVURmQ0cWdr?oc=5",
-      "summary": "Arsenal pursue RB Leipzig's Antonio Nusa in January transfer window.",
-      "date": "2026-11-28"
-    },
     {
       "player": "Lamine Camara",
       "from": "Unknown club",
@@ -50,15 +26,63 @@
       "date": "2026-11-28"
     },
     {
+      "player": "Joshua Zirkzee",
+      "from": "Man United",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p458249.png",
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTENDMG1zZzVIZHFLWl9obm15cjBkWk5FY1FTdlFzc0p5SHZkTmMyRnVmMjdjaFpUQ2pnQ2dYVTZXYVozRElqYVh5dGxQUUM2TXk2b2R4TGZjVFMyaFhSczdXQXVVUGdIQUJJV3JmcDJ4Mkd2dXNMc2hRR00yYjJjdENadlY5RDZrTzR0ajE2dHQzZ0hDbUppeGVDa1lXYmVGdVJBR2tYRHFLQnBIR2VpSEJkcDVCbkxGNVRySUhHOWdmYVhPT1hEcGFSMjJKcFA2QnZUOUZhelV0UlMxaTJWRHNyYnAyeVNTWVM4?oc=5",
+      "summary": "Joshua Zirkzee faces decision amid transfer talks with Man Utd, Everton and Italy.",
+      "date": "2026-11-28"
+    },
+    {
+      "player": "Unnamed Signing",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Tottenham",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
+      "summary": "Tottenham confirmed an exciting signing, beating Arsenal to the player.",
+      "date": "2026-11-28"
+    },
+    {
+      "player": "Bruno Fernandes",
+      "from": "Man United",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p141746.png",
+      "to": "Manchester United",
+      "type": "contract",
+      "stage": "agreed",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2E2aHo3d3FGN2hlZkxTbFdBWU52ZXBtSmxFazNxeVV6UnFzR05DcUdKOHNaczJxMEtJNzlOVzhVVjF0ZU51REhTRGNoMGVtM3FzS2xHLXJ3WVhiclpnWkpCcU4wMW1UdGlEc2RSRnl4UEZXU0dGdVlCYkY3V0dDOHJCd1FXZ0V5NHVTZm1wRGoyOE5MTHpnT3VuVE5ySGFUeFlta1BhYzhqajE1c01NRE1vMW9NYnkzcDNiMEd5Nldyc2N1V2pSMlZycjc?oc=5",
+      "summary": "Manchester United extended Bruno Fernandes' contract until 2028 to prevent free transfer.",
+      "date": "2026-11-27"
+    },
+    {
+      "player": "Antonio Nusa",
+      "from": "RB Leipzig",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFdCTk5iNVcwRThyNXpnOXpoRW9SanhIb3NoSFNIbkUwMkV1dDlHSlE0Vy1iLTZOSVVOeFlkS3ZjWVNwVENCOWhRN0VVcHJ2VjMxdzVqc2czSTVfVXUzMzgtMXVJM2dqUU9wNmpORGRiaGg0dHF1VWZhTS1IaUFpdzI2Yk1UY2I3WW93eXd2YTU1aVNldzV3TUwtZFBYLUVzQUpROGFDc9IBrAFBVV95cUxPbXhncnh3RGNuR1lDUmVyYWlFbW54d3UxeUpxZDlBQmRRNUdFQ1ppSnc1OThhNTFOekRSMWcwUVJJQlV2YzhiTEwzbGE3LUFsY2JrNWFwVXlpakFhaGhQMlF5QVRSREEzSVpLc19DZzVnU3lYTjVKeXpsNDRYWmZuWU1RYmVIdHhrNm9ZQXpxOFFTWXpQWEpJNmJOSXltRG9uc3o3eV9wSU40dVhG?oc=5",
+      "summary": "Arsenal given asking price to sign Antonio Nusa from RB Leipzig in January.",
+      "date": "2026-11-27"
+    },
+    {
       "player": "Nico Paz",
-      "from": "Como",
+      "from": "Unknown club",
       "photo": null,
       "to": "Manchester United",
       "type": "permanent",
       "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United interested in Nico Paz; Champions League qualification is crucial.",
+      "source": "Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazFTYjR6M0YzcGQyRW0wd2hmeEpMa2NjVEJ0RFVtdnRJSFZZcUdVWVh1NUZsTHpwU0o1RHRobmw2TTJpQ1AxTG9JSkFlSm13YVVsamdQTDNIR3cyTl95MEJBUXdsdWV0RkpzMlNHUXJCbmZmMDd5VWFXcUVadmRPQVg0SjA3dkxqRjVxdXpjWkd6NDh3LWJrdjBVbmp4V1hC0gGmAUFVX3lxTE5Za0xvaHpxWGU1ZldyT1d1LTdIdXY0NGlURldVcWs5Z3YwN0VKT1YtTmw4cFUwMlVuWnRabUZBZnptNGtFQW96TkR2c0JNODFRZGltWkVBWVdkc25xcUxOU3ctY0l6TFpIbUdMV0FLZjA3QnlVOFNuM2pkY1Y3cGdyenJKZXdWUHprM0V2VlZwREVyZ3JDcUxEM1BJSzBZVkhOLWRINUE?oc=5",
+      "summary": "Nico Paz sent a message to Manchester United after transfer interest.",
       "date": "2026-11-27"
     },
     {
@@ -95,6 +119,18 @@
       "source": "Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWdCWGlBeDN6T3hnNUdEZ1BRRkxHdTBwQWJENjBQNWZUZmdDQmRJQ3NpeE9Eazg0M0NSSUo3OGtyVjE0YWdiUzBUNlNYdldpVG1WN1R3b2Y0d3RxaTR6WXVtbU51UlYyNFUwMGdJTVpvLVhiMXlZWm5tSFFRT2R2bUNoZ3VDSERlb0hpb0VB?oc=5",
       "summary": "Roma inquire about Chelsea's Hudson-Odoi on loan.",
+      "date": "2026-11-27"
+    },
+    {
+      "player": "Callum Hudson-Odoi",
+      "from": "Nottingham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p209046.png",
+      "to": "Roma",
+      "type": "loan",
+      "stage": "interest",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWdCWGlBeDN6T3hnNUdEZ1BRRkxHdTBwQWJENjBQNWZUZmdDQmRJQ3NpeE9Eazg0M0NSSUo3OGtyVjE0YWdiUzBUNlNYdldpVG1WN1R3b2Y0d3RxaTR6WXVtbU51UlYyNFUwMGdJTVpvLVhiMXlZWm5tSFFRT2R2bUNoZ3VDSERlb0hpb0VB?oc=5",
+      "summary": "Roma inquired about Chelsea's Callum Hudson-Odoi on loan.",
       "date": "2026-11-27"
     }
   ]
