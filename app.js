@@ -14,25 +14,46 @@ function zoneClass(position) {
 }
 fetch("data/config.json")
   .then(r => r.json())
-  .then(cfg => { CL_SPOTS = cfg.clSpots; return fetch("data/table.json"); })
-  .then(response => response.json())
-    .then(clubs => {
+  .then(cfg => {
+    CL_SPOTS = cfg.clSpots;
+    return Promise.all([
+      fetch("data/table.json").then(r => r.json()),
+      // optional: if the file is missing, the table still works
+      fetch("data/last-season.json").then(r => r.json()).catch(() => null)
+    ]);
+  })
+  .then(([clubs, last]) => {
     tableData = clubs;
+
+    // Which matchday are we on? Use the club that has played the most games.
+     const lastByClub = {};
+    if (last) {
+      // Build last season's table once per distinct games-played count (e.g. 11 and 12),
+      // then give each club the row from the table at its own count.
+      const tables = {};
+      clubs.forEach(club => {
+        if (!tables[club.played]) tables[club.played] = buildTableAt(last.matches, club.played);
+        const row = tables[club.played].find(r => r.id === club.id);
+        if (row) lastByClub[club.id] = row;
+      });
+    }
+
     clubs.forEach(club => {
       const row = document.createElement("tr");
       row.innerHTML = `
         <td>${club.position}</td>
-                <td>${club.crest && club.crest.startsWith("https://") ? `<img class="team-crest" src="${club.crest}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}${club.club}</td>
+        <td>${club.crest && club.crest.startsWith("https://") ? `<img class="team-crest" src="${club.crest}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}${club.club}</td>
         <td>${club.played}</td>
         <td>${club.won}</td>
         <td>${club.drawn}</td>
         <td>${club.lost}</td>
         <td>${club.gd}</td>
         <td>${club.points}</td>
+        ${lastSeasonCells(club, lastByClub[club.id])}
       `;
-            row.classList.add("club-row");
-            const zone = zoneClass(club.position);
-if (zone) row.classList.add(zone);
+      row.classList.add("club-row");
+      const zone = zoneClass(club.position);
+      if (zone) row.classList.add(zone);
       row.addEventListener("click", () => showClubFixtures(club.id, club.club));
       tableBody.appendChild(row);
     });

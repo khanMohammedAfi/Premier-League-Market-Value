@@ -78,7 +78,22 @@ tbody tr:hover {
   vertical-align: middle;
   margin-right: 8px;
 }
+.ls-up   { color: #2ecc71; font-size: 0.8em; }
+.ls-down { color: #ff4d6d; font-size: 0.8em; }
+.ls-same, .ls-none { opacity: 0.5; }
 
+/* The dashboard mini table only shows the original 8 columns */
+.mini-table th:nth-child(n+9),
+.mini-table td:nth-child(n+9) { display: none; }
+
+/* Small "last season" label under the two comparison headers */
+.league th small {
+  display: block;
+  font-weight: 600;
+  font-size: 0.7em;
+  color: #37003c;
+  opacity: 1;
+}
 /* ---------- Player dashboard ---------- */
 
 #player-dashboard {
@@ -419,7 +434,10 @@ small {
   .league th:nth-child(2), .league td:nth-child(2) {
     text-align: left;
     padding-left: 6px;
-  }
+  }  /* Last-season columns: keep position + arrow, hide the points column */
+  .league th:nth-child(9), .league td:nth-child(9) { width: 46px; }
+    .league th:nth-child(9) { white-space: normal; line-height: 1.1; }
+  .league th:nth-child(10), .league td:nth-child(10) { display: none; }
 
   /* Players table: Photo | Name | Club | Goals | Value
      (Position, Age and Starts are hidden on phones to save room) */
@@ -434,7 +452,7 @@ small {
   .players td:nth-child(8) { font-size: 0.72rem; white-space: nowrap; }
 
   .league td:nth-child(2) { overflow-wrap: anywhere; }
-
+ 
   #market-movers ul { padding-left: 18px; }
   .players th:nth-child(2), .players td:nth-child(2),
   .players th:nth-child(3), .players td:nth-child(3) {
