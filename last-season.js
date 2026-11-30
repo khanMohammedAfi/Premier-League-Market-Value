@@ -54,7 +54,7 @@ function lastSeasonCells(club, lastRow) {
   const ptsDiff = club.points - lastRow.points;
   const ptsText = (ptsDiff > 0 ? "+" : "") + ptsDiff;
 
-  return `<td>${lastRow.position} ${arrow}</td><td>${lastRow.points} <small>(${ptsText})</small></td>`;
+    return `<td>${lastRow.position} ${arrow}<span class="ls-pts-inline">${lastRow.points} <small>(${ptsText})</small></span></td><td>${lastRow.points} <small>(${ptsText})</small></td>`;
 }
 
 // Lets the test below run in Node; the browser ignores this

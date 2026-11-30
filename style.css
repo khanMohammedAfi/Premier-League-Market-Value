@@ -82,6 +82,8 @@ tbody tr:hover {
 .ls-down { color: #ff4d6d; font-size: 0.8em; }
 .ls-same, .ls-none { opacity: 0.5; }
 
+.ls-pts-inline { display: none; }
+
 /* The dashboard mini table only shows the original 8 columns */
 .mini-table th:nth-child(n+9),
 .mini-table td:nth-child(n+9) { display: none; }
@@ -435,8 +437,9 @@ small {
     text-align: left;
     padding-left: 6px;
   }  /* Last-season columns: keep position + arrow, hide the points column */
-  .league th:nth-child(9), .league td:nth-child(9) { width: 46px; }
+  .league th:nth-child(9), .league td:nth-child(9) { width: 56px; }
     .league th:nth-child(9) { white-space: normal; line-height: 1.1; }
+      .ls-pts-inline { display: block; font-size: 0.75em; opacity: 0.8; }
   .league th:nth-child(10), .league td:nth-child(10) { display: none; }
 
   /* Players table: Photo | Name | Club | Goals | Value
