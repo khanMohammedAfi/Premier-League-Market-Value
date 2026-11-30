@@ -1,6 +1,30 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "player": "Alejandro Balde",
+      "from": "Barcelona",
+      "photo": null,
+      "to": "Liverpool",
+      "type": "loan",
+      "stage": "talks",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qeEljU3JDSUJvc292MWVHMmpSOWlHY0ZKN3BsbG5aZURYenVqdmpGLXZwaEhFeE5UV284Tm80U1liX0d2UTR4NzJ2eU51Znc?oc=5",
+      "summary": "Liverpool hold talks over loan move for Barcelona's Alejandro Balde.",
+      "date": "2026-11-30"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United target Richarlison for January transfer window.",
+      "date": "2026-11-29"
+    },
     {
       "player": "Lamine Camara",
       "from": "Unknown club",
@@ -119,18 +143,6 @@
       "source": "Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWdCWGlBeDN6T3hnNUdEZ1BRRkxHdTBwQWJENjBQNWZUZmdDQmRJQ3NpeE9Eazg0M0NSSUo3OGtyVjE0YWdiUzBUNlNYdldpVG1WN1R3b2Y0d3RxaTR6WXVtbU51UlYyNFUwMGdJTVpvLVhiMXlZWm5tSFFRT2R2bUNoZ3VDSERlb0hpb0VB?oc=5",
       "summary": "Roma inquire about Chelsea's Hudson-Odoi on loan.",
-      "date": "2026-11-27"
-    },
-    {
-      "player": "Callum Hudson-Odoi",
-      "from": "Nottingham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p209046.png",
-      "to": "Roma",
-      "type": "loan",
-      "stage": "interest",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWdCWGlBeDN6T3hnNUdEZ1BRRkxHdTBwQWJENjBQNWZUZmdDQmRJQ3NpeE9Eazg0M0NSSUo3OGtyVjE0YWdiUzBUNlNYdldpVG1WN1R3b2Y0d3RxaTR6WXVtbU51UlYyNFUwMGdJTVpvLVhiMXlZWm5tSFFRT2R2bUNoZ3VDSERlb0hpb0VB?oc=5",
-      "summary": "Roma inquired about Chelsea's Callum Hudson-Odoi on loan.",
       "date": "2026-11-27"
     }
   ]

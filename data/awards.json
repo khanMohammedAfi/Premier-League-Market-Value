@@ -1,7 +1,12 @@
 {
-  "updated": "2026-11-29T03:54:10.489Z",
+  "updated": "2026-11-30T04:26:43.005Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
+    {
+      "name": "Oliver McBurnie",
+      "team": "Hull City",
+      "goals": 3
+    },
     {
       "name": "Emanuel Emegha",
       "team": "Chelsea",
@@ -11,14 +16,25 @@
       "name": "Dominic Calvert-Lewin",
       "team": "Leeds United",
       "goals": 2
-    },
-    {
-      "name": "Keane Lewis-Potter",
-      "team": "Brentford",
-      "goals": 2
     }
   ],
   "managerNominees": [
+    {
+      "team": "AFC Bournemouth",
+      "played": 4,
+      "won": 4,
+      "points": 12,
+      "manager": "Marco Rose",
+      "crest": "https://crests.football-data.org/bournemouth.png"
+    },
+    {
+      "team": "Tottenham Hotspur FC",
+      "played": 4,
+      "won": 3,
+      "points": 9,
+      "manager": "Roberto De Zerbi",
+      "crest": "https://crests.football-data.org/73.png"
+    },
     {
       "team": "Leeds United FC",
       "played": 4,
@@ -36,28 +52,12 @@
       "crest": "https://crests.football-data.org/402.png"
     },
     {
-      "team": "AFC Bournemouth",
-      "played": 3,
-      "won": 3,
-      "points": 9,
-      "manager": "Marco Rose",
-      "crest": "https://crests.football-data.org/bournemouth.png"
-    },
-    {
       "team": "Arsenal FC",
-      "played": 3,
+      "played": 4,
       "won": 2,
-      "points": 7,
+      "points": 8,
       "manager": "Mikel Arteta",
       "crest": "https://crests.football-data.org/57.png"
-    },
-    {
-      "team": "Everton FC",
-      "played": 3,
-      "won": 2,
-      "points": 6,
-      "manager": "David Moyes",
-      "crest": "https://crests.football-data.org/62.png"
     }
   ]
 }

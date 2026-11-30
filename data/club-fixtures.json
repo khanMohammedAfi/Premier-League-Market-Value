@@ -1483,7 +1483,7 @@
   },
   {
     "date": "2026-11-29T12:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 62,
     "home": "Everton",
@@ -1491,12 +1491,12 @@
     "awayId": 64,
     "away": "Liverpool",
     "awayCrest": "https://crests.football-data.org/64.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-11-29T14:05:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 63,
     "home": "Fulham",
@@ -1504,12 +1504,12 @@
     "awayId": 1044,
     "away": "Bournemouth",
     "awayCrest": "https://crests.football-data.org/bournemouth.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 2
   },
   {
     "date": "2026-11-29T14:05:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 397,
     "home": "Brighton Hove",
@@ -1517,12 +1517,12 @@
     "awayId": 67,
     "away": "Newcastle",
     "awayCrest": "https://crests.football-data.org/67.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 1
   },
   {
     "date": "2026-11-29T14:05:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 71,
     "home": "Sunderland",
@@ -1530,12 +1530,12 @@
     "awayId": 73,
     "away": "Tottenham",
     "awayCrest": "https://crests.football-data.org/73.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 2
   },
   {
     "date": "2026-11-29T14:05:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 354,
     "home": "Crystal Palace",
@@ -1543,12 +1543,12 @@
     "awayId": 322,
     "away": "Hull City",
     "awayCrest": "https://crests.football-data.org/322.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 3
   },
   {
     "date": "2026-11-29T16:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 12,
     "homeId": 57,
     "home": "Arsenal",
@@ -1556,8 +1556,8 @@
     "awayId": 65,
     "away": "Man City",
     "awayCrest": "https://crests.football-data.org/65.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 2
   },
   {
     "date": "2026-12-01T20:00:00Z",
