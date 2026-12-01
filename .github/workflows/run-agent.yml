@@ -2,7 +2,8 @@ name: Run agent
 
 on:
   schedule:
-  - cron: "30 23 * * *"  #  05:00 AM IST, daily
+  - cron: "17 3 * * *"
+  - cron: "43 9 * * *"
   workflow_dispatch:        # lets you run it by hand to test
 
 permissions:
