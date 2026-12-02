@@ -1,13 +1,8 @@
 {
-  "updated": "2026-11-30T04:26:41.399Z",
+  "updated": "2026-12-02T07:16:52.442Z",
   "week": {
-    "since": "2026-11-23",
+    "since": "2026-11-25",
     "leaders": [
-      {
-        "name": "Keane Lewis-Potter",
-        "team": "Brentford",
-        "goals": 2
-      },
       {
         "name": "Morgan Gibbs-White",
         "team": "Nottingham",
@@ -34,6 +29,11 @@
         "goals": 2
       },
       {
+        "name": "Brandon Thomas-Asante",
+        "team": "Coventry City",
+        "goals": 2
+      },
+      {
         "name": "Erling Haaland",
         "team": "Man City",
         "goals": 1
@@ -56,56 +56,11 @@
     ]
   },
   "month": {
-    "since": "2026-11-20",
+    "since": "2026-11-30",
     "leaders": [
       {
-        "name": "Oliver McBurnie",
-        "team": "Hull City",
-        "goals": 3
-      },
-      {
-        "name": "Emanuel Emegha",
-        "team": "Chelsea",
-        "goals": 3
-      },
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United",
-        "goals": 2
-      },
-      {
-        "name": "Keane Lewis-Potter",
-        "team": "Brentford",
-        "goals": 2
-      },
-      {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
-        "goals": 2
-      },
-      {
-        "name": "Noah Okafor",
-        "team": "Leeds United",
-        "goals": 2
-      },
-      {
-        "name": "Dominik Szoboszlai",
-        "team": "Liverpool",
-        "goals": 2
-      },
-      {
-        "name": "Morgan Gibbs-White",
-        "team": "Nottingham",
-        "goals": 2
-      },
-      {
-        "name": "Jørgen Strand Larsen",
-        "team": "Crystal Palace",
-        "goals": 2
-      },
-      {
-        "name": "Justin Kluivert",
-        "team": "Bournemouth",
+        "name": "Brandon Thomas-Asante",
+        "team": "Coventry City",
         "goals": 2
       }
     ]

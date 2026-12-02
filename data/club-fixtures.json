@@ -1561,7 +1561,7 @@
   },
   {
     "date": "2026-12-01T20:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 1076,
     "home": "Coventry City",
@@ -1569,8 +1569,8 @@
     "awayId": 349,
     "away": "Ipswich Town",
     "awayCrest": "https://crests.football-data.org/349.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-02T19:30:00Z",

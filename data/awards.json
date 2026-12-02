@@ -1,63 +1,53 @@
 {
-  "updated": "2026-11-30T04:26:43.005Z",
+  "updated": "2026-12-02T07:16:54.257Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
-      "name": "Oliver McBurnie",
-      "team": "Hull City",
-      "goals": 3
-    },
-    {
-      "name": "Emanuel Emegha",
-      "team": "Chelsea",
-      "goals": 3
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
+      "name": "Brandon Thomas-Asante",
+      "team": "Coventry City",
       "goals": 2
     }
   ],
   "managerNominees": [
     {
-      "team": "AFC Bournemouth",
-      "played": 4,
-      "won": 4,
-      "points": 12,
-      "manager": "Marco Rose",
-      "crest": "https://crests.football-data.org/bournemouth.png"
-    },
-    {
-      "team": "Tottenham Hotspur FC",
-      "played": 4,
-      "won": 3,
-      "points": 9,
-      "manager": "Roberto De Zerbi",
-      "crest": "https://crests.football-data.org/73.png"
-    },
-    {
       "team": "Leeds United FC",
-      "played": 4,
+      "played": 3,
       "won": 3,
       "points": 9,
       "manager": "Daniel Farke",
       "crest": "https://crests.football-data.org/341.png"
     },
     {
-      "team": "Brentford FC",
-      "played": 4,
+      "team": "AFC Bournemouth",
+      "played": 3,
       "won": 3,
       "points": 9,
-      "manager": "Keith Andrews",
-      "crest": "https://crests.football-data.org/402.png"
+      "manager": "Marco Rose",
+      "crest": "https://crests.football-data.org/bournemouth.png"
     },
     {
-      "team": "Arsenal FC",
+      "team": "Everton FC",
       "played": 4,
       "won": 2,
-      "points": 8,
-      "manager": "Mikel Arteta",
-      "crest": "https://crests.football-data.org/57.png"
+      "points": 7,
+      "manager": "David Moyes",
+      "crest": "https://crests.football-data.org/62.png"
+    },
+    {
+      "team": "Liverpool FC",
+      "played": 3,
+      "won": 2,
+      "points": 7,
+      "manager": "Andoni Iraola",
+      "crest": "https://crests.football-data.org/64.png"
+    },
+    {
+      "team": "Tottenham Hotspur FC",
+      "played": 3,
+      "won": 2,
+      "points": 6,
+      "manager": "Roberto De Zerbi",
+      "crest": "https://crests.football-data.org/73.png"
     }
   ]
 }

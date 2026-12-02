@@ -1,6 +1,42 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByeDF1cFp0Y1pqNm5MVXZ4NG9SaW45djZ3d2FmVkxXdml6OS1vQmktbng3NHRWTGExQjRZYkxSTXNBZ1R0WVNTekJPLU13NlU?oc=5",
+      "summary": "Richarlison likes Manchester United transfer post as agent pushes Tottenham exit.",
+      "date": "2026-12-01"
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "from": "Aston Villa",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
+      "to": "Aston Villa",
+      "type": "loan",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Getafe would consider Alejandro Garnacho return; Bayern want Ngumoha; Man Utd interested in Spain striker.",
+      "date": "2026-12-01"
+    },
+    {
+      "player": "Ethan Nwaneri",
+      "from": "Borussia Dortmund",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "loan",
+      "stage": "interest",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYVmJlV2VuTWdSSGR3UkdfbHR3YXRHWVRlMTV4MHZaUm1OZFhmYlN1R2lxVjRDdG0xNmthclJDb1BaRnduTzBHbmliYy1JYjQ?oc=5",
+      "summary": "Arsenal yet to decide on recalling Ethan Nwaneri from loan at Borussia Dortmund.",
+      "date": "2026-12-01"
+    },
     {
       "player": "Alejandro Balde",
       "from": "Barcelona",
@@ -12,18 +48,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qeEljU3JDSUJvc292MWVHMmpSOWlHY0ZKN3BsbG5aZURYenVqdmpGLXZwaEhFeE5UV284Tm80U1liX0d2UTR4NzJ2eU51Znc?oc=5",
       "summary": "Liverpool hold talks over loan move for Barcelona's Alejandro Balde.",
       "date": "2026-11-30"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United target Richarlison for January transfer window.",
-      "date": "2026-11-29"
     },
     {
       "player": "Lamine Camara",
@@ -119,30 +143,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
       "summary": "Arsenal also linked with Como midfielder Nico Paz.",
-      "date": "2026-11-27"
-    },
-    {
-      "player": "Araújo",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVy14SkE2aHRkMWJ5U19JVl9aLWwyUEIwdkoxdnNncGFlV2JUdXp3MFdVeksyVVVLUkR2Z2VIdUlmRUJEcThKay1TcTRoM1RuOXpIcU9YLTJIb01TQ3R3c040akRzbHpjZmRNNTdjNTNYS2lPYmcySDFnVzRWcVJMcS1mM2ROZklBRTAyc1I1dFVqY1VoTWIwWEt4QXh0c0YyWjk3UTZyekFTeXh3VDVkQ3ZWWVJaUlZpbGxiSmJZbnNOcDl0Nm1EeThR?oc=5",
-      "summary": "Manchester United eye Araújo.",
-      "date": "2026-11-27"
-    },
-    {
-      "player": "Hudson-Odoi",
-      "from": "Chelsea",
-      "photo": null,
-      "to": "Roma",
-      "type": "loan",
-      "stage": "interest",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWdCWGlBeDN6T3hnNUdEZ1BRRkxHdTBwQWJENjBQNWZUZmdDQmRJQ3NpeE9Eazg0M0NSSUo3OGtyVjE0YWdiUzBUNlNYdldpVG1WN1R3b2Y0d3RxaTR6WXVtbU51UlYyNFUwMGdJTVpvLVhiMXlZWm5tSFFRT2R2bUNoZ3VDSERlb0hpb0VB?oc=5",
-      "summary": "Roma inquire about Chelsea's Hudson-Odoi on loan.",
       "date": "2026-11-27"
     }
   ]
