@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "player": "Rashford",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Premier League rival clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Forza Football",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXAwZEl2ekNqOHlGLUwxRVhrWjd5a2JTSkkweVA4cGo0NlU0aFFnT3UwbnZGbjhLaU42cHkydzBDcHNIdTZFX21CUTQyc2tlYjNNTXZPa0ZxdjQtOS1xM2dOM3NQVHM3X2FudGVtRkR6c2RzVUI2LTFEOXNneXBOLW5aaVJYUjhDMjVELXI0RXB6MElSMGxwUEtXYWs4UVMyUFZ5aVhUWENubWViWUcwclNDb29hM0x5NXBtTW5henVQM3cy?oc=5",
+      "summary": "Rashford is wanted by Premier League rival clubs as a transfer target.",
+      "date": "2026-12-03"
+    },
+    {
+      "player": "Estevao",
+      "from": "Chelsea",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p624773.png",
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmZPTi1VbElLUGJXT3lmMkFuWU1wRVY5WlY0VWFfVnpVSjJmc3V5MzJjaFVLcUlGM2QwR1lOT09fMkppT3Y4M2l6SllGcktjRFhYNHZZU2wyMWpzYWVDUjdLQkdMY2hLWjl6NWREWktoMlhhZTFBUUFMcFI3cDZtUzBMS2hHejhvMi1CQzUxYTlPaURP?oc=5",
+      "summary": "Estevao signals potential transfer interest towards Chelsea amid January rumors.",
+      "date": "2026-12-03"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Several Premier League clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Cartilage Free Captain",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPM01WZjFmNnBoeUtpV2N3NDJBNGIxTEVxS243aGhtc095UGVWc3RLckpacGNERFBZUEJjZGc4U3hGSmVESGd0dWZ1S1BHMjVLdndveW1EZHFFSVVoTXZ0ZDFvaTFPTzdFM1dWQmdRVHE5Y3g3YXEzeWlFcU9CTHNzVGxSVlNHN1JhWUQ1TzBBU1dSelE5dHJMZENOcUxuUU1RcmczaWY1S1dpRmhnSVk4RDVFUUFZREVnQ211UjFVU1hzTTBIa2pNUy1XSkZfQUo3TXBaVlktcHU0Nzd1QXJmdTVkOFYyVHRySFo4NkRkNW9rQ0RGMW0wbFlnNzRvdV8wcWNsNm1nZlI?oc=5",
+      "summary": "Richarlison is eyed by several Premier League clubs for a potential January move.",
+      "date": "2026-12-02"
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "from": "Aston Villa",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
+      "to": "Chelsea or Aston Villa",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZTRKRlVwX0lwSG9vN0hiNG0yamxVQkhBMXpCX2lCc2h3YlhHaFI0QVBJT2ZzY3ZWMzNUdUN1T3BZOE5uU3lmY3FJR1Z1Ymd1VnQ5NjNYNmJmdkJZdE9lX1hLNnZ3TzZR?oc=5",
+      "summary": "Alejandro Garnacho linked with Chelsea and Aston Villa in transfer rumors.",
+      "date": "2026-12-02"
+    },
     {
       "player": "Richarlison",
       "from": "Tottenham",
@@ -8,9 +56,9 @@
       "to": "Manchester United",
       "type": "permanent",
       "stage": "interest",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByeDF1cFp0Y1pqNm5MVXZ4NG9SaW45djZ3d2FmVkxXdml6OS1vQmktbng3NHRWTGExQjRZYkxSTXNBZ1R0WVNTekJPLU13NlU?oc=5",
-      "summary": "Richarlison likes Manchester United transfer post as agent pushes Tottenham exit.",
+      "source": "Football London",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVndIZGtwa19KdG1adWI5NzhsQVhRSW1MMnphSkF6UnlZM1U0Vk5fU2RMaWwtUkE5QkxJOTBaWjFjX1N1dmlLZVA0VnVNM25Bel9HdXVLZ0w3S2ZwbmZoTGkzVUFwRFRRQUJidVF4bExmMDU1Y2pESFBrTGphc1Fhb3YtaW1ib19NYUMzb2dVX3B1MVE0cHppeGxOSmtoMjZ3MEhqRTNnTdIBrAFBVV95cUxQbzQ5TTJZakN6OWp4bzBuTmlVMmNQSXE3dnlmZjFyd3VTbjRvRERUZUlvMkhRTDIwQ2YtdXlaM1ZoMXRlOW9meThXSTZRVFZHYWI3cC1fT1k3ZzN1Ujd2bTZjdmN0R0pvbGd2bGd0Q1lMTXphVW9WalAtVkpmNEhkSm5iWGtuMkdpV0dkRWxlejBQdmxhcFRqNTFxT2JEamZkOF9YLW5rbkZzbkVm?oc=5",
+      "summary": "Richarlison drops a subtle transfer hint regarding Manchester United.",
       "date": "2026-12-01"
     },
     {
@@ -35,6 +83,30 @@
       "source": "懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYVmJlV2VuTWdSSGR3UkdfbHR3YXRHWVRlMTV4MHZaUm1OZFhmYlN1R2lxVjRDdG0xNmthclJDb1BaRnduTzBHbmliYy1JYjQ?oc=5",
       "summary": "Arsenal yet to decide on recalling Ethan Nwaneri from loan at Borussia Dortmund.",
+      "date": "2026-12-01"
+    },
+    {
+      "player": "Oliver Provstgaard",
+      "from": "Lazio",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUhTY2U1Z0NvSjN2TG5OeDRnQ0gyQWxyV0gybjZ4UUJCQjh3TTl1MlFPdXlhSlpYQXJiSC1GaFlBaVNYREhWa09vQUdZNTd2UDJvOXNKNjR1c1pTb2YxalJOQXM1ejdhY2p1ZjJwRE93bnUxT3dZb1c2emhOcVE0UEdSMlBfQ0J2OFVIVW8zUjdoNDcxM3V3?oc=5",
+      "summary": "Manchester United eye Oliver Provstgaard as Lazio's transfer stance emerges.",
+      "date": "2026-12-01"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Three Premier League clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3NReVE1LTk4LTNRcmw4VU5EOENFMFdMQzlpeEF1X2o0ODYzTmlrNzJWbTVMaXRULXhkdm5zN2hNYTJLakx6VW42aEJWaFZpaVhxcHFCNnNuckNJSWJjS0QwcW9SR3NJV0JXcE8wVHg4aXZ0aV8yR0ptUERjWWRpaFRXUDIxY3F1dHN6ZHduRm5lY1NfaDRFTk1oa25nZw?oc=5",
+      "summary": "Three Premier League clubs eye Tottenham forward Richarlison for transfer.",
       "date": "2026-12-01"
     },
     {
@@ -72,78 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUl9BSXJISkd5OURMdTNBUFlsblJXOUVjVmk5cFFtZWI2U2dyYTRVd2s1QkRYV1YxUTJObWtSRkIwM3c0WE82WGZ2R3hzUVRNOEpMV2wwS1NuaDh1S3V4aDg3Mk5yTGJzclY4NmFYekZqLWNPbTJ6T2Z4OWZSYzNYekttZC0zWVExdGRhSndQSQ?oc=5",
       "summary": "Como wants a loan move for Manchester United's Joshua Zirkzee.",
       "date": "2026-11-28"
-    },
-    {
-      "player": "Joshua Zirkzee",
-      "from": "Man United",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p458249.png",
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "talks",
-      "source": "LiveScore",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTENDMG1zZzVIZHFLWl9obm15cjBkWk5FY1FTdlFzc0p5SHZkTmMyRnVmMjdjaFpUQ2pnQ2dYVTZXYVozRElqYVh5dGxQUUM2TXk2b2R4TGZjVFMyaFhSczdXQXVVUGdIQUJJV3JmcDJ4Mkd2dXNMc2hRR00yYjJjdENadlY5RDZrTzR0ajE2dHQzZ0hDbUppeGVDa1lXYmVGdVJBR2tYRHFLQnBIR2VpSEJkcDVCbkxGNVRySUhHOWdmYVhPT1hEcGFSMjJKcFA2QnZUOUZhelV0UlMxaTJWRHNyYnAyeVNTWVM4?oc=5",
-      "summary": "Joshua Zirkzee faces decision amid transfer talks with Man Utd, Everton and Italy.",
-      "date": "2026-11-28"
-    },
-    {
-      "player": "Unnamed Signing",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Tottenham",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEVubG5zWF9xZXZzOFhjazhGZXBQWk9XTEhlRF9sMG9Xbkw0RWRPWkVKYzc5dnAyakJLM1gyck1JaV9IdUNWMXk4bW5aVUFvWm90UklocFlRaFpVcVQ4NE44aGh6VGNtMnVHRkpGc3hlLU5WMDVseW1WMkQ4TUctZ1M4MGE2MDV2RE05aWttZ0tVNkxsZV9QUzh4WkMzXy1tTkJEbw?oc=5",
-      "summary": "Tottenham confirmed an exciting signing, beating Arsenal to the player.",
-      "date": "2026-11-28"
-    },
-    {
-      "player": "Bruno Fernandes",
-      "from": "Man United",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p141746.png",
-      "to": "Manchester United",
-      "type": "contract",
-      "stage": "agreed",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2E2aHo3d3FGN2hlZkxTbFdBWU52ZXBtSmxFazNxeVV6UnFzR05DcUdKOHNaczJxMEtJNzlOVzhVVjF0ZU51REhTRGNoMGVtM3FzS2xHLXJ3WVhiclpnWkpCcU4wMW1UdGlEc2RSRnl4UEZXU0dGdVlCYkY3V0dDOHJCd1FXZ0V5NHVTZm1wRGoyOE5MTHpnT3VuVE5ySGFUeFlta1BhYzhqajE1c01NRE1vMW9NYnkzcDNiMEd5Nldyc2N1V2pSMlZycjc?oc=5",
-      "summary": "Manchester United extended Bruno Fernandes' contract until 2028 to prevent free transfer.",
-      "date": "2026-11-27"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "RB Leipzig",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Metro.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFdCTk5iNVcwRThyNXpnOXpoRW9SanhIb3NoSFNIbkUwMkV1dDlHSlE0Vy1iLTZOSVVOeFlkS3ZjWVNwVENCOWhRN0VVcHJ2VjMxdzVqc2czSTVfVXUzMzgtMXVJM2dqUU9wNmpORGRiaGg0dHF1VWZhTS1IaUFpdzI2Yk1UY2I3WW93eXd2YTU1aVNldzV3TUwtZFBYLUVzQUpROGFDc9IBrAFBVV95cUxPbXhncnh3RGNuR1lDUmVyYWlFbW54d3UxeUpxZDlBQmRRNUdFQ1ppSnc1OThhNTFOekRSMWcwUVJJQlV2YzhiTEwzbGE3LUFsY2JrNWFwVXlpakFhaGhQMlF5QVRSREEzSVpLc19DZzVnU3lYTjVKeXpsNDRYWmZuWU1RYmVIdHhrNm9ZQXpxOFFTWXpQWEpJNmJOSXltRG9uc3o3eV9wSU40dVhG?oc=5",
-      "summary": "Arsenal given asking price to sign Antonio Nusa from RB Leipzig in January.",
-      "date": "2026-11-27"
-    },
-    {
-      "player": "Nico Paz",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Metro.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazFTYjR6M0YzcGQyRW0wd2hmeEpMa2NjVEJ0RFVtdnRJSFZZcUdVWVh1NUZsTHpwU0o1RHRobmw2TTJpQ1AxTG9JSkFlSm13YVVsamdQTDNIR3cyTl95MEJBUXdsdWV0RkpzMlNHUXJCbmZmMDd5VWFXcUVadmRPQVg0SjA3dkxqRjVxdXpjWkd6NDh3LWJrdjBVbmp4V1hC0gGmAUFVX3lxTE5Za0xvaHpxWGU1ZldyT1d1LTdIdXY0NGlURldVcWs5Z3YwN0VKT1YtTmw4cFUwMlVuWnRabUZBZnptNGtFQW96TkR2c0JNODFRZGltWkVBWVdkc25xcUxOU3ctY0l6TFpIbUdMV0FLZjA3QnlVOFNuM2pkY1Y3cGdyenJKZXdWUHprM0V2VlZwREVyZ3JDcUxEM1BJSzBZVkhOLWRINUE?oc=5",
-      "summary": "Nico Paz sent a message to Manchester United after transfer interest.",
-      "date": "2026-11-27"
-    },
-    {
-      "player": "Nico Paz",
-      "from": "Como",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arsenal also linked with Como midfielder Nico Paz.",
-      "date": "2026-11-27"
     }
   ]
 }

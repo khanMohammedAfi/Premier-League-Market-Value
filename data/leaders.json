@@ -1,11 +1,31 @@
 {
-  "updated": "2026-12-02T07:16:52.442Z",
+  "updated": "2026-12-03T02:15:21.220Z",
   "week": {
-    "since": "2026-11-25",
+    "since": "2026-11-26",
     "leaders": [
+      {
+        "name": "Harvey Barnes",
+        "team": "Newcastle",
+        "goals": 3
+      },
+      {
+        "name": "Erling Haaland",
+        "team": "Man City",
+        "goals": 2
+      },
+      {
+        "name": "Oliver McBurnie",
+        "team": "Hull City",
+        "goals": 2
+      },
       {
         "name": "Morgan Gibbs-White",
         "team": "Nottingham",
+        "goals": 2
+      },
+      {
+        "name": "Enzo Fernández",
+        "team": "Man City",
         "goals": 2
       },
       {
@@ -29,6 +49,21 @@
         "goals": 2
       },
       {
+        "name": "João Gomes",
+        "team": "Aston Villa",
+        "goals": 2
+      }
+    ]
+  },
+  "month": {
+    "since": "2026-11-30",
+    "leaders": [
+      {
+        "name": "Harvey Barnes",
+        "team": "Newcastle",
+        "goals": 2
+      },
+      {
         "name": "Brandon Thomas-Asante",
         "team": "Coventry City",
         "goals": 2
@@ -39,29 +74,39 @@
         "goals": 1
       },
       {
-        "name": "Marcus Tavernier",
-        "team": "Bournemouth",
-        "goals": 1
-      },
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United",
-        "goals": 1
-      },
-      {
         "name": "Oliver McBurnie",
         "team": "Hull City",
         "goals": 1
-      }
-    ]
-  },
-  "month": {
-    "since": "2026-11-30",
-    "leaders": [
+      },
       {
-        "name": "Brandon Thomas-Asante",
-        "team": "Coventry City",
-        "goals": 2
+        "name": "Enzo Fernández",
+        "team": "Man City",
+        "goals": 1
+      },
+      {
+        "name": "Florian Wirtz",
+        "team": "Liverpool",
+        "goals": 1
+      },
+      {
+        "name": "Wilson Isidor",
+        "team": "Sunderland",
+        "goals": 1
+      },
+      {
+        "name": "Dango Ouattara",
+        "team": "Brentford",
+        "goals": 1
+      },
+      {
+        "name": "Eberechi Eze",
+        "team": "Arsenal",
+        "goals": 1
+      },
+      {
+        "name": "João Gomes",
+        "team": "Aston Villa",
+        "goals": 1
       }
     ]
   }

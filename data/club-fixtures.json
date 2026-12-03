@@ -1574,7 +1574,7 @@
   },
   {
     "date": "2026-12-02T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 64,
     "home": "Liverpool",
@@ -1582,12 +1582,12 @@
     "awayId": 71,
     "away": "Sunderland",
     "awayCrest": "https://crests.football-data.org/71.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-02T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 322,
     "home": "Hull City",
@@ -1595,12 +1595,12 @@
     "awayId": 351,
     "away": "Nottingham",
     "awayCrest": "https://crests.football-data.org/351.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-02T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 61,
     "home": "Chelsea",
@@ -1608,12 +1608,12 @@
     "awayId": 354,
     "away": "Crystal Palace",
     "awayCrest": "https://crests.football-data.org/354.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-02T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 65,
     "home": "Man City",
@@ -1621,12 +1621,12 @@
     "awayId": 341,
     "away": "Leeds United",
     "awayCrest": "https://crests.football-data.org/341.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-02T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 58,
     "home": "Aston Villa",
@@ -1634,12 +1634,12 @@
     "awayId": 62,
     "away": "Everton",
     "awayCrest": "https://crests.football-data.org/62.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-02T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 402,
     "home": "Brentford",
@@ -1647,12 +1647,12 @@
     "awayId": 57,
     "away": "Arsenal",
     "awayCrest": "https://crests.football-data.org/57.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-02T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 67,
     "home": "Newcastle",
@@ -1660,12 +1660,12 @@
     "awayId": 66,
     "away": "Man United",
     "awayCrest": "https://crests.football-data.org/66.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-02T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 1044,
     "home": "Bournemouth",
@@ -1673,8 +1673,8 @@
     "awayId": 397,
     "away": "Brighton Hove",
     "awayCrest": "https://crests.football-data.org/397.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-03T20:00:00Z",
