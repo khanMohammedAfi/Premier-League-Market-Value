@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-03T02:15:21.605Z",
+  "updated": "2026-12-03T12:03:21.005Z",
   "news": [
+    {
+      "title": "How to follow the FA Cup on the BBC this weekend",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T11:19:44.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/eb177540-d6af-11f1-a701-fddedf244c16.jpg"
+    },
+    {
+      "title": "Pro Ref admits VAR error over Gyokeres handball",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T11:08:51.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg"
+    },
+    {
+      "title": "Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players",
+      "link": "https://www.theguardian.com/football/2026/dec/03/fifpro-annual-report-workload-blackout-professional-players",
+      "date": "2026-12-03T11:00:48.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/3c88b56d001fcbb01c817a1d86b7fd11dee9205a/605_0_5624_4499/master/5624.jpg?width=700&quality=85&auto=format&fit=max&s=5d71a1ba5836481ea31701d4b008e035"
+    },
+    {
+      "title": "What are the latest comeback wins in Premier League history?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T10:38:12.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ae1/live/79ad9c70-ef02-11f1-bad7-0745fecd5ac2.jpg"
+    },
+    {
+      "title": "Clarke 'one phone call away' from return to management",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T10:20:25.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08c8/live/09a40300-ef03-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+      "link": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+      "date": "2026-12-03T09:39:58.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/987b55e1e4eb91ccf78f48ade6ac9a9ce9155573/1111_409_2470_1976/master/2470.jpg?width=700&quality=85&auto=format&fit=max&s=3449313c8cfbb623750f0cc395243e92"
+    },
+    {
+      "title": "Duran going nowhere, says Celtic's O'Neill - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T08:31:06.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c8d/live/4cadd520-e7df-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "title": "Listen: Three-team title race? Is time running out for McCann?",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pr6516?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T08:00:00.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr651j.jpg"
+    },
+    {
+      "title": "Are Hearts having their own goal of season competition?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6y80j03gpz0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T07:05:46.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cde1/live/f3fb1f70-eead-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "title": "Gil and Harrison send Revs over Union as LAFC and Son’s season ends in St Louis: MLS roundup",
+      "link": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
+      "date": "2026-12-03T05:34:27.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/1a9f59a616dca60223d3f269276b1527176af684/364_0_5932_4748/master/5932.jpg?width=700&quality=85&auto=format&fit=max&s=4ed3abada6133466ba4274ba0f7946bd"
+    },
+    {
+      "title": "Euros heartbreak and saving lives - O'Sullivan-Jones' return to football",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2x4k1njnjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T05:08:06.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c93/live/05ae45f0-ec1d-11f1-b11d-3991e70125bb.jpg"
+    },
     {
       "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
       "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
@@ -28,86 +105,16 @@
       "date": "2026-12-03T00:16:50.000Z",
       "source": "BBC Sport",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T00:14:42.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20bf/live/a27a99e0-eeae-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T00:07:20.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd4/live/8c00bc00-eeac-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Football Daily",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T00:05:00.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
-    },
-    {
-      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T23:59:19.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4168/live/f047dfa0-eea6-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T23:59:13.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c103/live/ae7cb1c0-eea8-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T23:58:36.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ac/live/4c6396e0-ee9c-11f1-84ef-d165e8353ef2.jpg"
-    },
-    {
-      "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
-      "link": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
-      "date": "2026-12-02T23:56:50.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/94f0917e536fdd6f46310d552b8a98161cba1dda/137_0_4304_3443/master/4304.jpg?width=700&quality=85&auto=format&fit=max&s=d19fffceb96f3fa24c93009f538db147"
-    },
-    {
-      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T23:38:25.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T23:21:59.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3243/live/ad245940-ee9e-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Scottish Premiership: Durán double leads Celtic comeback, Rangers win again",
-      "link": "https://www.theguardian.com/football/2026/dec/02/scottish-premiership-dundee-celtic-rangers-dundee-united-hearts-aberdeen",
-      "date": "2026-12-02T23:18:05.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/b8b02d26b080b8447923d6fe550aee54b04807fc/616_0_3539_2832/master/3539.jpg?width=700&quality=85&auto=format&fit=max&s=0073cfac93f47ffcbbc78923d2b3a0db"
-    },
-    {
-      "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T23:13:46.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
   "rumours": [
+    {
+      "title": "Duran going nowhere, says Celtic's O'Neill - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T08:31:06.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c8d/live/4cadd520-e7df-11f1-99b6-a35a62fa4264.png"
+    },
     {
       "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
       "link": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo?at_medium=RSS&at_campaign=rss",
@@ -117,6 +124,15 @@
     }
   ],
   "playerNews": {
+    "Viktor Gyökeres": [
+      {
+        "title": "Pro Ref admits VAR error over Gyokeres handball",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T11:08:51.000Z",
+        "source": "BBC Sport",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg"
+      }
+    ],
     "Brian Madjo": [
       {
         "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
@@ -135,7 +151,7 @@
     ],
     "Estevao": [
       {
-        "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+        "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
         "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-02T23:13:46.000Z",
         "source": "BBC Sport",
@@ -175,7 +191,7 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
         "date": "2026-12-02T23:58:36.000Z",
         "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ac/live/4c6396e0-ee9c-11f1-84ef-d165e8353ef2.jpg"
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fa0/live/d4cb24f0-eef4-11f1-a094-5fdc692f3e33.jpg"
       },
       {
         "title": "Iraola hails 'big moment' for match-winner Barcola",
@@ -206,15 +222,6 @@
         "date": "2026-12-02T21:50:10.000Z",
         "source": "The Guardian",
         "image": "https://i.guim.co.uk/img/media/727944692ac287b6c954c424cd0efc4e1eab3e7b/204_0_2898_2319/master/2898.jpg?width=700&quality=85&auto=format&fit=max&s=63625f8db377f2fd6e57dae336260345"
-      }
-    ],
-    "Leny Yoro": [
-      {
-        "title": "Premier League panel backs Yoro red despite FA overturning ban",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-02T13:26:56.000Z",
-        "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6250/live/db25bcb0-e8c9-11f1-ac76-db9e97f93d67.jpg"
       }
     ],
     "Jacob Ramsey": [
@@ -260,13 +267,13 @@
         "image": "https://i.guim.co.uk/img/media/8e736721d2833cfe0be43841529c236c7dbde18a/288_0_3963_3171/master/3963.jpg?width=700&quality=85&auto=format&fit=max&s=b1a302338be7fc67ab9f47d6b2e7c275"
       }
     ],
-    "Tarik Muharemović": [
+    "Jack Clarke": [
       {
-        "title": "Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’",
-        "link": "https://www.theguardian.com/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents",
-        "date": "2026-11-27T09:57:44.000Z",
-        "source": "The Guardian",
-        "image": "https://i.guim.co.uk/img/media/ee5d6cfb9e77f66ca605015688ea4741b60595b3/1518_461_6586_5269/master/6586.jpg?width=700&quality=85&auto=format&fit=max&s=a4d8e144e5842e10179f5de7c47c22a4"
+        "title": "Clarke 'one phone call away' from return to management",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-03T10:20:25.000Z",
+        "source": "BBC Sport",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08c8/live/09a40300-ef03-11f1-99b6-a35a62fa4264.jpg"
       }
     ],
     "Jørgen Strand Larsen": [
