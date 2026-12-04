@@ -1,78 +1,61 @@
 {
-  "updated": "2026-12-03T12:03:38.509Z",
-  "lastChange": "2026-12-03T02:15:44.250Z",
-  "summary": "Liverpool moved up to 3rd place after beating Sunderland 2-1 at home. Brighton Hove dropped to 4th following a 0-0 draw with Bournemouth away. Chelsea climbed to 8th after a 2-1 win over Crystal Palace at home. Newcastle rose to 9th by defeating Man United 2-1 at home. Hull City slipped to 10th after a 1-1 draw with Nottingham at home. Tottenham fell to 11th despite a 2-0 win over Sunderland away. Aston Villa moved up to 12th with a 2-1 victory against Everton at home. Everton dropped to 13th after losing 1-2 to Aston Villa away. Erling Haaland",
+  "updated": "2026-12-04T04:16:59.277Z",
+  "lastChange": "2026-12-04T04:16:56.519Z",
+  "summary": "Tottenham climbed to 8th after a 1-1 draw with Fulham at home, while Chelsea dropped to 9th following a 2-1 win over Crystal Palace. Newcastle moved down to 10th despite a 2-1 victory against Manchester United at home, and Hull City fell to 11th after a 1-1 home draw with Nottingham. Fulham rose to 16th with a 1-1 away draw against Tottenham, and Ipswich Town slipped to 17th after a 2-0 away defeat to Coventry City.",
   "items": [
-    "Liverpool moved from 4 to 3 (Beat Sunderland 2-1 at home)",
-    "Brighton Hove moved from 3 to 4 (Drew 0-0 with Bournemouth away)",
-    "Chelsea moved from 11 to 8 (Beat Crystal Palace 2-1 at home)",
-    "Newcastle moved from 12 to 9 (Beat Man United 2-1 at home)",
-    "Hull City moved from 9 to 10 (Drew 1-1 with Nottingham at home)",
-    "Tottenham moved from 8 to 11 (Beat Sunderland 2-0 away)",
-    "Aston Villa moved from 13 to 12 (Beat Everton 2-1 at home)",
-    "Everton moved from 10 to 13 (Lost 1-2 to Aston Villa away)",
-    "Erling Haaland scored 1 more (now 11)"
+    "Tottenham moved from 11 to 8 (Drew 1-1 with Fulham at home)",
+    "Chelsea moved from 8 to 9 (Beat Crystal Palace 2-1 at home)",
+    "Newcastle moved from 9 to 10 (Beat Man United 2-1 at home)",
+    "Hull City moved from 10 to 11 (Drew 1-1 with Nottingham at home)",
+    "Fulham moved from 17 to 16 (Drew 1-1 with Tottenham away)",
+    "Ipswich Town moved from 16 to 17 (Lost 0-2 to Coventry City away)"
   ],
   "moves": [
     {
-      "club": "Liverpool",
-      "crest": "https://crests.football-data.org/64.png",
-      "from": 4,
-      "to": 3,
-      "reason": "Beat Sunderland 2-1 at home"
-    },
-    {
-      "club": "Brighton Hove",
-      "crest": "https://crests.football-data.org/397.png",
-      "from": 3,
-      "to": 4,
-      "reason": "Drew 0-0 with Bournemouth away"
+      "club": "Tottenham",
+      "crest": "https://crests.football-data.org/73.png",
+      "from": 11,
+      "to": 8,
+      "reason": "Drew 1-1 with Fulham at home"
     },
     {
       "club": "Chelsea",
       "crest": "https://crests.football-data.org/61.png",
-      "from": 11,
-      "to": 8,
+      "from": 8,
+      "to": 9,
       "reason": "Beat Crystal Palace 2-1 at home"
     },
     {
       "club": "Newcastle",
       "crest": "https://crests.football-data.org/67.png",
-      "from": 12,
-      "to": 9,
+      "from": 9,
+      "to": 10,
       "reason": "Beat Man United 2-1 at home"
     },
     {
       "club": "Hull City",
       "crest": "https://crests.football-data.org/322.png",
-      "from": 9,
-      "to": 10,
+      "from": 10,
+      "to": 11,
       "reason": "Drew 1-1 with Nottingham at home"
     },
     {
-      "club": "Tottenham",
-      "crest": "https://crests.football-data.org/73.png",
-      "from": 8,
-      "to": 11,
-      "reason": "Beat Sunderland 2-0 away"
+      "club": "Fulham",
+      "crest": "https://crests.football-data.org/63.png",
+      "from": 17,
+      "to": 16,
+      "reason": "Drew 1-1 with Tottenham away"
     },
     {
-      "club": "Aston Villa",
-      "crest": "https://crests.football-data.org/58.png",
-      "from": 13,
-      "to": 12,
-      "reason": "Beat Everton 2-1 at home"
-    },
-    {
-      "club": "Everton",
-      "crest": "https://crests.football-data.org/62.png",
-      "from": 10,
-      "to": 13,
-      "reason": "Lost 1-2 to Aston Villa away"
+      "club": "Ipswich Town",
+      "crest": "https://crests.football-data.org/349.png",
+      "from": 16,
+      "to": 17,
+      "reason": "Lost 0-2 to Coventry City away"
     }
   ],
   "players": {
-    "windowDays": 8,
+    "windowDays": 9,
     "risers": [],
     "fallers": []
   }

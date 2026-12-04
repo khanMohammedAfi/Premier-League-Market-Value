@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T12:03:20.390Z",
+  "updated": "2026-12-04T04:16:40.800Z",
   "week": {
-    "since": "2026-11-26",
+    "since": "2026-11-27",
     "leaders": [
       {
         "name": "Harvey Barnes",
@@ -16,6 +16,11 @@
       {
         "name": "Oliver McBurnie",
         "team": "Hull City",
+        "goals": 2
+      },
+      {
+        "name": "Rodrigo Muniz",
+        "team": "Fulham",
         "goals": 2
       },
       {
@@ -47,11 +52,6 @@
         "name": "Callum Wilson",
         "team": "Brentford",
         "goals": 2
-      },
-      {
-        "name": "João Gomes",
-        "team": "Aston Villa",
-        "goals": 2
       }
     ]
   },
@@ -79,6 +79,11 @@
         "goals": 1
       },
       {
+        "name": "Rodrigo Muniz",
+        "team": "Fulham",
+        "goals": 1
+      },
+      {
         "name": "Enzo Fernández",
         "team": "Man City",
         "goals": 1
@@ -101,11 +106,6 @@
       {
         "name": "Eberechi Eze",
         "team": "Arsenal",
-        "goals": 1
-      },
-      {
-        "name": "João Gomes",
-        "team": "Aston Villa",
         "goals": 1
       }
     ]

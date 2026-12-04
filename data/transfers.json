@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "player": "Rashford",
@@ -34,7 +34,7 @@
       "stage": "talks",
       "source": "懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9udUhnS2ZJNlQ4Ti1ZWTNuY25qbTBDWFc1U2hhWmM1M2lhUnl0QlVDRmU3dnpydkZfdmUzeDFXN0pEXzBJYjdEQnBHWG1Zd3c?oc=5",
-      "summary": "Manchester United have opened talks with Real Madrid over JJ Gabriel's January transfer fee.",
+      "summary": "Manchester United open Real Madrid talks over JJ Gabriel January transfer fee.",
       "date": "2026-12-03"
     },
     {
@@ -47,6 +47,30 @@
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNa3B4VXJ6b0tPdkcycExqbDBaN1p2MGRCM2M5ZlZ2Zkc4TGprSmJhSU5kblQ5SFB5VTlaYkEyaFdNNlNteWc1emY4YUxUSVpoOTFHTTNKRjBmcnhGRzY3QjBKSmp5elYxYTktb0VURmw2cEhibGw2RDBtMER2Z2Vsb3dPN2d2eWtIWDJlY0FLWFhTc1JpSW1ObndURVR0SGtYQWVhQXpvUkVWcm1SOG1qUmczZllxRkJWY0luVlFvOVd2VkJIMzVUbFRCRUtkNEQzeFRBZW9rVWloRzRiMjc2bFVmOFh2RXVvbHV3ZjNUWW9ZMnFTQzUzaDUwUy1lOTUxT1JFMlBJenBmNXlHSUhWVm1RblljWTNFUHkxWEMtMS1rb1JoZURfY2pTSDZvZw?oc=5",
       "summary": "Arsenal reportedly ready to compete with Manchester United to sign Como star Nico Paz.",
+      "date": "2026-12-03"
+    },
+    {
+      "player": "Alex Scott",
+      "from": "Bournemouth",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p503139.png",
+      "to": "Chelsea",
+      "type": "contract",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea set to offer Alex Scott a long-term contract.",
+      "date": "2026-12-03"
+    },
+    {
+      "player": "Malik Tillman",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwN2Rfakl6Wk9Ta01QS0JjUHIxSWVWV2RxYkMwTnVLZ2NNMGZMTHl4RFgzNDVweUJyTC1JWG1pdU0yYWRkS01HNVktd0xsa2c?oc=5",
+      "summary": "Man United linked with Malik Tillman as Pochettino handed January transfer control.",
       "date": "2026-12-03"
     },
     {
@@ -120,30 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUhTY2U1Z0NvSjN2TG5OeDRnQ0gyQWxyV0gybjZ4UUJCQjh3TTl1MlFPdXlhSlpYQXJiSC1GaFlBaVNYREhWa09vQUdZNTd2UDJvOXNKNjR1c1pTb2YxalJOQXM1ejdhY2p1ZjJwRE93bnUxT3dZb1c2emhOcVE0UEdSMlBfQ0J2OFVIVW8zUjdoNDcxM3V3?oc=5",
       "summary": "Manchester United eye Oliver Provstgaard as Lazio's transfer stance emerges.",
       "date": "2026-12-01"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Three Premier League clubs",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3NReVE1LTk4LTNRcmw4VU5EOENFMFdMQzlpeEF1X2o0ODYzTmlrNzJWbTVMaXRULXhkdm5zN2hNYTJLakx6VW42aEJWaFZpaVhxcHFCNnNuckNJSWJjS0QwcW9SR3NJV0JXcE8wVHg4aXZ0aV8yR0ptUERjWWRpaFRXUDIxY3F1dHN6ZHduRm5lY1NfaDRFTk1oa25nZw?oc=5",
-      "summary": "Three Premier League clubs eye Tottenham forward Richarlison for transfer.",
-      "date": "2026-12-01"
-    },
-    {
-      "player": "Alejandro Balde",
-      "from": "Barcelona",
-      "photo": null,
-      "to": "Liverpool",
-      "type": "loan",
-      "stage": "talks",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qeEljU3JDSUJvc292MWVHMmpSOWlHY0ZKN3BsbG5aZURYenVqdmpGLXZwaEhFeE5UV284Tm80U1liX0d2UTR4NzJ2eU51Znc?oc=5",
-      "summary": "Liverpool hold talks over loan move for Barcelona's Alejandro Balde.",
-      "date": "2026-11-30"
     }
   ]
 }

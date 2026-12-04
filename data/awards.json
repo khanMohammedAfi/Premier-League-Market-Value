@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:03:22.125Z",
+  "updated": "2026-12-04T04:16:42.740Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -52,12 +52,12 @@
       "crest": "https://crests.football-data.org/67.png"
     },
     {
-      "team": "Hull City AFC",
+      "team": "Tottenham Hotspur FC",
       "played": 4,
       "won": 2,
       "points": 7,
-      "manager": "Sergej Jakirović",
-      "crest": "https://crests.football-data.org/322.png"
+      "manager": "Roberto De Zerbi",
+      "crest": "https://crests.football-data.org/73.png"
     }
   ]
 }

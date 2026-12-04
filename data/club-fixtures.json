@@ -1678,7 +1678,7 @@
   },
   {
     "date": "2026-12-03T20:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 13,
     "homeId": 73,
     "home": "Tottenham",
@@ -1686,8 +1686,8 @@
     "awayId": 63,
     "away": "Fulham",
     "awayCrest": "https://crests.football-data.org/63.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-05T12:30:00Z",
