@@ -2,6 +2,30 @@
   "updated": "2026-12-04",
   "items": [
     {
+      "player": "Max Dowman",
+      "from": "Arsenal",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p616077.png",
+      "to": "Arsenal",
+      "type": "loan",
+      "stage": "interest",
+      "source": "Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlk4aE5CbkxXbHRCR3NYa1d6V0pYSDlLSEthQnZhdzhpUGNuQmg3LVM0bHFVYl80UGFBMXRIeFN3clVFVXVldTRoUVNiNWpaMHVoS3F6cUdDU2dBcGV0dEZsLVBsaTY4WWRSMlpKRjIyTGYxR3BGekNGNjAxb2tCVXZGS1hzRkdaTGxoMW5ZWm51SE5VNnBkMndIeGJPTDg4amU2dDFTSkt3b2xv0gGyAUFVX3lxTFB4ZmNmTlhQZUgzSl84T0tmWDBsS0c5QXFBQ2czUUtPNl9TWmEyWkh2T2lYQ0NkelR4ajdfWVpHUkUzZXltbHJRUFJDa0xCNlhiNDlPWVlIcU0xQUVjLWptMExsRGxqaXRHMC1sbldwUVNSdklONWp6YjVpeE5xT1FmVF9sMkhqSnVUdHA1MnJwX0I2T2ZEbG94Q1JjVDJmWEViQmlzMWwxMlpWZ05CSF90SGc?oc=5",
+      "summary": "Mikel Arteta confirms no loan decision yet on Max Dowman after limited minutes.",
+      "date": "2026-12-04"
+    },
+    {
+      "player": "Giovanni Leoni",
+      "from": "Liverpool",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p647681.png",
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XdkZKSGw2Q0xtTUZqMUwzZUlXQlpoVjQzeE1BdC1vcHRSeXVuS1ZnZHhQUkRXSlJPdEwxTk1ha1RqbFMzd0NqWGFNSGtncHc?oc=5",
+      "summary": "Liverpool will not let Giovanni Leoni leave in January transfer window.",
+      "date": "2026-12-04"
+    },
+    {
       "player": "Rashford",
       "from": "Unknown club",
       "photo": null,
@@ -74,6 +98,30 @@
       "date": "2026-12-03"
     },
     {
+      "player": "Taty Castellanos",
+      "from": "West Ham",
+      "photo": null,
+      "to": "Everton",
+      "type": "loan",
+      "stage": "talks",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvQ2J0SjVRb1lad0pXYzExb0VZUngzVVJxRHp4b09xamU1UGZ6UVZiRVJMTXZqdzJtSWM4ZnpUTDF2SjJhYkFGVF9mTjZnTHc?oc=5",
+      "summary": "Everton eye loan-to-buy January deal for West Ham striker Taty Castellanos.",
+      "date": "2026-12-03"
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "from": "Aston Villa",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
+      "to": "Getafe",
+      "type": "loan",
+      "stage": "interest",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zRkJ0dmg3dlpmR0l0eEZ3WGtiMmFCWkRGbWZKSGdqRHMzM2xENFBQOWwyX1FsYjVPQktKUnZwTkc5dXEzT3NKZnRxYjZsYk0?oc=5",
+      "summary": "Getafe eye loan exit for Alejandro Garnacho from Aston Villa after few appearances.",
+      "date": "2026-12-03"
+    },
+    {
       "player": "Richarlison",
       "from": "Tottenham",
       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
@@ -96,54 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZTRKRlVwX0lwSG9vN0hiNG0yamxVQkhBMXpCX2lCc2h3YlhHaFI0QVBJT2ZzY3ZWMzNUdUN1T3BZOE5uU3lmY3FJR1Z1Ymd1VnQ5NjNYNmJmdkJZdE9lX1hLNnZ3TzZR?oc=5",
       "summary": "Alejandro Garnacho linked with Chelsea and Aston Villa in transfer rumors.",
       "date": "2026-12-02"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football London",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVndIZGtwa19KdG1adWI5NzhsQVhRSW1MMnphSkF6UnlZM1U0Vk5fU2RMaWwtUkE5QkxJOTBaWjFjX1N1dmlLZVA0VnVNM25Bel9HdXVLZ0w3S2ZwbmZoTGkzVUFwRFRRQUJidVF4bExmMDU1Y2pESFBrTGphc1Fhb3YtaW1ib19NYUMzb2dVX3B1MVE0cHppeGxOSmtoMjZ3MEhqRTNnTdIBrAFBVV95cUxQbzQ5TTJZakN6OWp4bzBuTmlVMmNQSXE3dnlmZjFyd3VTbjRvRERUZUlvMkhRTDIwQ2YtdXlaM1ZoMXRlOW9meThXSTZRVFZHYWI3cC1fT1k3ZzN1Ujd2bTZjdmN0R0pvbGd2bGd0Q1lMTXphVW9WalAtVkpmNEhkSm5iWGtuMkdpV0dkRWxlejBQdmxhcFRqNTFxT2JEamZkOF9YLW5rbkZzbkVm?oc=5",
-      "summary": "Richarlison drops subtle transfer hint towards Manchester United; Tottenham faces triple January decision.",
-      "date": "2026-12-01"
-    },
-    {
-      "player": "Alejandro Garnacho",
-      "from": "Aston Villa",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
-      "to": "Aston Villa",
-      "type": "loan",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Getafe would consider Alejandro Garnacho return; Bayern want Ngumoha; Man Utd interested in Spain striker.",
-      "date": "2026-12-01"
-    },
-    {
-      "player": "Ethan Nwaneri",
-      "from": "Borussia Dortmund",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "loan",
-      "stage": "interest",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYVmJlV2VuTWdSSGR3UkdfbHR3YXRHWVRlMTV4MHZaUm1OZFhmYlN1R2lxVjRDdG0xNmthclJDb1BaRnduTzBHbmliYy1JYjQ?oc=5",
-      "summary": "Arsenal yet to decide on recalling Ethan Nwaneri from loan at Borussia Dortmund.",
-      "date": "2026-12-01"
-    },
-    {
-      "player": "Oliver Provstgaard",
-      "from": "Lazio",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUhTY2U1Z0NvSjN2TG5OeDRnQ0gyQWxyV0gybjZ4UUJCQjh3TTl1MlFPdXlhSlpYQXJiSC1GaFlBaVNYREhWa09vQUdZNTd2UDJvOXNKNjR1c1pTb2YxalJOQXM1ejdhY2p1ZjJwRE93bnUxT3dZb1c2emhOcVE0UEdSMlBfQ0J2OFVIVW8zUjdoNDcxM3V3?oc=5",
-      "summary": "Manchester United eye Oliver Provstgaard as Lazio's transfer stance emerges.",
-      "date": "2026-12-01"
     }
   ]
 }
