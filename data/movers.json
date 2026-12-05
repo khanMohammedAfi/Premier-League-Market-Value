@@ -1,57 +1,82 @@
 {
-  "updated": "2026-12-05T11:56:56.058Z",
-  "lastChange": "2026-12-04T04:16:56.519Z",
-  "summary": "Tottenham climbed to 8th after a 1-1 draw with Fulham at home, while Chelsea dropped to 9th following a 2-1 win over Crystal Palace. Newcastle moved down to 10th despite a 2-1 victory against Manchester United at home, and Hull City fell to 11th after a 1-1 home draw with Nottingham. Fulham rose to 16th with a 1-1 away draw against Tottenham, and Ipswich Town slipped to 17th after a 2-0 away defeat to Coventry City.",
+  "updated": "2026-12-05T18:25:38.885Z",
+  "lastChange": "2026-12-05T18:25:36.176Z",
+  "summary": "Leeds United climbed from 7th to 5th after a 2-1 win over Ipswich Town at home. Chelsea rose from 9th to 6th following a 3-0 victory against Liverpool at home. Bournemouth dropped from 5th to 7th after a 0-2 home defeat to Hull City. Brentford slipped from 6th to 8th with a 1-1 home draw against Arsenal. Hull City moved up from 11th to 9th after a 2-0 away win at Bournemouth. Tottenham fell from 8th to 10th after a 1-1 home draw with Fulham. Newcastle dropped from 10th to 11th despite a ",
   "items": [
-    "Tottenham moved from 11 to 8 (Drew 1-1 with Fulham at home)",
-    "Chelsea moved from 8 to 9 (Beat Crystal Palace 2-1 at home)",
-    "Newcastle moved from 9 to 10 (Beat Man United 2-1 at home)",
-    "Hull City moved from 10 to 11 (Drew 1-1 with Nottingham at home)",
-    "Fulham moved from 17 to 16 (Drew 1-1 with Tottenham away)",
-    "Ipswich Town moved from 16 to 17 (Lost 0-2 to Coventry City away)"
+    "Leeds United moved from 7 to 5 (Beat Ipswich Town 2-1 at home)",
+    "Chelsea moved from 9 to 6 (Beat Liverpool 3-0 at home)",
+    "Bournemouth moved from 5 to 7 (Lost 0-2 to Hull City at home)",
+    "Brentford moved from 6 to 8 (Drew 1-1 with Arsenal at home)",
+    "Hull City moved from 11 to 9 (Beat Bournemouth 2-0 away)",
+    "Tottenham moved from 8 to 10 (Drew 1-1 with Fulham at home)",
+    "Newcastle moved from 10 to 11 (Beat Man United 2-1 at home)",
+    "Man United moved from 19 to 18 (Lost 1-2 to Newcastle away)",
+    "Sunderland moved from 18 to 19 (Lost 1-2 to Liverpool away)",
+    "Bruno Fernandes scored 1 more (now 5)"
   ],
   "moves": [
     {
-      "club": "Tottenham",
-      "crest": "https://crests.football-data.org/73.png",
-      "from": 11,
-      "to": 8,
-      "reason": "Drew 1-1 with Fulham at home"
+      "club": "Leeds United",
+      "crest": "https://crests.football-data.org/341.png",
+      "from": 7,
+      "to": 5,
+      "reason": "Beat Ipswich Town 2-1 at home"
     },
     {
       "club": "Chelsea",
       "crest": "https://crests.football-data.org/61.png",
-      "from": 8,
-      "to": 9,
-      "reason": "Beat Crystal Palace 2-1 at home"
+      "from": 9,
+      "to": 6,
+      "reason": "Beat Liverpool 3-0 at home"
     },
     {
-      "club": "Newcastle",
-      "crest": "https://crests.football-data.org/67.png",
-      "from": 9,
-      "to": 10,
-      "reason": "Beat Man United 2-1 at home"
+      "club": "Bournemouth",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "from": 5,
+      "to": 7,
+      "reason": "Lost 0-2 to Hull City at home"
+    },
+    {
+      "club": "Brentford",
+      "crest": "https://crests.football-data.org/402.png",
+      "from": 6,
+      "to": 8,
+      "reason": "Drew 1-1 with Arsenal at home"
     },
     {
       "club": "Hull City",
       "crest": "https://crests.football-data.org/322.png",
+      "from": 11,
+      "to": 9,
+      "reason": "Beat Bournemouth 2-0 away"
+    },
+    {
+      "club": "Tottenham",
+      "crest": "https://crests.football-data.org/73.png",
+      "from": 8,
+      "to": 10,
+      "reason": "Drew 1-1 with Fulham at home"
+    },
+    {
+      "club": "Newcastle",
+      "crest": "https://crests.football-data.org/67.png",
       "from": 10,
       "to": 11,
-      "reason": "Drew 1-1 with Nottingham at home"
+      "reason": "Beat Man United 2-1 at home"
     },
     {
-      "club": "Fulham",
-      "crest": "https://crests.football-data.org/63.png",
-      "from": 17,
-      "to": 16,
-      "reason": "Drew 1-1 with Tottenham away"
+      "club": "Man United",
+      "crest": "https://crests.football-data.org/66.png",
+      "from": 19,
+      "to": 18,
+      "reason": "Lost 1-2 to Newcastle away"
     },
     {
-      "club": "Ipswich Town",
-      "crest": "https://crests.football-data.org/349.png",
-      "from": 16,
-      "to": 17,
-      "reason": "Lost 0-2 to Coventry City away"
+      "club": "Sunderland",
+      "crest": "https://crests.football-data.org/71.png",
+      "from": 18,
+      "to": 19,
+      "reason": "Lost 1-2 to Liverpool away"
     }
   ],
   "players": {
