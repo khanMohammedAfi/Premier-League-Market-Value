@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:22:35.838Z",
+  "updated": "2026-12-05T11:56:56.058Z",
   "lastChange": "2026-12-04T04:16:56.519Z",
   "summary": "Tottenham climbed to 8th after a 1-1 draw with Fulham at home, while Chelsea dropped to 9th following a 2-1 win over Crystal Palace. Newcastle moved down to 10th despite a 2-1 victory against Manchester United at home, and Hull City fell to 11th after a 1-1 home draw with Nottingham. Fulham rose to 16th with a 1-1 away draw against Tottenham, and Ipswich Town slipped to 17th after a 2-0 away defeat to Coventry City.",
   "items": [
@@ -55,7 +55,7 @@
     }
   ],
   "players": {
-    "windowDays": 9,
+    "windowDays": 10,
     "risers": [],
     "fallers": []
   }

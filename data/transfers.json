@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "player": "Dan Burn",
+      "from": "Newcastle",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p78916.png",
+      "to": "Newcastle United",
+      "type": "contract",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+      "summary": "Newcastle United captain Dan Burn signs new contract until summer 2028.",
+      "date": "2026-12-05"
+    },
     {
       "player": "Max Dowman",
       "from": "Arsenal",
@@ -131,18 +143,6 @@
       "source": "Cartilage Free Captain",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPM01WZjFmNnBoeUtpV2N3NDJBNGIxTEVxS243aGhtc095UGVWc3RLckpacGNERFBZUEJjZGc4U3hGSmVESGd0dWZ1S1BHMjVLdndveW1EZHFFSVVoTXZ0ZDFvaTFPTzdFM1dWQmdRVHE5Y3g3YXEzeWlFcU9CTHNzVGxSVlNHN1JhWUQ1TzBBU1dSelE5dHJMZENOcUxuUU1RcmczaWY1S1dpRmhnSVk4RDVFUUFZREVnQ211UjFVU1hzTTBIa2pNUy1XSkZfQUo3TXBaVlktcHU0Nzd1QXJmdTVkOFYyVHRySFo4NkRkNW9rQ0RGMW0wbFlnNzRvdV8wcWNsNm1nZlI?oc=5",
       "summary": "Richarlison is eyed by several Premier League clubs for a potential January move.",
-      "date": "2026-12-02"
-    },
-    {
-      "player": "Alejandro Garnacho",
-      "from": "Aston Villa",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
-      "to": "Chelsea or Aston Villa",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZTRKRlVwX0lwSG9vN0hiNG0yamxVQkhBMXpCX2lCc2h3YlhHaFI0QVBJT2ZzY3ZWMzNUdUN1T3BZOE5uU3lmY3FJR1Z1Ymd1VnQ5NjNYNmJmdkJZdE9lX1hLNnZ3TzZR?oc=5",
-      "summary": "Alejandro Garnacho linked with Chelsea and Aston Villa in transfer rumors.",
       "date": "2026-12-02"
     }
   ]

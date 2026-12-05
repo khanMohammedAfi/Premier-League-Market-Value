@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T18:22:17.921Z",
+  "updated": "2026-12-05T11:56:41.919Z",
   "week": {
-    "since": "2026-11-27",
+    "since": "2026-11-28",
     "leaders": [
       {
         "name": "Harvey Barnes",
@@ -24,11 +24,6 @@
         "goals": 2
       },
       {
-        "name": "Morgan Gibbs-White",
-        "team": "Nottingham",
-        "goals": 2
-      },
-      {
         "name": "Enzo Fernández",
         "team": "Man City",
         "goals": 2
@@ -39,19 +34,24 @@
         "goals": 2
       },
       {
-        "name": "Emanuel Emegha",
-        "team": "Chelsea",
+        "name": "Brandon Thomas-Asante",
+        "team": "Coventry City",
         "goals": 2
       },
       {
-        "name": "Sean Longstaff",
-        "team": "Leeds United",
-        "goals": 2
+        "name": "Marcus Tavernier",
+        "team": "Bournemouth",
+        "goals": 1
       },
       {
-        "name": "Callum Wilson",
-        "team": "Brentford",
-        "goals": 2
+        "name": "Kai Havertz",
+        "team": "Arsenal",
+        "goals": 1
+      },
+      {
+        "name": "Dominik Szoboszlai",
+        "team": "Liverpool",
+        "goals": 1
       }
     ]
   },

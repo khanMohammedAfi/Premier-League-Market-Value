@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:22:26.766Z",
+  "updated": "2026-12-05T11:56:49.620Z",
   "model": {
     "type": "ridge regression on log(market value)",
     "inputs": "age, position, goals per 90, assists per 90, minutes played, club strength",
@@ -65,8 +65,8 @@
       "club": "Man City",
       "position": "MF",
       "value": 10000000,
-      "fair": 17500000,
-      "diffPct": 75,
+      "fair": 18000000,
+      "diffPct": 80,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -26
@@ -120,8 +120,8 @@
       "club": "Crystal Palace",
       "position": "DF",
       "value": 15000000,
-      "fair": 20500000,
-      "diffPct": 37,
+      "fair": 21000000,
+      "diffPct": 40,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -15
@@ -153,8 +153,8 @@
       "club": "Arsenal",
       "position": "MF",
       "value": 70000000,
-      "fair": 56000000,
-      "diffPct": -20,
+      "fair": 56500000,
+      "diffPct": -19,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -208,11 +208,11 @@
       "club": "Fulham",
       "position": "DF",
       "value": 8000000,
-      "fair": 10500000,
-      "diffPct": 31,
+      "fair": 8500000,
+      "diffPct": 6,
       "label": null,
       "ageOutlook": "Down",
-      "ageOutlookPct": -20
+      "ageOutlookPct": -23
     },
     "1859": {
       "name": "Dejan Kulusevski",
@@ -230,8 +230,8 @@
       "club": "Tottenham",
       "position": "MF",
       "value": 20000000,
-      "fair": 23500000,
-      "diffPct": 18,
+      "fair": 24000000,
+      "diffPct": 20,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -395,8 +395,8 @@
       "club": "Man United",
       "position": "DF",
       "value": 8000000,
-      "fair": 8500000,
-      "diffPct": 6,
+      "fair": 9000000,
+      "diffPct": 13,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -28
@@ -406,8 +406,8 @@
       "club": "Bournemouth",
       "position": "MF",
       "value": 11000000,
-      "fair": 14500000,
-      "diffPct": 32,
+      "fair": 15000000,
+      "diffPct": 36,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -527,8 +527,8 @@
       "club": "Crystal Palace",
       "position": "MF",
       "value": 6000000,
-      "fair": 10500000,
-      "diffPct": 75,
+      "fair": 11000000,
+      "diffPct": 83,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -26
@@ -549,8 +549,8 @@
       "club": "Fulham",
       "position": "DF",
       "value": 22000000,
-      "fair": 13000000,
-      "diffPct": -41,
+      "fair": 13500000,
+      "diffPct": -39,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -582,8 +582,8 @@
       "club": "Fulham",
       "position": "DF",
       "value": 22000000,
-      "fair": 16000000,
-      "diffPct": -27,
+      "fair": 15500000,
+      "diffPct": -30,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -780,8 +780,8 @@
       "club": "Coventry City",
       "position": "DF",
       "value": 3000000,
-      "fair": 3800000,
-      "diffPct": 27,
+      "fair": 3900000,
+      "diffPct": 30,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -28
@@ -967,8 +967,8 @@
       "club": "Arsenal",
       "position": "DF",
       "value": 30000000,
-      "fair": 39000000,
-      "diffPct": 30,
+      "fair": 39500000,
+      "diffPct": 32,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -978,8 +978,8 @@
       "club": "Sunderland",
       "position": "DF",
       "value": 700000,
-      "fair": 5500000,
-      "diffPct": 686,
+      "fair": 6000000,
+      "diffPct": 757,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -26
@@ -1165,8 +1165,8 @@
       "club": "Man United",
       "position": "MF",
       "value": 25000000,
-      "fair": 26000000,
-      "diffPct": 4,
+      "fair": 26500000,
+      "diffPct": 6,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -1264,11 +1264,11 @@
       "club": "Aston Villa",
       "position": "MF",
       "value": 4000000,
-      "fair": 10500000,
-      "diffPct": 163,
+      "fair": 8000000,
+      "diffPct": 100,
       "label": null,
       "ageOutlook": "Down",
-      "ageOutlookPct": -26
+      "ageOutlookPct": -28
     },
     "7829": {
       "name": "Michael Keane",
@@ -1638,8 +1638,8 @@
       "club": "Ipswich Town",
       "position": "DF",
       "value": 8000000,
-      "fair": 12000000,
-      "diffPct": 50,
+      "fair": 12500000,
+      "diffPct": 56,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -1660,8 +1660,8 @@
       "club": "Aston Villa",
       "position": "MF",
       "value": 40000000,
-      "fair": 32000000,
-      "diffPct": -20,
+      "fair": 32500000,
+      "diffPct": -19,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -1715,8 +1715,8 @@
       "club": "Chelsea",
       "position": "DF",
       "value": 28000000,
-      "fair": 38500000,
-      "diffPct": 38,
+      "fair": 39000000,
+      "diffPct": 39,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -1924,8 +1924,8 @@
       "club": "Aston Villa",
       "position": "DF",
       "value": 22000000,
-      "fair": 17500000,
-      "diffPct": -20,
+      "fair": 18000000,
+      "diffPct": -18,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -1935,8 +1935,8 @@
       "club": "Ipswich Town",
       "position": "MF",
       "value": 25000000,
-      "fair": 16000000,
-      "diffPct": -36,
+      "fair": 16500000,
+      "diffPct": -34,
       "label": "Overvalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -15
@@ -2089,8 +2089,8 @@
       "club": "Brentford",
       "position": "MF",
       "value": 30000000,
-      "fair": 28500000,
-      "diffPct": -5,
+      "fair": 29000000,
+      "diffPct": -3,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -2210,8 +2210,8 @@
       "club": "Bournemouth",
       "position": "MF",
       "value": 8000000,
-      "fair": 10500000,
-      "diffPct": 31,
+      "fair": 11000000,
+      "diffPct": 38,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -23
@@ -2320,8 +2320,8 @@
       "club": "Nottingham",
       "position": "MF",
       "value": 15000000,
-      "fair": 16500000,
-      "diffPct": 10,
+      "fair": 17000000,
+      "diffPct": 13,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -15
@@ -2331,8 +2331,8 @@
       "club": "Man United",
       "position": "DF",
       "value": 40000000,
-      "fair": 25000000,
-      "diffPct": -37,
+      "fair": 25500000,
+      "diffPct": -36,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -15
@@ -2716,8 +2716,8 @@
       "club": "Man City",
       "position": "FW",
       "value": 55000000,
-      "fair": 79000000,
-      "diffPct": 44,
+      "fair": 79500000,
+      "diffPct": 45,
       "label": "Undervalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -2870,8 +2870,8 @@
       "club": "Crystal Palace",
       "position": "DF",
       "value": 28000000,
-      "fair": 29500000,
-      "diffPct": 5,
+      "fair": 30000000,
+      "diffPct": 7,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -2881,8 +2881,8 @@
       "club": "Everton",
       "position": "MF",
       "value": 45000000,
-      "fair": 29500000,
-      "diffPct": -34,
+      "fair": 30000000,
+      "diffPct": -33,
       "label": "Overvalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -2903,8 +2903,8 @@
       "club": "Brentford",
       "position": "DF",
       "value": 25000000,
-      "fair": 27000000,
-      "diffPct": 8,
+      "fair": 26500000,
+      "diffPct": 6,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -2936,8 +2936,8 @@
       "club": "Chelsea",
       "position": "FW",
       "value": 80000000,
-      "fair": 52000000,
-      "diffPct": -35,
+      "fair": 51500000,
+      "diffPct": -36,
       "label": "Overvalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -2958,8 +2958,8 @@
       "club": "Newcastle",
       "position": "MF",
       "value": 35000000,
-      "fair": 32000000,
-      "diffPct": -9,
+      "fair": 32500000,
+      "diffPct": -7,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -2969,8 +2969,8 @@
       "club": "Leeds United",
       "position": "MF",
       "value": 22000000,
-      "fair": 20500000,
-      "diffPct": -7,
+      "fair": 21000000,
+      "diffPct": -5,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -3101,8 +3101,8 @@
       "club": "Man City",
       "position": "DF",
       "value": 70000000,
-      "fair": 56500000,
-      "diffPct": -19,
+      "fair": 57500000,
+      "diffPct": -18,
       "label": null,
       "ageOutlook": "Flat",
       "ageOutlookPct": -2
@@ -3453,8 +3453,8 @@
       "club": "Fulham",
       "position": "FW",
       "value": 20000000,
-      "fair": 22000000,
-      "diffPct": 10,
+      "fair": 21500000,
+      "diffPct": 7,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -3541,8 +3541,8 @@
       "club": "Arsenal",
       "position": "FW",
       "value": 40000000,
-      "fair": 85000000,
-      "diffPct": 113,
+      "fair": 85500000,
+      "diffPct": 114,
       "label": "Undervalued",
       "ageOutlook": "Flat",
       "ageOutlookPct": -2
@@ -3563,8 +3563,8 @@
       "club": "Chelsea",
       "position": "MF",
       "value": 100000000,
-      "fair": 54500000,
-      "diffPct": -45,
+      "fair": 54000000,
+      "diffPct": -46,
       "label": null,
       "ageOutlook": "Flat",
       "ageOutlookPct": -2
@@ -3849,8 +3849,8 @@
       "club": "Everton",
       "position": "MF",
       "value": 16000000,
-      "fair": 29000000,
-      "diffPct": 81,
+      "fair": 29500000,
+      "diffPct": 84,
       "label": "Undervalued",
       "ageOutlook": "Flat",
       "ageOutlookPct": -2
@@ -3981,8 +3981,8 @@
       "club": "Newcastle",
       "position": "FW",
       "value": 28000000,
-      "fair": 37500000,
-      "diffPct": 34,
+      "fair": 37000000,
+      "diffPct": 32,
       "label": "Fairly valued",
       "ageOutlook": "Flat",
       "ageOutlookPct": 1
@@ -4168,8 +4168,8 @@
       "club": "Arsenal",
       "position": "DF",
       "value": 40000000,
-      "fair": 48500000,
-      "diffPct": 21,
+      "fair": 48000000,
+      "diffPct": 20,
       "label": null,
       "ageOutlook": "Flat",
       "ageOutlookPct": 5
@@ -4190,8 +4190,8 @@
       "club": "Nottingham",
       "position": "MF",
       "value": 18000000,
-      "fair": 41000000,
-      "diffPct": 128,
+      "fair": 41500000,
+      "diffPct": 131,
       "label": "Undervalued",
       "ageOutlook": "Flat",
       "ageOutlookPct": -2
@@ -4531,8 +4531,8 @@
       "club": "Chelsea",
       "position": "DF",
       "value": 40000000,
-      "fair": 23500000,
-      "diffPct": -41,
+      "fair": 24000000,
+      "diffPct": -40,
       "label": null,
       "ageOutlook": "Up",
       "ageOutlookPct": 12
@@ -4630,8 +4630,8 @@
       "club": "Newcastle",
       "position": "MF",
       "value": 25000000,
-      "fair": 32000000,
-      "diffPct": 28,
+      "fair": 32500000,
+      "diffPct": 30,
       "label": "Fairly valued",
       "ageOutlook": "Up",
       "ageOutlookPct": 12
@@ -4806,8 +4806,8 @@
       "club": "Chelsea",
       "position": "DF",
       "value": 35000000,
-      "fair": 26500000,
-      "diffPct": -24,
+      "fair": 26000000,
+      "diffPct": -26,
       "label": null,
       "ageOutlook": "Up",
       "ageOutlookPct": 9
@@ -4850,8 +4850,8 @@
       "club": "Man United",
       "position": "DF",
       "value": 5000000,
-      "fair": 4900000,
-      "diffPct": -2,
+      "fair": 4800000,
+      "diffPct": -4,
       "label": null,
       "ageOutlook": "Up",
       "ageOutlookPct": 16
@@ -5261,7 +5261,7 @@
       "diffPct": 186,
       "label": null,
       "ageOutlook": "Up",
-      "ageOutlookPct": 20
+      "ageOutlookPct": 21
     },
     "255239": {
       "name": "Antonín Kinský",
@@ -5290,8 +5290,8 @@
       "club": "Crystal Palace",
       "position": "DF",
       "value": 28000000,
-      "fair": 23000000,
-      "diffPct": -18,
+      "fair": 22500000,
+      "diffPct": -20,
       "label": null,
       "ageOutlook": "Up",
       "ageOutlookPct": 12
@@ -5327,7 +5327,7 @@
       "diffPct": -63,
       "label": null,
       "ageOutlook": "Up",
-      "ageOutlookPct": 20
+      "ageOutlookPct": 21
     },
     "264281": {
       "name": "Harrison Armstrong",
@@ -5382,7 +5382,7 @@
       "diffPct": -52,
       "label": null,
       "ageOutlook": "Up",
-      "ageOutlookPct": 20
+      "ageOutlookPct": 21
     },
     "270273": {
       "name": "Chema Andrés",
@@ -5444,11 +5444,11 @@
       "club": "Liverpool",
       "position": "FW",
       "value": 30000000,
-      "fair": 22500000,
-      "diffPct": -25,
+      "fair": 22000000,
+      "diffPct": -27,
       "label": null,
       "ageOutlook": "Up",
-      "ageOutlookPct": 20
+      "ageOutlookPct": 21
     },
     "274216": {
       "name": "Allan",
