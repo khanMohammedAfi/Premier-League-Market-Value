@@ -4,12 +4,12 @@
     "club": "Arsenal",
     "crest": "https://crests.football-data.org/57.png",
     "id": 57,
-    "played": 13,
+    "played": 14,
     "won": 9,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 1,
     "gd": 10,
-    "points": 30
+    "points": 31
   },
   {
     "position": 2,
@@ -112,27 +112,15 @@
     "club": "Tottenham",
     "crest": "https://crests.football-data.org/73.png",
     "id": 73,
-    "played": 13,
+    "played": 14,
     "won": 5,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 4,
     "gd": 3,
-    "points": 19
+    "points": 20
   },
   {
     "position": 11,
-    "club": "Newcastle",
-    "crest": "https://crests.football-data.org/67.png",
-    "id": 67,
-    "played": 13,
-    "won": 5,
-    "drawn": 4,
-    "lost": 4,
-    "gd": -1,
-    "points": 19
-  },
-  {
-    "position": 12,
     "club": "Aston Villa",
     "crest": "https://crests.football-data.org/58.png",
     "id": 58,
@@ -144,16 +132,28 @@
     "points": 19
   },
   {
+    "position": 12,
+    "club": "Newcastle",
+    "crest": "https://crests.football-data.org/67.png",
+    "id": 67,
+    "played": 14,
+    "won": 5,
+    "drawn": 4,
+    "lost": 5,
+    "gd": -2,
+    "points": 19
+  },
+  {
     "position": 13,
     "club": "Everton",
     "crest": "https://crests.football-data.org/62.png",
     "id": 62,
-    "played": 13,
+    "played": 14,
     "won": 4,
-    "drawn": 5,
+    "drawn": 6,
     "lost": 4,
     "gd": -3,
-    "points": 17
+    "points": 18
   },
   {
     "position": 14,
@@ -184,12 +184,12 @@
     "club": "Fulham",
     "crest": "https://crests.football-data.org/63.png",
     "id": 63,
-    "played": 13,
+    "played": 14,
     "won": 2,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 5,
     "gd": -3,
-    "points": 12
+    "points": 13
   },
   {
     "position": 17,
@@ -205,6 +205,18 @@
   },
   {
     "position": 18,
+    "club": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png",
+    "id": 71,
+    "played": 14,
+    "won": 3,
+    "drawn": 3,
+    "lost": 8,
+    "gd": -11,
+    "points": 12
+  },
+  {
+    "position": 19,
     "club": "Man United",
     "crest": "https://crests.football-data.org/66.png",
     "id": 66,
@@ -214,18 +226,6 @@
     "lost": 7,
     "gd": -12,
     "points": 11
-  },
-  {
-    "position": 19,
-    "club": "Sunderland",
-    "crest": "https://crests.football-data.org/71.png",
-    "id": 71,
-    "played": 13,
-    "won": 2,
-    "drawn": 3,
-    "lost": 8,
-    "gd": -12,
-    "points": 9
   },
   {
     "position": 20,

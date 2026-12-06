@@ -1782,7 +1782,7 @@
   },
   {
     "date": "2026-12-06T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeId": 67,
     "home": "Newcastle",
@@ -1790,12 +1790,12 @@
     "awayId": 71,
     "away": "Sunderland",
     "awayCrest": "https://crests.football-data.org/71.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-06T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeId": 62,
     "home": "Everton",
@@ -1803,12 +1803,12 @@
     "awayId": 63,
     "away": "Fulham",
     "awayCrest": "https://crests.football-data.org/63.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 2
   },
   {
     "date": "2026-12-06T16:30:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 14,
     "homeId": 73,
     "home": "Tottenham",
@@ -1816,8 +1816,8 @@
     "awayId": 57,
     "away": "Arsenal",
     "awayCrest": "https://crests.football-data.org/57.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-12T15:00:00Z",

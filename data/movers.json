@@ -1,34 +1,41 @@
 {
-  "updated": "2026-12-06T11:54:40.603Z",
-  "lastChange": "2026-12-06T11:54:38.119Z",
-  "summary": "Brentford climbed from 8th to 6th after a 1-1 draw with Manchester City at home. Chelsea dropped from 6th to 7th following a 3-0 home win over Liverpool, while Bournemouth fell from 7th to 8th after a 0-2 home loss to Hull City. Erling Haaland has scored one more goal, totaling 12.",
+  "updated": "2026-12-06T18:15:41.280Z",
+  "lastChange": "2026-12-06T18:15:38.298Z",
+  "summary": "Aston Villa moved up one position to 11th after a 3-3 draw with Crystal Palace at home. Newcastle dropped to 12th following a 0-1 home loss to Sunderland, who rose to 18th, while Manchester United fell to 19th after a 3-1 home win against Coventry City.",
   "items": [
-    "Brentford moved from 8 to 6 (Drew 1-1 with Man City at home)",
-    "Chelsea moved from 6 to 7 (Beat Liverpool 3-0 at home)",
-    "Bournemouth moved from 7 to 8 (Lost 0-2 to Hull City at home)",
-    "Erling Haaland scored 1 more (now 12)"
+    "Aston Villa moved from 12 to 11 (Drew 3-3 with Crystal Palace at home)",
+    "Newcastle moved from 11 to 12 (Lost 0-1 to Sunderland at home)",
+    "Sunderland moved from 19 to 18 (Beat Newcastle 1-0 away)",
+    "Man United moved from 18 to 19 (Beat Coventry City 3-1 at home)"
   ],
   "moves": [
     {
-      "club": "Brentford",
-      "crest": "https://crests.football-data.org/402.png",
-      "from": 8,
-      "to": 6,
-      "reason": "Drew 1-1 with Man City at home"
+      "club": "Aston Villa",
+      "crest": "https://crests.football-data.org/58.png",
+      "from": 12,
+      "to": 11,
+      "reason": "Drew 3-3 with Crystal Palace at home"
     },
     {
-      "club": "Chelsea",
-      "crest": "https://crests.football-data.org/61.png",
-      "from": 6,
-      "to": 7,
-      "reason": "Beat Liverpool 3-0 at home"
+      "club": "Newcastle",
+      "crest": "https://crests.football-data.org/67.png",
+      "from": 11,
+      "to": 12,
+      "reason": "Lost 0-1 to Sunderland at home"
     },
     {
-      "club": "Bournemouth",
-      "crest": "https://crests.football-data.org/bournemouth.png",
-      "from": 7,
-      "to": 8,
-      "reason": "Lost 0-2 to Hull City at home"
+      "club": "Sunderland",
+      "crest": "https://crests.football-data.org/71.png",
+      "from": 19,
+      "to": 18,
+      "reason": "Beat Newcastle 1-0 away"
+    },
+    {
+      "club": "Man United",
+      "crest": "https://crests.football-data.org/66.png",
+      "from": 18,
+      "to": 19,
+      "reason": "Beat Coventry City 3-1 at home"
     }
   ],
   "players": {
