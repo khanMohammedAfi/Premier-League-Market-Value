@@ -1,86 +1,38 @@
 {
-  "updated": "2026-12-05T18:25:38.885Z",
-  "lastChange": "2026-12-05T18:25:36.176Z",
-  "summary": "Leeds United climbed from 7th to 5th after a 2-1 win over Ipswich Town at home. Chelsea rose from 9th to 6th following a 3-0 victory against Liverpool at home. Bournemouth dropped from 5th to 7th after a 0-2 home defeat to Hull City. Brentford slipped from 6th to 8th with a 1-1 home draw against Arsenal. Hull City moved up from 11th to 9th after a 2-0 away win at Bournemouth. Tottenham fell from 8th to 10th after a 1-1 home draw with Fulham. Newcastle dropped from 10th to 11th despite a ",
+  "updated": "2026-12-06T11:54:40.603Z",
+  "lastChange": "2026-12-06T11:54:38.119Z",
+  "summary": "Brentford climbed from 8th to 6th after a 1-1 draw with Manchester City at home. Chelsea dropped from 6th to 7th following a 3-0 home win over Liverpool, while Bournemouth fell from 7th to 8th after a 0-2 home loss to Hull City. Erling Haaland has scored one more goal, totaling 12.",
   "items": [
-    "Leeds United moved from 7 to 5 (Beat Ipswich Town 2-1 at home)",
-    "Chelsea moved from 9 to 6 (Beat Liverpool 3-0 at home)",
-    "Bournemouth moved from 5 to 7 (Lost 0-2 to Hull City at home)",
-    "Brentford moved from 6 to 8 (Drew 1-1 with Arsenal at home)",
-    "Hull City moved from 11 to 9 (Beat Bournemouth 2-0 away)",
-    "Tottenham moved from 8 to 10 (Drew 1-1 with Fulham at home)",
-    "Newcastle moved from 10 to 11 (Beat Man United 2-1 at home)",
-    "Man United moved from 19 to 18 (Lost 1-2 to Newcastle away)",
-    "Sunderland moved from 18 to 19 (Lost 1-2 to Liverpool away)",
-    "Bruno Fernandes scored 1 more (now 5)"
+    "Brentford moved from 8 to 6 (Drew 1-1 with Man City at home)",
+    "Chelsea moved from 6 to 7 (Beat Liverpool 3-0 at home)",
+    "Bournemouth moved from 7 to 8 (Lost 0-2 to Hull City at home)",
+    "Erling Haaland scored 1 more (now 12)"
   ],
   "moves": [
     {
-      "club": "Leeds United",
-      "crest": "https://crests.football-data.org/341.png",
-      "from": 7,
-      "to": 5,
-      "reason": "Beat Ipswich Town 2-1 at home"
+      "club": "Brentford",
+      "crest": "https://crests.football-data.org/402.png",
+      "from": 8,
+      "to": 6,
+      "reason": "Drew 1-1 with Man City at home"
     },
     {
       "club": "Chelsea",
       "crest": "https://crests.football-data.org/61.png",
-      "from": 9,
-      "to": 6,
+      "from": 6,
+      "to": 7,
       "reason": "Beat Liverpool 3-0 at home"
     },
     {
       "club": "Bournemouth",
       "crest": "https://crests.football-data.org/bournemouth.png",
-      "from": 5,
-      "to": 7,
-      "reason": "Lost 0-2 to Hull City at home"
-    },
-    {
-      "club": "Brentford",
-      "crest": "https://crests.football-data.org/402.png",
-      "from": 6,
+      "from": 7,
       "to": 8,
-      "reason": "Drew 1-1 with Arsenal at home"
-    },
-    {
-      "club": "Hull City",
-      "crest": "https://crests.football-data.org/322.png",
-      "from": 11,
-      "to": 9,
-      "reason": "Beat Bournemouth 2-0 away"
-    },
-    {
-      "club": "Tottenham",
-      "crest": "https://crests.football-data.org/73.png",
-      "from": 8,
-      "to": 10,
-      "reason": "Drew 1-1 with Fulham at home"
-    },
-    {
-      "club": "Newcastle",
-      "crest": "https://crests.football-data.org/67.png",
-      "from": 10,
-      "to": 11,
-      "reason": "Beat Man United 2-1 at home"
-    },
-    {
-      "club": "Man United",
-      "crest": "https://crests.football-data.org/66.png",
-      "from": 19,
-      "to": 18,
-      "reason": "Lost 1-2 to Newcastle away"
-    },
-    {
-      "club": "Sunderland",
-      "crest": "https://crests.football-data.org/71.png",
-      "from": 18,
-      "to": 19,
-      "reason": "Lost 1-2 to Liverpool away"
+      "reason": "Lost 0-2 to Hull City at home"
     }
   ],
   "players": {
-    "windowDays": 10,
+    "windowDays": 11,
     "risers": [],
     "fallers": []
   }

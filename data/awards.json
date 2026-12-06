@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:25:21.482Z",
+  "updated": "2026-12-06T11:54:25.523Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -8,48 +8,40 @@
       "goals": 3
     },
     {
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
+      "name": "Erling Haaland",
+      "team": "Man City",
       "goals": 2
     },
     {
-      "name": "Harvey Barnes",
-      "team": "Newcastle",
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
       "goals": 2
     }
   ],
   "managerNominees": [
     {
-      "team": "Leeds United FC",
-      "played": 5,
-      "won": 4,
-      "points": 12,
-      "manager": "Daniel Farke",
-      "crest": "https://crests.football-data.org/341.png"
-    },
-    {
       "team": "Liverpool FC",
-      "played": 5,
+      "played": 4,
       "won": 3,
       "points": 10,
       "manager": "Andoni Iraola",
       "crest": "https://crests.football-data.org/64.png"
     },
     {
-      "team": "Hull City AFC",
-      "played": 5,
-      "won": 3,
-      "points": 10,
-      "manager": "Sergej Jakirović",
-      "crest": "https://crests.football-data.org/322.png"
-    },
-    {
       "team": "AFC Bournemouth",
-      "played": 5,
+      "played": 4,
       "won": 3,
       "points": 10,
       "manager": "Marco Rose",
       "crest": "https://crests.football-data.org/bournemouth.png"
+    },
+    {
+      "team": "Leeds United FC",
+      "played": 4,
+      "won": 3,
+      "points": 9,
+      "manager": "Daniel Farke",
+      "crest": "https://crests.football-data.org/341.png"
     },
     {
       "team": "Newcastle United FC",
@@ -58,6 +50,14 @@
       "points": 8,
       "manager": "Matthias Jaissle",
       "crest": "https://crests.football-data.org/67.png"
+    },
+    {
+      "team": "Tottenham Hotspur FC",
+      "played": 4,
+      "won": 2,
+      "points": 7,
+      "manager": "Roberto De Zerbi",
+      "crest": "https://crests.football-data.org/73.png"
     }
   ]
 }

@@ -1743,7 +1743,7 @@
   },
   {
     "date": "2026-12-05T16:35:00Z",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "matchday": 14,
     "homeId": 66,
     "home": "Man United",
@@ -1756,7 +1756,7 @@
   },
   {
     "date": "2026-12-05T17:30:00Z",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "matchday": 14,
     "homeId": 351,
     "home": "Nottingham",
@@ -1769,7 +1769,7 @@
   },
   {
     "date": "2026-12-05T20:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 14,
     "homeId": 402,
     "home": "Brentford",
@@ -1777,8 +1777,8 @@
     "awayId": 65,
     "away": "Man City",
     "awayCrest": "https://crests.football-data.org/65.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-06T14:00:00Z",

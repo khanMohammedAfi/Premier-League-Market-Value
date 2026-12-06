@@ -1,8 +1,13 @@
 {
-  "updated": "2026-12-05T18:25:20.235Z",
+  "updated": "2026-12-06T11:54:24.124Z",
   "week": {
-    "since": "2026-11-28",
+    "since": "2026-11-29",
     "leaders": [
+      {
+        "name": "Erling Haaland",
+        "team": "Man City",
+        "goals": 3
+      },
       {
         "name": "Harvey Barnes",
         "team": "Newcastle",
@@ -12,11 +17,6 @@
         "name": "Jean-Philippe Mateta",
         "team": "Crystal Palace",
         "goals": 3
-      },
-      {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 2
       },
       {
         "name": "Dominic Calvert-Lewin",
@@ -64,6 +64,11 @@
         "goals": 3
       },
       {
+        "name": "Erling Haaland",
+        "team": "Man City",
+        "goals": 2
+      },
+      {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United",
         "goals": 2
@@ -92,11 +97,6 @@
         "name": "Brian Madjo",
         "team": "Aston Villa",
         "goals": 2
-      },
-      {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 1
       },
       {
         "name": "Oliver McBurnie",

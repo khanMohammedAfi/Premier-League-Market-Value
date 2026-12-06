@@ -16,12 +16,12 @@
     "club": "Man City",
     "crest": "https://crests.football-data.org/65.png",
     "id": 65,
-    "played": 13,
+    "played": 14,
     "won": 8,
-    "drawn": 2,
+    "drawn": 3,
     "lost": 3,
     "gd": 10,
-    "points": 26
+    "points": 27
   },
   {
     "position": 3,
@@ -61,6 +61,18 @@
   },
   {
     "position": 6,
+    "club": "Brentford",
+    "crest": "https://crests.football-data.org/402.png",
+    "id": 402,
+    "played": 14,
+    "won": 5,
+    "drawn": 7,
+    "lost": 2,
+    "gd": 13,
+    "points": 22
+  },
+  {
+    "position": 7,
     "club": "Chelsea",
     "crest": "https://crests.football-data.org/61.png",
     "id": 61,
@@ -72,7 +84,7 @@
     "points": 22
   },
   {
-    "position": 7,
+    "position": 8,
     "club": "Bournemouth",
     "crest": "https://crests.football-data.org/bournemouth.png",
     "id": 1044,
@@ -82,18 +94,6 @@
     "lost": 4,
     "gd": 3,
     "points": 22
-  },
-  {
-    "position": 8,
-    "club": "Brentford",
-    "crest": "https://crests.football-data.org/402.png",
-    "id": 402,
-    "played": 13,
-    "won": 5,
-    "drawn": 6,
-    "lost": 2,
-    "gd": 13,
-    "points": 21
   },
   {
     "position": 9,

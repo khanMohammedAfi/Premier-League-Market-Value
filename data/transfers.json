@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
       "player": "Dan Burn",
@@ -10,7 +10,19 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-      "summary": "Dan Burn signs new contract with Newcastle United until summer of 2028.",
+      "summary": "Newcastle United captain Dan Burn signs new contract until summer 2028.",
+      "date": "2026-12-05"
+    },
+    {
+      "player": "Chido Obi",
+      "from": "Willem II",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "loan",
+      "stage": "talks",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE53ODVtY1RqMndpZkJFOHBVMnE5dFJWdEFJSGhJQkpra1B4SDlMN1ZFU0gxcGVpaUJodDMzMklTbkdOVC16V3pBOW1sLUFiVkZMSElPbFhtbDl5eE42UTlKT1NfcUYwSFlaTHBZb1g0cmhkaXJBUEtvOUJUUXNzeWlrbUs1Xzk0RnFERDhId0dkbUNPc3l1N0F5ZW1vV2p6?oc=5",
+      "summary": "Manchester United consider recalling Chido Obi from loan at Willem II due to lack of playing time.",
       "date": "2026-12-05"
     },
     {
@@ -98,52 +110,40 @@
       "date": "2026-12-04"
     },
     {
-      "player": "Rashford",
+      "player": "Zirkzee",
       "from": "Unknown club",
       "photo": null,
-      "to": "Premier League rival clubs",
-      "type": "permanent",
+      "to": "Napoli",
+      "type": "loan",
       "stage": "interest",
-      "source": "Forza Football",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUXAwZEl2ekNqOHlGLUwxRVhrWjd5a2JTSkkweVA4cGo0NlU0aFFnT3UwbnZGbjhLaU42cHkydzBDcHNIdTZFX21CUTQyc2tlYjNNTXZPa0ZxdjQtOS1xM2dOM3NQVHM3X2FudGVtRkR6c2RzVUI2LTFEOXNneXBOLW5aaVJYUjhDMjVELXI0RXB6MElSMGxwUEtXYWs4UVMyUFZ5aVhUWENubWViWUcwclNDb29hM0x5NXBtTW5henVQM3cy?oc=5",
-      "summary": "Rashford is wanted by Premier League rival clubs as a transfer target.",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "Estevao",
-      "from": "Chelsea",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p624773.png",
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmZPTi1VbElLUGJXT3lmMkFuWU1wRVY5WlY0VWFfVnpVSjJmc3V5MzJjaFVLcUlGM2QwR1lOT09fMkppT3Y4M2l6SllGcktjRFhYNHZZU2wyMWpzYWVDUjdLQkdMY2hLWjl6NWREWktoMlhhZTFBUUFMcFI3cDZtUzBMS2hHejhvMi1CQzUxYTlPaURP?oc=5",
-      "summary": "Estevao signals potential transfer interest towards Chelsea amid January rumors.",
-      "date": "2026-12-03"
-    },
-    {
-      "player": "JJ Gabriel",
-      "from": "Real Madrid",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "talks",
       "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9udUhnS2ZJNlQ4Ti1ZWTNuY25qbTBDWFc1U2hhWmM1M2lhUnl0QlVDRmU3dnpydkZfdmUzeDFXN0pEXzBJYjdEQnBHWG1Zd3c?oc=5",
-      "summary": "Manchester United open Real Madrid talks over JJ Gabriel January transfer fee.",
-      "date": "2026-12-03"
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
+      "summary": "Napoli target Premier League loan trio including Zirkzee for January window.",
+      "date": "2026-12-04"
     },
     {
-      "player": "Nico Paz",
-      "from": "Como",
+      "player": "Abraham",
+      "from": "Unknown club",
       "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
+      "to": "Napoli",
+      "type": "loan",
       "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNa3B4VXJ6b0tPdkcycExqbDBaN1p2MGRCM2M5ZlZ2Zkc4TGprSmJhSU5kblQ5SFB5VTlaYkEyaFdNNlNteWc1emY4YUxUSVpoOTFHTTNKRjBmcnhGRzY3QjBKSmp5elYxYTktb0VURmw2cEhibGw2RDBtMER2Z2Vsb3dPN2d2eWtIWDJlY0FLWFhTc1JpSW1ObndURVR0SGtYQWVhQXpvUkVWcm1SOG1qUmczZllxRkJWY0luVlFvOVd2VkJIMzVUbFRCRUtkNEQzeFRBZW9rVWloRzRiMjc2bFVmOFh2RXVvbHV3ZjNUWW9ZMnFTQzUzaDUwUy1lOTUxT1JFMlBJenBmNXlHSUhWVm1RblljWTNFUHkxWEMtMS1rb1JoZURfY2pTSDZvZw?oc=5",
-      "summary": "Arsenal reportedly ready to compete with Manchester United to sign Como star Nico Paz.",
-      "date": "2026-12-03"
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
+      "summary": "Napoli target Premier League loan trio including Abraham for January window.",
+      "date": "2026-12-04"
+    },
+    {
+      "player": "Garnacho",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Napoli",
+      "type": "loan",
+      "stage": "interest",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
+      "summary": "Napoli target Premier League loan trio including Garnacho for January window.",
+      "date": "2026-12-04"
     }
   ]
 }
