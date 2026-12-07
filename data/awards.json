@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:23:54.985Z",
+  "updated": "2026-12-07T23:17:46.763Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "team": "Hull City AFC",
-      "played": 5,
+      "played": 4,
       "won": 3,
       "points": 10,
       "manager": "Sergej Jakirović",
@@ -52,12 +52,12 @@
       "crest": "https://crests.football-data.org/341.png"
     },
     {
-      "team": "Newcastle United FC",
-      "played": 5,
+      "team": "Tottenham Hotspur FC",
+      "played": 4,
       "won": 2,
       "points": 8,
-      "manager": "Matthias Jaissle",
-      "crest": "https://crests.football-data.org/67.png"
+      "manager": "Roberto De Zerbi",
+      "crest": "https://crests.football-data.org/73.png"
     }
   ]
 }
