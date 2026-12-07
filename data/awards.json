@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:15:25.073Z",
+  "updated": "2026-12-07T13:23:54.985Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -19,14 +19,6 @@
     }
   ],
   "managerNominees": [
-    {
-      "team": "Leeds United FC",
-      "played": 5,
-      "won": 4,
-      "points": 12,
-      "manager": "Daniel Farke",
-      "crest": "https://crests.football-data.org/341.png"
-    },
     {
       "team": "Liverpool FC",
       "played": 5,
@@ -50,6 +42,14 @@
       "points": 10,
       "manager": "Marco Rose",
       "crest": "https://crests.football-data.org/bournemouth.png"
+    },
+    {
+      "team": "Leeds United FC",
+      "played": 4,
+      "won": 3,
+      "points": 9,
+      "manager": "Daniel Farke",
+      "crest": "https://crests.football-data.org/341.png"
     },
     {
       "team": "Newcastle United FC",

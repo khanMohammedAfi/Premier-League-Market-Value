@@ -1,22 +1,17 @@
 {
-  "updated": "2026-12-06T18:15:23.553Z",
+  "updated": "2026-12-07T13:23:53.493Z",
   "week": {
-    "since": "2026-11-29",
+    "since": "2026-11-30",
     "leaders": [
-      {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 3
-      },
-      {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
-        "goals": 3
-      },
       {
         "name": "Jean-Philippe Mateta",
         "team": "Crystal Palace",
         "goals": 3
+      },
+      {
+        "name": "Erling Haaland",
+        "team": "Man City",
+        "goals": 2
       },
       {
         "name": "Dominic Calvert-Lewin",
@@ -24,18 +19,8 @@
         "goals": 2
       },
       {
-        "name": "Oliver McBurnie",
-        "team": "Hull City",
-        "goals": 2
-      },
-      {
-        "name": "Rodrigo Muniz",
-        "team": "Fulham",
-        "goals": 2
-      },
-      {
-        "name": "Enzo Fernández",
-        "team": "Man City",
+        "name": "Harvey Barnes",
+        "team": "Newcastle",
         "goals": 2
       },
       {
@@ -44,14 +29,29 @@
         "goals": 2
       },
       {
-        "name": "James Maddison",
-        "team": "Tottenham",
-        "goals": 2
-      },
-      {
         "name": "Brandon Thomas-Asante",
         "team": "Coventry City",
         "goals": 2
+      },
+      {
+        "name": "Estevao",
+        "team": "Chelsea",
+        "goals": 2
+      },
+      {
+        "name": "Brian Madjo",
+        "team": "Aston Villa",
+        "goals": 2
+      },
+      {
+        "name": "Thierno Barry",
+        "team": "Everton",
+        "goals": 1
+      },
+      {
+        "name": "Oliver McBurnie",
+        "team": "Hull City",
+        "goals": 1
       }
     ]
   },

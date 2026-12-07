@@ -366,6 +366,15 @@
   ],
   "61-354": [
     {
+      "date": "2026-12-02T19:30:00Z",
+      "homeId": 61,
+      "home": "Chelsea",
+      "awayId": 354,
+      "away": "Crystal Palace",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
+    {
       "date": "2026-01-25T14:00:00Z",
       "homeId": 354,
       "home": "Crystal Palace",
@@ -1490,6 +1499,15 @@
   ],
   "58-354": [
     {
+      "date": "2026-12-05T15:00:00Z",
+      "homeId": 58,
+      "home": "Aston Villa",
+      "awayId": 354,
+      "away": "Crystal Palace",
+      "homeGoals": 3,
+      "awayGoals": 3
+    },
+    {
       "date": "2026-01-07T19:30:00Z",
       "homeId": 354,
       "home": "Crystal Palace",
@@ -1611,6 +1629,15 @@
   ],
   "397-1044": [
     {
+      "date": "2026-12-02T20:15:00Z",
+      "homeId": 1044,
+      "home": "Bournemouth",
+      "awayId": 397,
+      "away": "Brighton Hove",
+      "homeGoals": 0,
+      "awayGoals": 0
+    },
+    {
       "date": "2026-01-19T20:00:00Z",
       "homeId": 397,
       "home": "Brighton Hove",
@@ -1686,6 +1713,15 @@
     }
   ],
   "58-62": [
+    {
+      "date": "2026-12-02T20:15:00Z",
+      "homeId": 58,
+      "home": "Aston Villa",
+      "awayId": 62,
+      "away": "Everton",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
     {
       "date": "2026-01-18T16:30:00Z",
       "homeId": 58,
@@ -3252,6 +3288,15 @@
   ],
   "61-64": [
     {
+      "date": "2026-12-05T12:30:00Z",
+      "homeId": 61,
+      "home": "Chelsea",
+      "awayId": 64,
+      "away": "Liverpool",
+      "homeGoals": 3,
+      "awayGoals": 0
+    },
+    {
       "date": "2026-05-09T11:30:00Z",
       "homeId": 64,
       "home": "Liverpool",
@@ -3522,6 +3567,15 @@
     }
   ],
   "65-402": [
+    {
+      "date": "2026-12-05T20:00:00Z",
+      "homeId": 402,
+      "home": "Brentford",
+      "awayId": 65,
+      "away": "Man City",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
     {
       "date": "2026-05-09T16:30:00Z",
       "homeId": 65,
@@ -5189,6 +5243,15 @@
   ],
   "62-63": [
     {
+      "date": "2026-12-06T14:00:00Z",
+      "homeId": 62,
+      "home": "Everton",
+      "awayId": 63,
+      "away": "Fulham",
+      "homeGoals": 2,
+      "awayGoals": 2
+    },
+    {
       "date": "2026-02-07T15:00:00Z",
       "homeId": 63,
       "home": "Fulham",
@@ -6024,6 +6087,15 @@
   ],
   "57-73": [
     {
+      "date": "2026-12-06T16:30:00Z",
+      "homeId": 73,
+      "home": "Tottenham",
+      "awayId": 57,
+      "away": "Arsenal",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
       "date": "2026-02-22T16:30:00Z",
       "homeId": 73,
       "home": "Tottenham",
@@ -6212,6 +6284,15 @@
   ],
   "65-341": [
     {
+      "date": "2026-12-02T19:30:00Z",
+      "homeId": 65,
+      "home": "Man City",
+      "awayId": 341,
+      "away": "Leeds United",
+      "homeGoals": 2,
+      "awayGoals": 0
+    },
+    {
       "date": "2026-02-28T17:30:00Z",
       "homeId": 341,
       "home": "Leeds United",
@@ -6296,6 +6377,15 @@
     }
   ],
   "63-73": [
+    {
+      "date": "2026-12-03T20:00:00Z",
+      "homeId": 73,
+      "home": "Tottenham",
+      "awayId": 63,
+      "away": "Fulham",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
     {
       "date": "2026-03-01T14:00:00Z",
       "homeId": 63,
@@ -6464,6 +6554,15 @@
     }
   ],
   "351-397": [
+    {
+      "date": "2026-12-05T17:30:00Z",
+      "homeId": 351,
+      "home": "Nottingham",
+      "awayId": 397,
+      "away": "Brighton Hove",
+      "homeGoals": 0,
+      "awayGoals": 0
+    },
     {
       "date": "2026-03-01T14:00:00Z",
       "homeId": 397,
@@ -6902,6 +7001,15 @@
   ],
   "57-402": [
     {
+      "date": "2026-12-02T20:15:00Z",
+      "homeId": 402,
+      "home": "Brentford",
+      "awayId": 57,
+      "away": "Arsenal",
+      "homeGoals": 1,
+      "awayGoals": 1
+    },
+    {
       "date": "2026-02-12T20:00:00Z",
       "homeId": 402,
       "home": "Brentford",
@@ -7051,6 +7159,15 @@
     }
   ],
   "64-71": [
+    {
+      "date": "2026-12-02T19:30:00Z",
+      "homeId": 64,
+      "home": "Liverpool",
+      "awayId": 71,
+      "away": "Sunderland",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
     {
       "date": "2026-02-11T20:15:00Z",
       "homeId": 71,
@@ -7896,6 +8013,15 @@
   ],
   "67-71": [
     {
+      "date": "2026-12-06T14:00:00Z",
+      "homeId": 67,
+      "home": "Newcastle",
+      "awayId": 71,
+      "away": "Sunderland",
+      "homeGoals": 0,
+      "awayGoals": 1
+    },
+    {
       "date": "2026-03-22T12:00:00Z",
       "homeId": 67,
       "home": "Newcastle",
@@ -8701,6 +8827,15 @@
     }
   ],
   "66-67": [
+    {
+      "date": "2026-12-02T20:15:00Z",
+      "homeId": 67,
+      "home": "Newcastle",
+      "awayId": 66,
+      "away": "Man United",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
     {
       "date": "2026-03-04T20:15:00Z",
       "homeId": 67,
@@ -11947,6 +12082,61 @@
       "away": "Hull City",
       "homeGoals": 2,
       "awayGoals": 3
+    }
+  ],
+  "349-1076": [
+    {
+      "date": "2026-12-01T20:00:00Z",
+      "homeId": 1076,
+      "home": "Coventry City",
+      "awayId": 349,
+      "away": "Ipswich Town",
+      "homeGoals": 2,
+      "awayGoals": 0
+    }
+  ],
+  "322-351": [
+    {
+      "date": "2026-12-02T19:30:00Z",
+      "homeId": 322,
+      "home": "Hull City",
+      "awayId": 351,
+      "away": "Nottingham",
+      "homeGoals": 1,
+      "awayGoals": 1
+    }
+  ],
+  "341-349": [
+    {
+      "date": "2026-12-05T15:00:00Z",
+      "homeId": 341,
+      "home": "Leeds United",
+      "awayId": 349,
+      "away": "Ipswich Town",
+      "homeGoals": 2,
+      "awayGoals": 1
+    }
+  ],
+  "322-1044": [
+    {
+      "date": "2026-12-05T15:00:00Z",
+      "homeId": 1044,
+      "home": "Bournemouth",
+      "awayId": 322,
+      "away": "Hull City",
+      "homeGoals": 0,
+      "awayGoals": 2
+    }
+  ],
+  "66-1076": [
+    {
+      "date": "2026-12-05T16:35:00Z",
+      "homeId": 66,
+      "home": "Man United",
+      "awayId": 1076,
+      "away": "Coventry City",
+      "homeGoals": 3,
+      "awayGoals": 1
     }
   ]
 }
