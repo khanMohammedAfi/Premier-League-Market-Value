@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:18:16.007Z",
+  "updated": "2026-12-08T14:25:34.873Z",
   "model": {
     "type": "ridge regression on log(market value)",
     "inputs": "age, position, goals per 90, assists per 90, minutes played, club strength",
@@ -230,8 +230,8 @@
       "club": "Tottenham",
       "position": "MF",
       "value": 20000000,
-      "fair": 23500000,
-      "diffPct": 18,
+      "fair": 24000000,
+      "diffPct": 20,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -417,8 +417,8 @@
       "club": "Chelsea",
       "position": "FW",
       "value": 3000000,
-      "fair": 3200000,
-      "diffPct": 7,
+      "fair": 3300000,
+      "diffPct": 10,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -35
@@ -1165,8 +1165,8 @@
       "club": "Man United",
       "position": "MF",
       "value": 25000000,
-      "fair": 27500000,
-      "diffPct": 10,
+      "fair": 28000000,
+      "diffPct": 12,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -1572,8 +1572,8 @@
       "club": "Bournemouth",
       "position": "DF",
       "value": 300000,
-      "fair": 3200000,
-      "diffPct": 967,
+      "fair": 3300000,
+      "diffPct": 1000,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -33
@@ -2045,7 +2045,7 @@
       "club": "Arsenal",
       "position": "DF",
       "value": 75000000,
-      "fair": 59000000,
+      "fair": 59500000,
       "diffPct": -21,
       "label": null,
       "ageOutlook": "Down",
@@ -2122,8 +2122,8 @@
       "club": "Liverpool",
       "position": "DF",
       "value": 20000000,
-      "fair": 33000000,
-      "diffPct": 65,
+      "fair": 33500000,
+      "diffPct": 68,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -2386,11 +2386,11 @@
       "club": "Chelsea",
       "position": "DF",
       "value": 60000000,
-      "fair": 30000000,
-      "diffPct": -50,
+      "fair": 27500000,
+      "diffPct": -54,
       "label": null,
       "ageOutlook": "Down",
-      "ageOutlookPct": -9
+      "ageOutlookPct": -12
     },
     "61968": {
       "name": "Michael Svoboda",
@@ -2507,8 +2507,8 @@
       "club": "Nottingham",
       "position": "FW",
       "value": 32000000,
-      "fair": 32500000,
-      "diffPct": 2,
+      "fair": 33000000,
+      "diffPct": 3,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -2892,8 +2892,8 @@
       "club": "Brentford",
       "position": "DF",
       "value": 16000000,
-      "fair": 22000000,
-      "diffPct": 38,
+      "fair": 22500000,
+      "diffPct": 41,
       "label": null,
       "ageOutlook": "Flat",
       "ageOutlookPct": -2
@@ -3247,7 +3247,7 @@
       "fair": 6000000,
       "diffPct": -70,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "131035": {
@@ -3423,7 +3423,7 @@
       "fair": 5000000,
       "diffPct": 67,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "137691": {
@@ -3552,8 +3552,8 @@
       "club": "Coventry City",
       "position": "DF",
       "value": 2000000,
-      "fair": 15500000,
-      "diffPct": 675,
+      "fair": 16000000,
+      "diffPct": 700,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -5
@@ -3610,7 +3610,7 @@
       "fair": 33000000,
       "diffPct": 16400,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "146753": {
@@ -3676,7 +3676,7 @@
       "fair": 11000000,
       "diffPct": -27,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "150599": {
@@ -3907,7 +3907,7 @@
       "fair": 33500000,
       "diffPct": -16,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "166376": {
@@ -3951,7 +3951,7 @@
       "fair": 21000000,
       "diffPct": -16,
       "label": "Fairly valued",
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "169191": {
@@ -4006,7 +4006,7 @@
       "fair": 32000000,
       "diffPct": -20,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "170378": {
@@ -4058,8 +4058,8 @@
       "club": "Liverpool",
       "position": "DF",
       "value": 35000000,
-      "fair": 39500000,
-      "diffPct": 13,
+      "fair": 40000000,
+      "diffPct": 14,
       "label": null,
       "ageOutlook": "Flat",
       "ageOutlookPct": 1
@@ -4083,7 +4083,7 @@
       "fair": 11000000,
       "diffPct": -69,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "171965": {
@@ -4149,7 +4149,7 @@
       "fair": 50000000,
       "diffPct": 127,
       "label": "Undervalued",
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "172762": {
@@ -4171,7 +4171,7 @@
       "fair": 47000000,
       "diffPct": 18,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "172899": {
@@ -4182,7 +4182,7 @@
       "fair": 13500000,
       "diffPct": -25,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "172956": {
@@ -4226,7 +4226,7 @@
       "fair": 20500000,
       "diffPct": 156,
       "label": "Undervalued",
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "176777": {
@@ -4259,7 +4259,7 @@
       "fair": 9000000,
       "diffPct": -40,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "177305": {
@@ -4281,7 +4281,7 @@
       "fair": 28500000,
       "diffPct": -48,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "178951": {
@@ -4303,7 +4303,7 @@
       "fair": 21500000,
       "diffPct": 43,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "179603": {
@@ -4347,7 +4347,7 @@
       "fair": 18000000,
       "diffPct": -36,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "181901": {
@@ -4358,7 +4358,7 @@
       "fair": 14500000,
       "diffPct": -48,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "181933": {
@@ -4402,7 +4402,7 @@
       "fair": 3000000,
       "diffPct": 50,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "184999": {
@@ -4413,7 +4413,7 @@
       "fair": 7500000,
       "diffPct": -58,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "185116": {
@@ -4468,7 +4468,7 @@
       "fair": 37500000,
       "diffPct": 34,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "187216": {
@@ -4479,7 +4479,7 @@
       "fair": 35000000,
       "diffPct": -30,
       "label": "Overvalued",
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "187375": {
@@ -4501,7 +4501,7 @@
       "fair": 16000000,
       "diffPct": -64,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "189153": {
@@ -4523,7 +4523,7 @@
       "fair": 14000000,
       "diffPct": 40,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "189477": {
@@ -4545,7 +4545,7 @@
       "fair": 11000000,
       "diffPct": 47,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "190797": {
@@ -4600,7 +4600,7 @@
       "fair": 32500000,
       "diffPct": -19,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "191396": {
@@ -4611,7 +4611,7 @@
       "fair": 36000000,
       "diffPct": -49,
       "label": "Overvalued",
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "191730": {
@@ -4754,7 +4754,7 @@
       "fair": 26000000,
       "diffPct": -35,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "204421": {
@@ -4765,7 +4765,7 @@
       "fair": 6500000,
       "diffPct": -80,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "204460": {
@@ -4776,7 +4776,7 @@
       "fair": 3700000,
       "diffPct": 1750,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "205531": {
@@ -4875,7 +4875,7 @@
       "fair": 33500000,
       "diffPct": -4,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "211740": {
@@ -4886,7 +4886,7 @@
       "fair": 5500000,
       "diffPct": -54,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "212309": {
@@ -4905,10 +4905,10 @@
       "club": "Man City",
       "position": "DF",
       "value": 50000000,
-      "fair": 59500000,
-      "diffPct": 19,
+      "fair": 60000000,
+      "diffPct": 20,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "213033": {
@@ -4952,7 +4952,7 @@
       "fair": 27500000,
       "diffPct": 20,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "213511": {
@@ -4996,7 +4996,7 @@
       "fair": 11500000,
       "diffPct": 475,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "216835": {
@@ -5029,7 +5029,7 @@
       "fair": 23000000,
       "diffPct": -23,
       "label": "Fairly valued",
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "218525": {
@@ -5301,8 +5301,8 @@
       "club": "Aston Villa",
       "position": "FW",
       "value": 10000000,
-      "fair": 28500000,
-      "diffPct": 185,
+      "fair": 28000000,
+      "diffPct": 180,
       "label": "Undervalued",
       "ageOutlook": "Up",
       "ageOutlookPct": 13
@@ -5458,7 +5458,7 @@
       "fair": 35500000,
       "diffPct": 77,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "276000": {
@@ -5524,7 +5524,7 @@
       "fair": 20500000,
       "diffPct": 173,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     },
     "291727": {
@@ -5535,7 +5535,7 @@
       "fair": 10500000,
       "diffPct": 110,
       "label": null,
-      "ageOutlook": "Flat",
+      "ageOutlook": "Up",
       "ageOutlookPct": 5
     }
   }

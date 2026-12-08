@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "player": "Declan Rice",
+      "from": "Arsenal",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204480.png",
+      "to": "Arsenal",
+      "type": "contract",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+      "summary": "Declan Rice signs new long-term contract with Arsenal until 2031.",
+      "date": "2026-12-08"
+    },
+    {
+      "player": "Antonio Nusa",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQmhrU1ZWbTV6bWE3aWY1dzF3UHBQU0t0OUM2Zi03SEg0ZWVtWXlFZnlOVlk5NUV1bmg0NGxYdTU0VWt6SHpiNU5aekVIelM1X0NwV29oaGpKODdQWGZPc3pLcnV6dDRFOHMxdl9LTElQMTRXcG9abTg3anJDY1llTEt0SEFJaXpTVkRYd0RwaXNfUUNhRVQyUXp6Si05QmVxUzRnVjYxc0JXcEZBdHREakU0ckVBV2Z4MmxocmtuRXJqMV9VMFF0MmVZNElsVVFVVXJ6WVVnMnlBRlJrTjFEcFEzcUNqZTdwRW1sRGxYdmloMGot?oc=5",
+      "summary": "Antonio Nusa opens door to Premier League move, biggest league in the world.",
+      "date": "2026-12-07"
+    },
     {
       "player": "Dan Burn",
       "from": "Newcastle",
@@ -119,30 +143,6 @@
       "source": "懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
       "summary": "Napoli target Premier League loan trio including Zirkzee for January window.",
-      "date": "2026-12-04"
-    },
-    {
-      "player": "Abraham",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Napoli",
-      "type": "loan",
-      "stage": "interest",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
-      "summary": "Napoli target Premier League loan trio including Abraham for January window.",
-      "date": "2026-12-04"
-    },
-    {
-      "player": "Garnacho",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Napoli",
-      "type": "loan",
-      "stage": "interest",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
-      "summary": "Napoli target Premier League loan trio including Garnacho for January window.",
       "date": "2026-12-04"
     }
   ]

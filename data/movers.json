@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:18:26.872Z",
+  "updated": "2026-12-08T14:25:43.030Z",
   "lastChange": "2026-12-06T18:15:38.298Z",
   "summary": "Aston Villa moved up one position to 11th after a 3-3 draw with Crystal Palace at home. Newcastle dropped to 12th following a 0-1 home loss to Sunderland, who rose to 18th, while Manchester United fell to 19th after a 3-1 home win against Coventry City.",
   "items": [
@@ -39,7 +39,7 @@
     }
   ],
   "players": {
-    "windowDays": 12,
+    "windowDays": 13,
     "risers": [],
     "fallers": []
   }

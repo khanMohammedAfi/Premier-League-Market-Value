@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:17:46.763Z",
+  "updated": "2026-12-08T14:25:22.572Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -20,28 +20,12 @@
   ],
   "managerNominees": [
     {
-      "team": "Liverpool FC",
-      "played": 5,
-      "won": 3,
-      "points": 10,
-      "manager": "Andoni Iraola",
-      "crest": "https://crests.football-data.org/64.png"
-    },
-    {
       "team": "Hull City AFC",
       "played": 4,
       "won": 3,
       "points": 10,
       "manager": "Sergej Jakirović",
       "crest": "https://crests.football-data.org/322.png"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "played": 5,
-      "won": 3,
-      "points": 10,
-      "manager": "Marco Rose",
-      "crest": "https://crests.football-data.org/bournemouth.png"
     },
     {
       "team": "Leeds United FC",
@@ -58,6 +42,22 @@
       "points": 8,
       "manager": "Roberto De Zerbi",
       "crest": "https://crests.football-data.org/73.png"
+    },
+    {
+      "team": "Brentford FC",
+      "played": 4,
+      "won": 2,
+      "points": 8,
+      "manager": "Keith Andrews",
+      "crest": "https://crests.football-data.org/402.png"
+    },
+    {
+      "team": "Liverpool FC",
+      "played": 4,
+      "won": 2,
+      "points": 7,
+      "manager": "Andoni Iraola",
+      "crest": "https://crests.football-data.org/64.png"
     }
   ]
 }
