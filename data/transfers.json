@@ -10,7 +10,31 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
-      "summary": "Declan Rice signs new long-term contract with Arsenal until 2031.",
+      "summary": "Arsenal midfielder Declan Rice commits to new long-term contract until 2031.",
+      "date": "2026-12-08"
+    },
+    {
+      "player": "Destiny Udogie",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487053.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United is interested in Tottenham's Destiny Udogie.",
+      "date": "2026-12-08"
+    },
+    {
+      "player": "Osorio",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Crystal Palace",
+      "type": "permanent",
+      "stage": "advanced",
+      "source": "London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWN3TUVMOXlmc1gzV3NURmdNVk8teF9lMDNselVjSEMyUTlaTDF0NXZEWEVpR1R0LS1TV09YVmt4RUVxRTROTUZCdXpTSW5fM1Rua3ltWEMzYjJYdTRyeDRTQ0phR2xzeWxmM2dMaDU1VzR0Z3RheURfNnc2ZC1RYlhnTEhKU3dDaDJndUhoV3ZaT1lwOG94cG5IUU1UU3JNZjRCeTlsSmxZOEot?oc=5",
+      "summary": "Crystal Palace close to triggering £25m transfer clause for Osorio.",
       "date": "2026-12-08"
     },
     {
@@ -20,9 +44,21 @@
       "to": "Arsenal",
       "type": "permanent",
       "stage": "interest",
-      "source": "LiveScore",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQmhrU1ZWbTV6bWE3aWY1dzF3UHBQU0t0OUM2Zi03SEg0ZWVtWXlFZnlOVlk5NUV1bmg0NGxYdTU0VWt6SHpiNU5aekVIelM1X0NwV29oaGpKODdQWGZPc3pLcnV6dDRFOHMxdl9LTElQMTRXcG9abTg3anJDY1llTEt0SEFJaXpTVkRYd0RwaXNfUUNhRVQyUXp6Si05QmVxUzRnVjYxc0JXcEZBdHREakU0ckVBV2Z4MmxocmtuRXJqMV9VMFF0MmVZNElsVVFVVXJ6WVVnMnlBRlJrTjFEcFEzcUNqZTdwRW1sRGxYdmloMGot?oc=5",
-      "summary": "Antonio Nusa opens door to Premier League move, biggest league in the world.",
+      "source": "Football London",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1U2VF9XSmQ1WDJhUTV3Y0FGNUQ5X3BwMVdWS3d1MlBHSDJ0NkRPOXNkVDAtNWR4WU1fTEdNYmlJUTFfWW1lRUZDajk3Z1pJRW05YUlDX2NaV0otV2pzVXR6Q0g4VC1YQ0VGSmd6bmN6RVVQc2ZZdmpHMjhwQ2gtWlJxZXpGOVhJRkhkUlBaNkJlbXlleWhfVU5MOWvSAaIBQVVfeXFMTkdpMDJMemRFRHFJWnBRVTlPX3VBY1FyZmtib0pNOTlIOTVCRy14bm81Ymd3MUhCN1NZS0RvU3g3NjE4ejlhaWlWSXZ3Uk0yajdwUTd5Uko3YXFRSjR5akpUbzVjaEpPMWhlenNhMV9iclZLU0V1QkZhSGhOa0xrU1lFRlN1cVVOSWxMUWJEc3pDdjRVQ1ozVzVUZEtBUVVQTFhn?oc=5",
+      "summary": "Antonio Nusa doubles down on Arsenal transfer with fresh statement over future.",
+      "date": "2026-12-07"
+    },
+    {
+      "player": "Hutchinson",
+      "from": "Premier League club",
+      "photo": null,
+      "to": "AC Milan",
+      "type": "loan",
+      "stage": "talks",
+      "source": "TribalFootball",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORFJLc1UxOE1leTNkMW8wY3JXQkdSUUVYX0tiSXFZN0p1dFZHY19NY0JHWG1hOHdPQnhvR1A2RVQtOG1TSnJlX1dUMmdoZlBKdGJBa1NPUDRIRlRFQlgySVd4NTJ0NTEwbUF5OGMxNjRzT2hTeXk0eFdWNU0wbVhFU0tLalNQZ0FiNDdUZVJCNEluRXAwSlh1dDh4WU1ERk1aQlY4WXpXUVNJWi1vOUZxUVVFb0l5YzFSZkVsS3lMVVN0U21RTTg3alhuMkNxUmd6VlJGRUlGaTdzdHVFV2M4MF9rc1d3bi10UGVidUhWellYRlJvbmFTNnMxUGVFanc?oc=5",
+      "summary": "AC Milan makes fresh demand to retain Premier League loan star Hutchinson.",
       "date": "2026-12-07"
     },
     {
@@ -107,42 +143,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
       "summary": "Napoli eye Aston Villa's Tammy Abraham.",
-      "date": "2026-12-04"
-    },
-    {
-      "player": "Owen Emeka",
-      "from": "Granada",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRc2xFQjVUSVVzZWpTazdzUVo2cHBqblFvV3VmMXFIRXlMY1BoUDdKUmg0N2RIdXFmWV9EZldLOU1vcl9jWFdLcnNCclJrSUJsZExWak1pMnVHbkRQamRWVVFyV3h5enky?oc=5",
-      "summary": "Arsenal show interest in Granada's Owen Emeka.",
-      "date": "2026-12-04"
-    },
-    {
-      "player": "Pedro Porro",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p441164.png",
-      "to": "Barcelona",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBb3Exc3o1b1lnZW1jNjFOVkh0d0VVV19YSkZlaG1TbUNLVEtLVUpMQzg3b2JqMUtsZmlGTHRRMUt1Rm5HbFlYM21WVFlrdU0?oc=5",
-      "summary": "Barcelona make Tottenham right-back Pedro Porro their No.1 winter transfer target.",
-      "date": "2026-12-04"
-    },
-    {
-      "player": "Zirkzee",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Napoli",
-      "type": "loan",
-      "stage": "interest",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSUF6VWpPOFhWZ0ZhVDFBdmwyRV9fMVNHVUVhVkNvdDRELTVNN2E5UkczVG83czk4S3dyYWNBMGliX1k1bjlxQmR2ZnN3YWc?oc=5",
-      "summary": "Napoli target Premier League loan trio including Zirkzee for January window.",
       "date": "2026-12-04"
     }
   ]

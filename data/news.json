@@ -1,113 +1,120 @@
 {
-  "updated": "2026-12-08T14:25:21.588Z",
+  "updated": "2026-12-08T21:34:50.845Z",
   "news": [
+    {
+      "title": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
+      "link": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
+      "date": "2026-12-08T21:30:00.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/843fc3cbb5d7aba8c4c4559c1dd4b961433a1905/467_50_4180_3347/master/4180.jpg?width=700&quality=85&auto=format&fit=max&s=aef68455986f5487ba86a1109fcfffbf"
+    },
+    {
+      "title": "Barcelona v Manchester City: Champions League – live",
+      "link": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
+      "date": "2026-12-08T21:27:58.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/784a75c28a444f2de2fe85d67156749a358b403f/386_96_2288_1831/master/2288.jpg?width=700&quality=85&auto=format&fit=max&s=a964e7a5e93c18764dd9d549420434de"
+    },
+    {
+      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T21:06:21.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
+    },
+    {
+      "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+      "link": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+      "date": "2026-12-08T20:56:34.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/04196ffad34f4450771bbac4da552e760c777b74/153_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=3be4ffe9c23ff458d202b5454d740e35"
+    },
+    {
+      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+      "link": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
+      "date": "2026-12-08T18:53:13.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=700&quality=85&auto=format&fit=max&s=b3fb9ef5659ef6cafafdfc7168f12bc3"
+    },
+    {
+      "title": "Keane in talks over New York City FC head coach job",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T18:38:32.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg"
+    },
+    {
+      "title": "Man Utd fan group rules out protest before Leipzig game",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:59:05.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg"
+    },
+    {
+      "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:52:06.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3f/live/72363250-f325-11f1-9357-3d4f07238939.jpg"
+    },
+    {
+      "title": "Swindon appoint Woodman as new manager",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:21:08.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg"
+    },
+    {
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:11:05.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg"
+    },
+    {
+      "title": "Manager ins and outs - 2026-27",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:07:51.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379d/live/d9deae90-d832-11f1-87c3-29e1cdce63c6.jpg"
+    },
+    {
+      "title": "Football Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers",
+      "link": "https://www.theguardian.com/football/2026/dec/08/fa-cup-third-round-draw-football-daily-newsletter",
+      "date": "2026-12-08T16:03:23.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/aaa8615122a369936c8ddabab56cc9e4892ad5ab/0_199_1567_1254/master/1567.jpg?width=700&quality=85&auto=format&fit=max&s=e9e062fb2d6eb96a84c26f431a1f1bba"
+    },
+    {
+      "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T15:51:56.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f6/live/76a89380-f318-11f1-88b9-059a8c8889e3.jpg"
+    },
+    {
+      "title": "Championship refereeing standards must improve - Mousinho",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6r7gpnkneg2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T14:50:46.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7cb/live/21fa0080-f30e-11f1-88b9-059a8c8889e3.jpg"
+    },
     {
       "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
       "link": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
       "date": "2026-12-08T14:00:41.000Z",
       "source": "The Guardian",
       "image": "https://i.guim.co.uk/img/media/cd79ba9c05473093c7381228421a25557a5d0263/125_0_3556_2845/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=9dee817d56b367b204f7d3e6e9052a08"
-    },
-    {
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T13:07:35.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg"
-    },
-    {
-      "title": "Football's hidden climate costs - could clubs go out of business?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T12:54:30.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg"
-    },
-    {
-      "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
-      "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
-      "date": "2026-12-08T12:14:00.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/63f76aec6eb6e380addec0157234b8fc9901fd93/256_0_3970_3175/master/3970.jpg?width=700&quality=85&auto=format&fit=max&s=1111f90f1c56b4b5033cc2060f73749f"
-    },
-    {
-      "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-      "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-      "date": "2026-12-08T11:50:54.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/52ff64c4da172783b92297c1f749200ba9b394d7/350_0_3500_2800/master/3500.jpg?width=700&quality=85&auto=format&fit=max&s=961327a51886c9da49be8cb0dbdf9d5c"
-    },
-    {
-      "title": "When is the Women's World Cup draw and how does it work?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T11:33:47.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "David Squires on … protests and problems for Manchester’s mega-clubs",
-      "link": "https://www.theguardian.com/football/picture/2026/dec/08/david-squires-on-protests-problems-manchester-united-city-mega-clubs",
-      "date": "2026-12-08T11:23:13.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/99a9aedc7a4319006d29a1412f5984a4ba0237a6/61_1141_541_432/master/541.jpg?width=700&quality=85&auto=format&fit=max&s=1ff1959872eff7bc4e4711c2411ae095"
-    },
-    {
-      "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T11:01:45.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-      "link": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
-      "date": "2026-12-08T10:58:16.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/1383c71cc37295672b5f37ea3027a1ff3669948b/0_1330_3613_2890/master/3613.jpg?width=700&quality=85&auto=format&fit=max&s=6cb64e294b924d3a555e7a669d3753cb"
-    },
-    {
-      "title": "Northampton name ex-York boss Maynard as manager",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2rvle5nvgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T10:48:43.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af4b/live/4cabb100-f24d-11f1-9dd6-fbf6818d6ef3.jpg"
-    },
-    {
-      "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
-      "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-      "date": "2026-12-08T10:25:43.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/e4e87c3a53bc41227eeb6820dd961ac8f0c6d4f7/995_509_6180_4944/master/6180.jpg?width=700&quality=85&auto=format&fit=max&s=b85b58773ebbeeb261d2ecd4653b4255"
-    },
-    {
-      "title": "East Asian football federations back Infantino re-election in blow to Tashima",
-      "link": "https://www.theguardian.com/football/2026/dec/08/east-asian-football-federations-fifa-infantino-tashima",
-      "date": "2026-12-08T10:17:31.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/e8eab0f393f7d96cabb7f26caa17ed82febeb43d/462_0_5729_4583/master/5729.jpg?width=700&quality=85&auto=format&fit=max&s=e7a7c1f96390081769ca21589a07fca6"
-    },
-    {
-      "title": "‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
-      "link": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war",
-      "date": "2026-12-08T10:00:57.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/35196d96b0c6788f48518dab27fdde04803d7e80/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=485d324d3af87b45b00b6c7cdfe5d6f0"
-    },
-    {
-      "title": "How to follow the Champions League on the BBC",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5yw79e4zgdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T09:51:36.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/291a/live/f0a04d80-aac6-11f1-8881-75c1b8a858c8.jpg"
-    },
-    {
-      "title": "Watch: Rangers go top by beating Hibs amid controversy",
-      "link": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T09:04:50.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138e/live/5bc25ba0-f2e6-11f1-99a1-253766e7ad8b.jpg"
     }
   ],
   "rumours": [
+    {
+      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T21:06:21.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
+    },
     {
       "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
       "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
@@ -121,13 +128,6 @@
       "date": "2026-12-08T07:23:40.000Z",
       "source": "BBC Sport",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/556f/live/26540740-f2cb-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-07T21:16:15.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png"
     }
   ],
   "playerNews": {
@@ -156,13 +156,22 @@
         "image": "https://i.guim.co.uk/img/media/77a1cc0a6a077f6b193ff6b5b1a2db686943ac64/876_0_4414_3532/master/4414.jpg?width=700&quality=85&auto=format&fit=max&s=05536dcf35c9f4392843dbd9ae3734f1"
       }
     ],
-    "Erling Haaland": [
+    "Michael Keane": [
       {
-        "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-07T21:16:15.000Z",
+        "title": "Keane in talks over New York City FC head coach job",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T18:38:32.000Z",
         "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png"
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg"
+      }
+    ],
+    "Freddie Woodman": [
+      {
+        "title": "Swindon appoint Woodman as new manager",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T16:21:08.000Z",
+        "source": "BBC Sport",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg"
       }
     ],
     "Leny Yoro": [
@@ -183,15 +192,6 @@
         "image": "https://i.guim.co.uk/img/media/dc58fd5b786c50793e005c486c621b14c716fdc3/458_0_4694_3757/master/4694.jpg?width=700&quality=85&auto=format&fit=max&s=7fc778d548c283b27699684fcbffc08e"
       }
     ],
-    "Amar Dedić": [
-      {
-        "title": "Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes",
-        "link": "https://www.theguardian.com/football/2026/dec/07/amar-dedic-newcastle-football-daily-newsetter",
-        "date": "2026-12-07T17:07:52.000Z",
-        "source": "The Guardian",
-        "image": "https://i.guim.co.uk/img/media/2de6dc1f901d1a5ade5eb146f89d94781b99be4c/825_180_2319_1855/master/2319.jpg?width=700&quality=85&auto=format&fit=max&s=8a77828b11e2df3f8440a3d5cf5c475f"
-      }
-    ],
     "Trai Hume": [
       {
         "title": "Hume penalty earns Sunderland Tyne-Wear derby victory",
@@ -201,13 +201,22 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8cb/live/11768280-f190-11f1-99b6-a35a62fa4264.jpg"
       }
     ],
+    "Destiny Udogie": [
+      {
+        "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T21:06:21.000Z",
+        "source": "BBC Sport",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
+      }
+    ],
     "Archie Gray": [
       {
-        "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
-        "link": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-07T18:23:54.000Z",
+        "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-08T15:51:56.000Z",
         "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg"
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f6/live/76a89380-f318-11f1-88b9-059a8c8889e3.jpg"
       }
     ],
     "Chema Andrés": [
