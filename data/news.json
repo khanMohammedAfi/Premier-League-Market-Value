@@ -1,150 +1,136 @@
 {
-  "updated": "2026-12-08T21:34:50.845Z",
+  "updated": "2026-12-09T16:42:31.889Z",
   "news": [
     {
-      "title": "Manchester United v RB Leipzig, Aston Villa v PSG, and more: Champions League – live",
-      "link": "https://www.theguardian.com/football/live/2026/dec/08/manchester-united-rb-leipzig-aston-villa-psg-champions-league-live",
-      "date": "2026-12-08T21:30:00.000Z",
+      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
+      "date": "2026-12-25T15:36:04.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Barry pens open letter on how football coaches can drive social change",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T16:17:30.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f183/live/583c02e0-f3c9-11f1-b69c-7967aa6eaa8e.jpg"
+    },
+    {
+      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T16:03:21.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg"
+    },
+    {
+      "title": "Alessia Russo receives MBE alongside Lionesses",
+      "link": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T16:02:04.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc7/live/546e2bd0-f3e6-11f1-bdba-ebb1423ae681.jpg"
+    },
+    {
+      "title": "Penalty threshold much lower this term - McInnes",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T15:35:48.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58e6/live/0fb7b720-f3e3-11f1-ab1d-57e3d46bdf20.jpg"
+    },
+    {
+      "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+      "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+      "date": "2026-12-09T15:15:20.000Z",
       "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/843fc3cbb5d7aba8c4c4559c1dd4b961433a1905/467_50_4180_3347/master/4180.jpg?width=700&quality=85&auto=format&fit=max&s=aef68455986f5487ba86a1109fcfffbf"
+      "image": "https://i.guim.co.uk/img/media/db864bc912b4e4885e3c8ea9315f661a718482d3/87_0_3086_2469/master/3086.jpg?width=700&quality=85&auto=format&fit=max&s=a9ac775c8e56475333060cfbbe4d3025"
     },
     {
-      "title": "Barcelona v Manchester City: Champions League – live",
-      "link": "https://www.theguardian.com/football/live/2026/dec/08/barcelona-v-manchester-city-champions-league-live",
-      "date": "2026-12-08T21:27:58.000Z",
+      "title": "Why Man City scandal has been met by wall of silence in Abu Dhabi",
+      "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T14:44:10.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg"
+    },
+    {
+      "title": "Widow of Jota pays tribute at Anfield",
+      "link": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T14:34:52.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a39/live/81c50ca0-f3de-11f1-b3ea-7d6e4c523b25.jpg"
+    },
+    {
+      "title": "Spanish Supreme Court upholds Alves' rape acquittal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T14:21:07.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1375/live/ca4f7dd0-0bc7-11f0-9028-6b47f4f81c48.jpg"
+    },
+    {
+      "title": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
+      "link": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+      "date": "2026-12-09T14:14:46.000Z",
       "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/784a75c28a444f2de2fe85d67156749a358b403f/386_96_2288_1831/master/2288.jpg?width=700&quality=85&auto=format&fit=max&s=a964e7a5e93c18764dd9d549420434de"
+      "image": "https://i.guim.co.uk/img/media/36bf867d9c8ab6bc225f1771c7b762375191e77f/700_0_3500_2800/master/3500.jpg?width=700&quality=85&auto=format&fit=max&s=51f3e27f836769f205cd3cff393fb3c1"
     },
     {
-      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T21:06:21.000Z",
+      "title": "Concern or defiance? Man City fans' verdict on the club they love",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T13:36:11.000Z",
       "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg"
     },
     {
-      "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
-      "link": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
-      "date": "2026-12-08T20:56:34.000Z",
+      "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T13:17:52.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/809f/live/23a6ee20-f3c7-11f1-b69c-7967aa6eaa8e.jpg"
+    },
+    {
+      "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
+      "link": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
+      "date": "2026-12-09T12:38:52.000Z",
       "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/04196ffad34f4450771bbac4da552e760c777b74/153_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=3be4ffe9c23ff458d202b5454d740e35"
+      "image": "https://i.guim.co.uk/img/media/0c08b0e7a97502d978002b2017fe6b19116edd06/532_0_4553_3643/master/4553.jpg?width=700&quality=85&auto=format&fit=max&s=013da72e1710f9dffd6747073d2f83ed"
     },
     {
-      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
-      "link": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
-      "date": "2026-12-08T18:53:13.000Z",
+      "title": "Eriksen retires months after second collapse on pitch",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T12:31:18.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg"
+    },
+    {
+      "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
+      "link": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
+      "date": "2026-12-09T12:00:38.000Z",
       "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/43f0935fc1ab25f48a6f8fde0333285c1c6c8918/316_0_4785_3828/master/4785.jpg?width=700&quality=85&auto=format&fit=max&s=b3fb9ef5659ef6cafafdfc7168f12bc3"
-    },
-    {
-      "title": "Keane in talks over New York City FC head coach job",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T18:38:32.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg"
-    },
-    {
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T16:59:05.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg"
-    },
-    {
-      "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T16:52:06.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3f/live/72363250-f325-11f1-9357-3d4f07238939.jpg"
-    },
-    {
-      "title": "Swindon appoint Woodman as new manager",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T16:21:08.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg"
-    },
-    {
-      "title": "Manchester City say their defence is irrefutable - this is their argument",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T16:11:05.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg"
-    },
-    {
-      "title": "Manager ins and outs - 2026-27",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cd94713djgyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T16:07:51.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379d/live/d9deae90-d832-11f1-87c3-29e1cdce63c6.jpg"
-    },
-    {
-      "title": "Football Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers",
-      "link": "https://www.theguardian.com/football/2026/dec/08/fa-cup-third-round-draw-football-daily-newsletter",
-      "date": "2026-12-08T16:03:23.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/aaa8615122a369936c8ddabab56cc9e4892ad5ab/0_199_1567_1254/master/1567.jpg?width=700&quality=85&auto=format&fit=max&s=e9e062fb2d6eb96a84c26f431a1f1bba"
-    },
-    {
-      "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T15:51:56.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f6/live/76a89380-f318-11f1-88b9-059a8c8889e3.jpg"
-    },
-    {
-      "title": "Championship refereeing standards must improve - Mousinho",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6r7gpnkneg2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T14:50:46.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7cb/live/21fa0080-f30e-11f1-88b9-059a8c8889e3.jpg"
-    },
-    {
-      "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
-      "link": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
-      "date": "2026-12-08T14:00:41.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/cd79ba9c05473093c7381228421a25557a5d0263/125_0_3556_2845/master/3556.jpg?width=700&quality=85&auto=format&fit=max&s=9dee817d56b367b204f7d3e6e9052a08"
+      "image": "https://i.guim.co.uk/img/media/5f472f8f93493a38d583f3dc03e5c2b9e820a470/588_70_3651_2921/master/3651.jpg?width=700&quality=85&auto=format&fit=max&s=dda55afc83bfbfb29514bb0c24cdcf5b"
     }
   ],
   "rumours": [
     {
+      "title": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T07:37:47.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bdf/live/143480c0-f3a3-11f1-99b6-a35a62fa4264.png"
+    },
+    {
       "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-08T21:06:21.000Z",
       "source": "BBC Sport",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
-    },
-    {
-      "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
-      "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-      "date": "2026-12-08T10:25:43.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/e4e87c3a53bc41227eeb6820dd961ac8f0c6d4f7/995_509_6180_4944/master/6180.jpg?width=700&quality=85&auto=format&fit=max&s=b85b58773ebbeeb261d2ecd4653b4255"
-    },
-    {
-      "title": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T07:23:40.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/556f/live/26540740-f2cb-11f1-99b6-a35a62fa4264.png"
     }
   ],
   "playerNews": {
     "Declan Rice": [
       {
-        "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+        "title": "Arteta concedes Declan Rice’s workload needs care as midfielder commits to 2031",
         "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
         "date": "2026-12-08T10:25:43.000Z",
         "source": "The Guardian",
         "image": "https://i.guim.co.uk/img/media/e4e87c3a53bc41227eeb6820dd961ac8f0c6d4f7/995_509_6180_4944/master/6180.jpg?width=700&quality=85&auto=format&fit=max&s=b85b58773ebbeeb261d2ecd4653b4255"
-      },
-      {
-        "title": "Arsenal midfielder Rice commits to new long-term contract",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T08:11:06.000Z",
-        "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg"
       }
     ],
     "Emanuel Emegha": [
@@ -156,31 +142,31 @@
         "image": "https://i.guim.co.uk/img/media/77a1cc0a6a077f6b193ff6b5b1a2db686943ac64/876_0_4414_3532/master/4414.jpg?width=700&quality=85&auto=format&fit=max&s=05536dcf35c9f4392843dbd9ae3734f1"
       }
     ],
-    "Michael Keane": [
+    "Thierno Barry": [
       {
-        "title": "Keane in talks over New York City FC head coach job",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T18:38:32.000Z",
+        "title": "Barry pens open letter on how football coaches can drive social change",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-09T16:17:30.000Z",
         "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg"
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f183/live/583c02e0-f3c9-11f1-b69c-7967aa6eaa8e.jpg"
       }
     ],
-    "Freddie Woodman": [
+    "Erling Haaland": [
       {
-        "title": "Swindon appoint Woodman as new manager",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-08T16:21:08.000Z",
-        "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg"
+        "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+        "link": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+        "date": "2026-12-08T22:05:59.000Z",
+        "source": "The Guardian",
+        "image": "https://i.guim.co.uk/img/media/257e63895936f9d09de46e41955f49badf9a8a3f/105_0_2118_1694/master/2118.jpg?width=700&quality=85&auto=format&fit=max&s=b4f8b53ddec11052badcb5c4892b63ce"
       }
     ],
-    "Leny Yoro": [
+    "Matthijs de Ligt": [
       {
-        "title": "Pochettino criticises Premier League over Yoro injury",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-        "date": "2026-12-07T15:56:57.000Z",
-        "source": "BBC Sport",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg"
+        "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
+        "link": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
+        "date": "2026-12-09T12:00:38.000Z",
+        "source": "The Guardian",
+        "image": "https://i.guim.co.uk/img/media/5f472f8f93493a38d583f3dc03e5c2b9e820a470/588_70_3651_2921/master/3651.jpg?width=700&quality=85&auto=format&fit=max&s=dda55afc83bfbfb29514bb0c24cdcf5b"
       }
     ],
     "Amad Diallo": [
