@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:42:38.820Z",
+  "updated": "2026-12-10T00:22:32.935Z",
   "model": {
     "type": "ridge regression on log(market value)",
     "inputs": "age, position, goals per 90, assists per 90, minutes played, club strength",
@@ -11,8 +11,8 @@
   "undervalued": [
     260718,
     192811,
-    176628,
     16344,
+    176628,
     7798
   ],
   "overvalued": [
@@ -87,8 +87,8 @@
       "club": "Arsenal",
       "position": "FW",
       "value": 55000000,
-      "fair": 80500000,
-      "diffPct": 46,
+      "fair": 81000000,
+      "diffPct": 47,
       "label": "Undervalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -241,8 +241,8 @@
       "club": "Chelsea",
       "position": "FW",
       "value": 60000000,
-      "fair": 51500000,
-      "diffPct": -14,
+      "fair": 52000000,
+      "diffPct": -13,
       "label": "Fairly valued",
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -1110,8 +1110,8 @@
       "club": "Liverpool",
       "position": "FW",
       "value": 60000000,
-      "fair": 36500000,
-      "diffPct": -39,
+      "fair": 37000000,
+      "diffPct": -38,
       "label": "Overvalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -1858,8 +1858,8 @@
       "club": "Man City",
       "position": "DF",
       "value": 55000000,
-      "fair": 43000000,
-      "diffPct": -22,
+      "fair": 43500000,
+      "diffPct": -21,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -2001,8 +2001,8 @@
       "club": "Nottingham",
       "position": "MF",
       "value": 10000000,
-      "fair": 25500000,
-      "diffPct": 155,
+      "fair": 26000000,
+      "diffPct": 160,
       "label": "Undervalued",
       "ageOutlook": "Down",
       "ageOutlookPct": -18
@@ -2562,8 +2562,8 @@
       "club": "Tottenham",
       "position": "DF",
       "value": 35000000,
-      "fair": 23500000,
-      "diffPct": -33,
+      "fair": 24000000,
+      "diffPct": -31,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -12
@@ -2661,8 +2661,8 @@
       "club": "Chelsea",
       "position": "DF",
       "value": 50000000,
-      "fair": 35000000,
-      "diffPct": -30,
+      "fair": 35500000,
+      "diffPct": -29,
       "label": null,
       "ageOutlook": "Down",
       "ageOutlookPct": -9
@@ -2925,7 +2925,7 @@
       "club": "Man City",
       "position": "MF",
       "value": 90000000,
-      "fair": 79000000,
+      "fair": 79500000,
       "diffPct": -12,
       "label": null,
       "ageOutlook": "Down",
@@ -3200,11 +3200,11 @@
       "club": "Liverpool",
       "position": "DF",
       "value": 35000000,
-      "fair": 29000000,
-      "diffPct": -17,
+      "fair": 27500000,
+      "diffPct": -21,
       "label": null,
       "ageOutlook": "Down",
-      "ageOutlookPct": -5
+      "ageOutlookPct": -9
     },
     "129946": {
       "name": "Senne Lammens",
@@ -4905,8 +4905,8 @@
       "club": "Man City",
       "position": "DF",
       "value": 50000000,
-      "fair": 59500000,
-      "diffPct": 19,
+      "fair": 60000000,
+      "diffPct": 20,
       "label": null,
       "ageOutlook": "Up",
       "ageOutlookPct": 5

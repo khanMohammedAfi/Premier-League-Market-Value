@@ -1,26 +1,11 @@
 {
-  "updated": "2026-12-09T16:42:31.524Z",
+  "updated": "2026-12-10T00:22:26.275Z",
   "week": {
-    "since": "2026-12-02",
+    "since": "2026-12-03",
     "leaders": [
-      {
-        "name": "Jean-Philippe Mateta",
-        "team": "Crystal Palace",
-        "goals": 3
-      },
-      {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 2
-      },
       {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United",
-        "goals": 2
-      },
-      {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
         "goals": 2
       },
       {
@@ -29,14 +14,14 @@
         "goals": 2
       },
       {
-        "name": "Estevao",
-        "team": "Chelsea",
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace",
         "goals": 2
       },
       {
-        "name": "Brian Madjo",
-        "team": "Aston Villa",
-        "goals": 2
+        "name": "Erling Haaland",
+        "team": "Man City",
+        "goals": 1
       },
       {
         "name": "Thierno Barry",
@@ -44,13 +29,28 @@
         "goals": 1
       },
       {
-        "name": "Oliver McBurnie",
+        "name": "Bruno Fernandes",
+        "team": "Man United",
+        "goals": 1
+      },
+      {
+        "name": "Kiernan Dewsbury Hall",
+        "team": "Everton",
+        "goals": 1
+      },
+      {
+        "name": "Alysson",
+        "team": "Aston Villa",
+        "goals": 1
+      },
+      {
+        "name": "Mohamed Belloumi",
         "team": "Hull City",
         "goals": 1
       },
       {
-        "name": "Bruno Fernandes",
-        "team": "Man United",
+        "name": "Jack Rudoni",
+        "team": "Coventry City",
         "goals": 1
       }
     ]
