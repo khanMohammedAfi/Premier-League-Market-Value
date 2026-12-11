@@ -2,15 +2,27 @@
   "updated": "2026-12-11",
   "items": [
     {
+      "player": "Antonio Nusa",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkg2b3d2dmplbWpxQUhhZ3BFS1YzVTZUR1FvM19UdGxuSGpNTXhtZkhVYVg1T1VxdDg5Z1h0SGVlRDF1UGFfNHZmVlk5cFRIS3liNEUxc0J1T2hCX0xZR0twYTNCa08tbVNIcDB0SVZ1ZTgtSm5GRmpKTzMwNXUtU3BXTTBraTR0WmdOaGJmZnpEZUVGYmVoVC1EeVAzNEFY0gGmAUFVX3lxTE5PbjlaMWlLWXQtcnladzlGWkdMS1ZSSFBsNmMxRTFDaXFTYUc0U3pZZUZZWlBLcFEyMlRVeWZ5bG5ORVJKbVI2N0c1VDdzNzV6YU5iVVZPODF3b054cEJTeV8zTUxHTkVFcmFaOVpTcGRXM0RjaU43UzZzblBRR3drbnQ1TnZPQUVNRkhUQXB4aWRfZ0Vac19nZXNVY3FkTl9FbFp3aFE?oc=5",
+      "summary": "Arsenal have made a decision regarding Antonio Nusa transfer for January window.",
+      "date": "2026-12-11"
+    },
+    {
       "player": "Lamine Camara",
       "from": "Monaco",
       "photo": null,
       "to": "Liverpool",
       "type": "permanent",
       "stage": "talks",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Liverpool open talks to sign Monaco midfielder Lamine Camara.",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YV2J6bmdyVHc4Q05LajlER3gwQ3RWX3dlV2ZZeDFjaGNfQjl2VU5Gc2JFQWUtNGNydm01TXFzSzV0QU5MWlp1ak9hbmdKaU5mVmxmTEV6QQ?oc=5",
+      "summary": "Liverpool have opened talks for Lamine Camara transfer from Monaco.",
       "date": "2026-12-10"
     },
     {
@@ -19,10 +31,22 @@
       "photo": null,
       "to": "Chelsea",
       "type": "permanent",
-      "stage": "advanced",
-      "source": "LiveScore",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeGxsNldvTTR3enRobDFvdkplV2cybDdvdVE3SEFHbkNvdFVlZmVEaWZCLVhxa2tVclcyc09LYnY0TzVzU2ZYY21NRGY0TldXX0xIWENteFZ4YXpTZTNCNUE4UnktNlVMQ1NnejM2UUhpcmh4VHVZbVlVaGs3YXlSQndFMGw0X2ZLSXBqRnVyMlVHM1FXWUZyMkJDOWRlSXBSWVhhS0MydV82c09DZmZSYVB6eFltUnJGRHQ3SjFUdTNmdGZDU3JhVkhYMDRFbEhPT182TGR2QnVKWjZMQWR3?oc=5",
-      "summary": "Agreement close for Chelsea to sign RB Leipzig winger Antonio Nusa.",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea keen on Antonio Nusa but RB Leipzig do not plan to sell.",
+      "date": "2026-12-10"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Sun",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWZObm9KdXhFMEQxTkR6ZTlaWGdWZjl3Szl6RFRnQ01McUR4bkxhdnZnZHVUQko4Z29OTy1YSG1lM2p6dmpaa3pURFJWUlpxaG4yQTFBeDZ1cm0zQlZIT3BSWGVWaTNmUXpUajRlZTRPMHVGekR3UUFJdkwxb0poaHJYYW9ocXk0VFE0WWZQSmMzMXVWNDgtS3lnVHNjc2Rq?oc=5",
+      "summary": "Richarlison wants Manchester United transfer after exile from Tottenham.",
       "date": "2026-12-10"
     },
     {
@@ -120,30 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcFVaWWJic09Sb3N3SlZsZlJVTWFLQnNwSnZvSUZwamkzemI2YUNoczNPRWkwdzZ6QUl5UkRmQml0OXZidUdmaS1keWVKdG40UXNydjdMVkF1V0p3a1MxY3hwQWRPTFpGb0ZRT1ItZEdSSmxKdG10bXp5SU9mcGMwejJObnNZQkw2TUNxNERBdUNaTm1XU1F2blhUdVdnbl9HU0c3alJwRVVWdnBONlN0QUdkdjVFbXQ3STRGbDc2Q0hpWEpoelRkVHM5cUZFRThBbFd2TFpaNEEyRzB2MkVKT19fN1FQZnlZTmNzQ2s1YjJySjRKUjRBcFpHZmhiSUt5?oc=5",
       "summary": "Liverpool likely to re-sign Jarell Quansah from Bayer Leverkusen.",
       "date": "2026-12-08"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football London",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa1U2VF9XSmQ1WDJhUTV3Y0FGNUQ5X3BwMVdWS3d1MlBHSDJ0NkRPOXNkVDAtNWR4WU1fTEdNYmlJUTFfWW1lRUZDajk3Z1pJRW05YUlDX2NaV0otV2pzVXR6Q0g4VC1YQ0VGSmd6bmN6RVVQc2ZZdmpHMjhwQ2gtWlJxZXpGOVhJRkhkUlBaNkJlbXlleWhfVU5MOWvSAaIBQVVfeXFMTkdpMDJMemRFRHFJWnBRVTlPX3VBY1FyZmtib0pNOTlIOTVCRy14bm81Ymd3MUhCN1NZS0RvU3g3NjE4ejlhaWlWSXZ3Uk0yajdwUTd5Uko3YXFRSjR5akpUbzVjaEpPMWhlenNhMV9iclZLU0V1QkZhSGhOa0xrU1lFRlN1cVVOSWxMUWJEc3pDdjRVQ1ozVzVUZEtBUVVQTFhn?oc=5",
-      "summary": "Antonio Nusa doubles down on Arsenal transfer with fresh statement over future.",
-      "date": "2026-12-07"
-    },
-    {
-      "player": "Dan Burn",
-      "from": "Newcastle",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p78916.png",
-      "to": "Newcastle United",
-      "type": "contract",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-      "summary": "Newcastle United captain Dan Burn signs new contract until summer 2028.",
-      "date": "2026-12-05"
     }
   ]
 }
