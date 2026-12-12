@@ -1,23 +1,8 @@
 {
-  "updated": "2026-12-11T19:33:04.955Z",
+  "updated": "2026-12-12T02:51:32.924Z",
   "week": {
-    "since": "2026-12-04",
+    "since": "2026-12-05",
     "leaders": [
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United",
-        "goals": 2
-      },
-      {
-        "name": "Matheus Cunha",
-        "team": "Man United",
-        "goals": 2
-      },
-      {
-        "name": "Jean-Philippe Mateta",
-        "team": "Crystal Palace",
-        "goals": 2
-      },
       {
         "name": "Erling Haaland",
         "team": "Man City",
@@ -29,28 +14,38 @@
         "goals": 1
       },
       {
-        "name": "Bruno Fernandes",
-        "team": "Man United",
-        "goals": 1
-      },
-      {
         "name": "Kiernan Dewsbury Hall",
         "team": "Everton",
         "goals": 1
       },
       {
-        "name": "Alysson",
-        "team": "Aston Villa",
+        "name": "Thiago",
+        "team": "Brentford",
         "goals": 1
       },
       {
-        "name": "Mohamed Belloumi",
-        "team": "Hull City",
+        "name": "Gabriel Magalhães",
+        "team": "Arsenal",
         "goals": 1
       },
       {
-        "name": "Jack Rudoni",
-        "team": "Coventry City",
+        "name": "Trai Hume",
+        "team": "Sunderland",
+        "goals": 1
+      },
+      {
+        "name": "Hugo Larsson",
+        "team": "Fulham",
+        "goals": 1
+      },
+      {
+        "name": "Kenny Tete",
+        "team": "Fulham",
+        "goals": 1
+      },
+      {
+        "name": "Mohammed Kudus",
+        "team": "Tottenham",
         "goals": 1
       }
     ]
