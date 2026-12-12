@@ -1,41 +1,89 @@
 {
-  "updated": "2026-12-12T02:51:51.149Z",
-  "lastChange": "2026-12-06T18:15:38.298Z",
-  "summary": "Aston Villa moved up one position to 11th after a 3-3 draw with Crystal Palace at home. Newcastle dropped to 12th following a 0-1 home loss to Sunderland, who rose to 18th, while Manchester United fell to 19th after a 3-1 home win against Coventry City.",
+  "updated": "2026-12-12T18:11:54.531Z",
+  "lastChange": "2026-12-12T18:11:51.939Z",
+  "summary": "Brentford climbed from 6th to 4th after a 2-0 win at Fulham. Newcastle advanced from 12th to 9th following a 3-0 victory over Ipswich Town, who dropped from 17th to 18th. Chelsea moved up from 7th to 5th, while Brighton & Hove slipped from 4th to 6th. Leeds United fell from 5th to 7th after a goalless draw with Liverpool. Hull City, Tottenham, and Aston Villa all dropped one place to 10th, 11th, and 12th respectively. Sunderland moved up from 18th to 17th.",
   "items": [
-    "Aston Villa moved from 12 to 11 (Drew 3-3 with Crystal Palace at home)",
-    "Newcastle moved from 11 to 12 (Lost 0-1 to Sunderland at home)",
-    "Sunderland moved from 19 to 18 (Beat Newcastle 1-0 away)",
-    "Man United moved from 18 to 19 (Beat Coventry City 3-1 at home)"
+    "Brentford moved from 6 to 4 (Beat Fulham 2-0 away)",
+    "Chelsea moved from 7 to 5",
+    "Brighton Hove moved from 4 to 6",
+    "Leeds United moved from 5 to 7 (Drew 0-0 with Liverpool away)",
+    "Newcastle moved from 12 to 9 (Beat Ipswich Town 3-0 away)",
+    "Hull City moved from 9 to 10",
+    "Tottenham moved from 10 to 11",
+    "Aston Villa moved from 11 to 12",
+    "Sunderland moved from 18 to 17",
+    "Ipswich Town moved from 17 to 18 (Lost 0-3 to Newcastle at home)"
   ],
   "moves": [
     {
-      "club": "Aston Villa",
-      "crest": "https://crests.football-data.org/58.png",
-      "from": 12,
-      "to": 11,
-      "reason": "Drew 3-3 with Crystal Palace at home"
+      "club": "Brentford",
+      "crest": "https://crests.football-data.org/402.png",
+      "from": 6,
+      "to": 4,
+      "reason": "Beat Fulham 2-0 away"
+    },
+    {
+      "club": "Chelsea",
+      "crest": "https://crests.football-data.org/61.png",
+      "from": 7,
+      "to": 5,
+      "reason": null
+    },
+    {
+      "club": "Brighton Hove",
+      "crest": "https://crests.football-data.org/397.png",
+      "from": 4,
+      "to": 6,
+      "reason": null
+    },
+    {
+      "club": "Leeds United",
+      "crest": "https://crests.football-data.org/341.png",
+      "from": 5,
+      "to": 7,
+      "reason": "Drew 0-0 with Liverpool away"
     },
     {
       "club": "Newcastle",
       "crest": "https://crests.football-data.org/67.png",
+      "from": 12,
+      "to": 9,
+      "reason": "Beat Ipswich Town 3-0 away"
+    },
+    {
+      "club": "Hull City",
+      "crest": "https://crests.football-data.org/322.png",
+      "from": 9,
+      "to": 10,
+      "reason": null
+    },
+    {
+      "club": "Tottenham",
+      "crest": "https://crests.football-data.org/73.png",
+      "from": 10,
+      "to": 11,
+      "reason": null
+    },
+    {
+      "club": "Aston Villa",
+      "crest": "https://crests.football-data.org/58.png",
       "from": 11,
       "to": 12,
-      "reason": "Lost 0-1 to Sunderland at home"
+      "reason": null
     },
     {
       "club": "Sunderland",
       "crest": "https://crests.football-data.org/71.png",
-      "from": 19,
-      "to": 18,
-      "reason": "Beat Newcastle 1-0 away"
+      "from": 18,
+      "to": 17,
+      "reason": null
     },
     {
-      "club": "Man United",
-      "crest": "https://crests.football-data.org/66.png",
-      "from": 18,
-      "to": 19,
-      "reason": "Beat Coventry City 3-1 at home"
+      "club": "Ipswich Town",
+      "crest": "https://crests.football-data.org/349.png",
+      "from": 17,
+      "to": 18,
+      "reason": "Lost 0-3 to Newcastle at home"
     }
   ],
   "players": {

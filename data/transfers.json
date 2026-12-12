@@ -2,6 +2,18 @@
   "updated": "2026-12-12",
   "items": [
     {
+      "player": "Harvey Elliott",
+      "from": "Liverpool",
+      "photo": null,
+      "to": "Valencia",
+      "type": "loan",
+      "stage": "talks",
+      "source": "LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLXlKcHhsNmxqd0Uzaldra3d0bkF2VkR2VXBWNEE5YzM2c3MxZlJUbjQ4R2lXN0U1dVZiRGdmbzYyTk01QzdocElGYk8zb1d0RWN1NDlsVmZJLTM0aHdycy1LTzJzY1kwODFubkRHTlIycUZQQlBMTkFwVGF2YU9qd0dUYkk0LVZXRjNCUEp6dUFuaXRyaWNiX1dVdWk4U25yZXlvWnhBTk1RRGZENUZ6Nm5aUGVDZkdndkpSUHltUzRISDg2TTQyay1YUzY1cllMYUV6X2lkMFRhdG90bHM0Z3FocnNqbkNfdHp1LTV0NmE0WUdLSWZUZnE4Y1pwWkNBbDQ3cQ?oc=5",
+      "summary": "Liverpool and Valencia are discussing cutting Harvey Elliott's loan spell short before January window.",
+      "date": "2026-12-12"
+    },
+    {
       "player": "Antonio Nusa",
       "from": "Unknown club",
       "photo": null,
@@ -15,15 +27,39 @@
     },
     {
       "player": "Lamine Camara",
-      "from": "Monaco",
+      "from": "Unknown club",
       "photo": null,
       "to": "Liverpool",
       "type": "permanent",
       "stage": "talks",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YV2J6bmdyVHc4Q05LajlER3gwQ3RWX3dlV2ZZeDFjaGNfQjl2VU5Gc2JFQWUtNGNydm01TXFzSzV0QU5MWlp1ak9hbmdKaU5mVmxmTEV6QQ?oc=5",
-      "summary": "Liverpool have opened talks for Lamine Camara transfer from Monaco.",
-      "date": "2026-12-10"
+      "source": "KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2tteS1BU0xyZVI4R2VGMkxabUEtQUNidXBUZkx3Z0wtMk50TVRMbzBDNElTUlZkbXpLaC1NazBOTzhiX0l0US13bTYxWThHS0ZPOEp2TUhzakpfamQyRUVsRFdiR21DMjNWcUtTZ24tRmVBTG13ZjN3UHc3cDByOFcwa3pFRzNZd3R3bXlKcGhFQkgzU2w2a3U2YlFiMnpDRVFwVWdnWHhSMVRiTVl4RVN2TDNYZDA?oc=5",
+      "summary": "Liverpool in talks with Monaco over transfer of Lamine Camara.",
+      "date": "2026-12-11"
+    },
+    {
+      "player": "Michael Kayode",
+      "from": "Brentford",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Liverpool and Man City interested in Brentford defender Michael Kayode.",
+      "date": "2026-12-11"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Man United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sportscape Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUh6N3kwcURDR2FmLXQ1QmhSS3czNEotczA1VHhnOVNuYzNFekRfQmJLazZuQ0VLMTQwZnc4X2stbWJONXRoVmZwUU54TW43LXk4UEhRMDNYQVZ6WVNCUGJWZ09mUnhoVGRZM3I3NlNiUG9uQWNsRzNYOHJOZGpNRmJLNWZlRU1ueEliSjFNZnBhRjFyR3VDdQ?oc=5",
+      "summary": "Richarlison wants a Premier League move to Man United from Trabzonspor.",
+      "date": "2026-12-11"
     },
     {
       "player": "Antonio Nusa",
@@ -47,6 +83,18 @@
       "source": "The Sun",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWZObm9KdXhFMEQxTkR6ZTlaWGdWZjl3Szl6RFRnQ01McUR4bkxhdnZnZHVUQko4Z29OTy1YSG1lM2p6dmpaa3pURFJWUlpxaG4yQTFBeDZ1cm0zQlZIT3BSWGVWaTNmUXpUajRlZTRPMHVGekR3UUFJdkwxb0poaHJYYW9ocXk0VFE0WWZQSmMzMXVWNDgtS3lnVHNjc2Rq?oc=5",
       "summary": "Richarlison wants Manchester United transfer after exile from Tottenham.",
+      "date": "2026-12-10"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Sun",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWZObm9KdXhFMEQxTkR6ZTlaWGdWZjl3Szl6RFRnQ01McUR4bkxhdnZnZHVUQko4Z29OTy1YSG1lM2p6dmpaa3pURFJWUlpxaG4yQTFBeDZ1cm0zQlZIT3BSWGVWaTNmUXpUajRlZTRPMHVGekR3UUFJdkwxb0poaHJYYW9ocXk0VFE0WWZQSmMzMXVWNDgtS3lnVHNjc2Rq?oc=5",
+      "summary": "Richarlison wants Man Utd transfer after Tottenham exile.",
       "date": "2026-12-10"
     },
     {
@@ -95,54 +143,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
       "summary": "Arsenal midfielder Declan Rice commits to new long-term contract until 2031.",
-      "date": "2026-12-08"
-    },
-    {
-      "player": "Destiny Udogie",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487053.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United is interested in Tottenham's Destiny Udogie.",
-      "date": "2026-12-08"
-    },
-    {
-      "player": "Osorio",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Crystal Palace",
-      "type": "permanent",
-      "stage": "advanced",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWN3TUVMOXlmc1gzV3NURmdNVk8teF9lMDNselVjSEMyUTlaTDF0NXZEWEVpR1R0LS1TV09YVmt4RUVxRTROTUZCdXpTSW5fM1Rua3ltWEMzYjJYdTRyeDRTQ0phR2xzeWxmM2dMaDU1VzR0Z3RheURfNnc2ZC1RYlhnTEhKU3dDaDJndUhoV3ZaT1lwOG94cG5IUU1UU3JNZjRCeTlsSmxZOEot?oc=5",
-      "summary": "Crystal Palace close to triggering £25m transfer clause for Osorio.",
-      "date": "2026-12-08"
-    },
-    {
-      "player": "Hutchinson",
-      "from": "Premier League club",
-      "photo": null,
-      "to": "AC Milan",
-      "type": "loan",
-      "stage": "talks",
-      "source": "TribalFootball",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORFJLc1UxOE1leTNkMW8wY3JXQkdSUUVYX0tiSXFZN0p1dFZHY19NY0JHWG1hOHdPQnhvR1A2RVQtOG1TSnJlX1dUMmdoZlBKdGJBa1NPUDRIRlRFQlgySVd4NTJ0NTEwbUF5OGMxNjRzT2hTeXk0eFdWNU0wbVhFU0tLalNQZ0FiNDdUZVJCNEluRXAwSlh1dDh4WU1ERk1aQlY4WXpXUVNJWi1vOUZxUVVFb0l5YzFSZkVsS3lMVVN0U21RTTg3alhuMkNxUmd6VlJGRUlGaTdzdHVFV2M4MF9rc1d3bi10UGVidUhWellYRlJvbmFTNnMxUGVFanc?oc=5",
-      "summary": "AC Milan demands to retain Premier League loan star Hutchinson.",
-      "date": "2026-12-08"
-    },
-    {
-      "player": "Jarell Quansah",
-      "from": "Bayer Leverkusen",
-      "photo": null,
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcFVaWWJic09Sb3N3SlZsZlJVTWFLQnNwSnZvSUZwamkzemI2YUNoczNPRWkwdzZ6QUl5UkRmQml0OXZidUdmaS1keWVKdG40UXNydjdMVkF1V0p3a1MxY3hwQWRPTFpGb0ZRT1ItZEdSSmxKdG10bXp5SU9mcGMwejJObnNZQkw2TUNxNERBdUNaTm1XU1F2blhUdVdnbl9HU0c3alJwRVVWdnBONlN0QUdkdjVFbXQ3STRGbDc2Q0hpWEpoelRkVHM5cUZFRThBbFd2TFpaNEEyRzB2MkVKT19fN1FQZnlZTmNzQ2s1YjJySjRKUjRBcFpHZmhiSUt5?oc=5",
-      "summary": "Liverpool likely to re-sign Jarell Quansah from Bayer Leverkusen.",
       "date": "2026-12-08"
     }
   ]

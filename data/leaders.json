@@ -1,8 +1,13 @@
 {
-  "updated": "2026-12-12T02:51:32.924Z",
+  "updated": "2026-12-12T18:11:32.096Z",
   "week": {
     "since": "2026-12-05",
     "leaders": [
+      {
+        "name": "Matias Fernandez-Pardo",
+        "team": "Newcastle",
+        "goals": 2
+      },
       {
         "name": "Erling Haaland",
         "team": "Man City",
@@ -11,6 +16,11 @@
       {
         "name": "Thierno Barry",
         "team": "Everton",
+        "goals": 1
+      },
+      {
+        "name": "Keane Lewis-Potter",
+        "team": "Brentford",
         "goals": 1
       },
       {
@@ -24,28 +34,23 @@
         "goals": 1
       },
       {
+        "name": "Jaidon Anthony",
+        "team": "Brentford",
+        "goals": 1
+      },
+      {
         "name": "Gabriel Magalhães",
         "team": "Arsenal",
         "goals": 1
       },
       {
+        "name": "Levi Colwill",
+        "team": "Chelsea",
+        "goals": 1
+      },
+      {
         "name": "Trai Hume",
         "team": "Sunderland",
-        "goals": 1
-      },
-      {
-        "name": "Hugo Larsson",
-        "team": "Fulham",
-        "goals": 1
-      },
-      {
-        "name": "Kenny Tete",
-        "team": "Fulham",
-        "goals": 1
-      },
-      {
-        "name": "Mohammed Kudus",
-        "team": "Tottenham",
         "goals": 1
       }
     ]
@@ -84,6 +89,11 @@
         "goals": 2
       },
       {
+        "name": "Levi Colwill",
+        "team": "Chelsea",
+        "goals": 2
+      },
+      {
         "name": "Estevao",
         "team": "Chelsea",
         "goals": 2
@@ -94,14 +104,9 @@
         "goals": 2
       },
       {
-        "name": "Thierno Barry",
-        "team": "Everton",
-        "goals": 1
-      },
-      {
-        "name": "Oliver McBurnie",
-        "team": "Hull City",
-        "goals": 1
+        "name": "Matias Fernandez-Pardo",
+        "team": "Newcastle",
+        "goals": 2
       }
     ]
   }
