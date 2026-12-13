@@ -1860,7 +1860,7 @@
   },
   {
     "date": "2026-12-12T17:30:00Z",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 65,
     "home": "Man City",
@@ -1868,8 +1868,8 @@
     "awayId": 61,
     "away": "Chelsea",
     "awayCrest": "https://crests.football-data.org/61.png",
-    "homeGoals": 0,
-    "awayGoals": 1
+    "homeGoals": 3,
+    "awayGoals": 3
   },
   {
     "date": "2026-12-13T14:00:00Z",

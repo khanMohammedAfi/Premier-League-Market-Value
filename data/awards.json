@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T18:11:34.070Z",
+  "updated": "2026-12-13T01:34:44.969Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
+    {
+      "name": "Erling Haaland",
+      "team": "Man City",
+      "goals": 3
+    },
     {
       "name": "Jean-Philippe Mateta",
       "team": "Crystal Palace",
       "goals": 3
-    },
-    {
-      "name": "Erling Haaland",
-      "team": "Man City",
-      "goals": 2
     },
     {
       "name": "Dominic Calvert-Lewin",

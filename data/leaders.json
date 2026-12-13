@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T18:11:32.096Z",
+  "updated": "2026-12-13T01:34:43.342Z",
   "week": {
-    "since": "2026-12-05",
+    "since": "2026-12-06",
     "leaders": [
       {
         "name": "Matias Fernandez-Pardo",
@@ -14,8 +14,8 @@
         "goals": 1
       },
       {
-        "name": "Thierno Barry",
-        "team": "Everton",
+        "name": "Morgan Rogers",
+        "team": "Chelsea",
         "goals": 1
       },
       {
@@ -24,13 +24,8 @@
         "goals": 1
       },
       {
-        "name": "Kiernan Dewsbury Hall",
-        "team": "Everton",
-        "goals": 1
-      },
-      {
-        "name": "Thiago",
-        "team": "Brentford",
+        "name": "Cole Palmer",
+        "team": "Chelsea",
         "goals": 1
       },
       {
@@ -39,18 +34,13 @@
         "goals": 1
       },
       {
-        "name": "Gabriel Magalhães",
-        "team": "Arsenal",
-        "goals": 1
-      },
-      {
         "name": "Levi Colwill",
         "team": "Chelsea",
         "goals": 1
       },
       {
-        "name": "Trai Hume",
-        "team": "Sunderland",
+        "name": "Iliman Ndiaye",
+        "team": "Man City",
         "goals": 1
       }
     ]
@@ -59,14 +49,14 @@
     "since": "2026-11-30",
     "leaders": [
       {
-        "name": "Jean-Philippe Mateta",
-        "team": "Crystal Palace",
+        "name": "Erling Haaland",
+        "team": "Man City",
         "goals": 3
       },
       {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 2
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace",
+        "goals": 3
       },
       {
         "name": "Dominic Calvert-Lewin",
