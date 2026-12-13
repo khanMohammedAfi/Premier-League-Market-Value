@@ -1873,7 +1873,7 @@
   },
   {
     "date": "2026-12-13T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 71,
     "home": "Sunderland",
@@ -1881,12 +1881,12 @@
     "awayId": 351,
     "away": "Nottingham",
     "awayCrest": "https://crests.football-data.org/351.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 2
   },
   {
     "date": "2026-12-13T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 397,
     "home": "Brighton Hove",
@@ -1894,12 +1894,12 @@
     "awayId": 62,
     "away": "Everton",
     "awayCrest": "https://crests.football-data.org/62.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-13T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 57,
     "home": "Arsenal",
@@ -1907,12 +1907,12 @@
     "awayId": 1044,
     "away": "Bournemouth",
     "awayCrest": "https://crests.football-data.org/bournemouth.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 4,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-13T16:30:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 15,
     "homeId": 1076,
     "home": "Coventry City",
@@ -1920,8 +1920,8 @@
     "awayId": 58,
     "away": "Aston Villa",
     "awayCrest": "https://crests.football-data.org/58.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 2
   },
   {
     "date": "2026-12-13T19:00:00Z",

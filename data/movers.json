@@ -1,35 +1,89 @@
 {
-  "updated": "2026-12-13T01:35:03.222Z",
-  "lastChange": "2026-12-13T01:35:00.800Z",
-  "summary": "Brighton Hove moved up from 6th to 5th place, while Leeds United moved from 7th to 6th after a 0-0 draw with Liverpool away. Chelsea dropped from 5th to 7th following a 3-3 draw with Manchester City away. Erling Haaland scored his 13th goal and Cole Palmer scored his 4th.",
+  "updated": "2026-12-13T17:40:53.430Z",
+  "lastChange": "2026-12-13T17:40:49.806Z",
+  "summary": "Brighton Hove climbed to 3rd place after beating Everton 2-1 at home. Liverpool dropped to 4th following a 0-0 home draw with Leeds United. Brentford moved up to 5th after a 2-0 away win over Fulham. Newcastle rose to 8th with a 3-0 away victory against Ipswich Town. Aston Villa advanced to 9th place. Bournemouth fell to 10th after losing 1-4 away to Arsenal. Hull City moved down to 11th, while Tottenham dropped to 12th. Nottingham moved up to 14th after a 2-2 draw away at Sunderland. Coventry City dropped to 15th.",
   "items": [
-    "Brighton Hove moved from 6 to 5",
-    "Leeds United moved from 7 to 6 (Drew 0-0 with Liverpool away)",
-    "Chelsea moved from 5 to 7 (Drew 3-3 with Man City away)",
-    "Erling Haaland scored 1 more (now 13)",
-    "Cole Palmer scored 1 more (now 4)"
+    "Brighton Hove moved from 5 to 3 (Beat Everton 2-1 at home)",
+    "Liverpool moved from 3 to 4 (Drew 0-0 with Leeds United at home)",
+    "Brentford moved from 4 to 5 (Beat Fulham 2-0 away)",
+    "Newcastle moved from 9 to 8 (Beat Ipswich Town 3-0 away)",
+    "Aston Villa moved from 12 to 9",
+    "Bournemouth moved from 8 to 10 (Lost 1-4 to Arsenal away)",
+    "Hull City moved from 10 to 11",
+    "Tottenham moved from 11 to 12",
+    "Nottingham moved from 15 to 14 (Drew 2-2 with Sunderland away)",
+    "Coventry City moved from 14 to 15"
   ],
   "moves": [
     {
       "club": "Brighton Hove",
       "crest": "https://crests.football-data.org/397.png",
-      "from": 6,
+      "from": 5,
+      "to": 3,
+      "reason": "Beat Everton 2-1 at home"
+    },
+    {
+      "club": "Liverpool",
+      "crest": "https://crests.football-data.org/64.png",
+      "from": 3,
+      "to": 4,
+      "reason": "Drew 0-0 with Leeds United at home"
+    },
+    {
+      "club": "Brentford",
+      "crest": "https://crests.football-data.org/402.png",
+      "from": 4,
       "to": 5,
+      "reason": "Beat Fulham 2-0 away"
+    },
+    {
+      "club": "Newcastle",
+      "crest": "https://crests.football-data.org/67.png",
+      "from": 9,
+      "to": 8,
+      "reason": "Beat Ipswich Town 3-0 away"
+    },
+    {
+      "club": "Aston Villa",
+      "crest": "https://crests.football-data.org/58.png",
+      "from": 12,
+      "to": 9,
       "reason": null
     },
     {
-      "club": "Leeds United",
-      "crest": "https://crests.football-data.org/341.png",
-      "from": 7,
-      "to": 6,
-      "reason": "Drew 0-0 with Liverpool away"
+      "club": "Bournemouth",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "from": 8,
+      "to": 10,
+      "reason": "Lost 1-4 to Arsenal away"
     },
     {
-      "club": "Chelsea",
-      "crest": "https://crests.football-data.org/61.png",
-      "from": 5,
-      "to": 7,
-      "reason": "Drew 3-3 with Man City away"
+      "club": "Hull City",
+      "crest": "https://crests.football-data.org/322.png",
+      "from": 10,
+      "to": 11,
+      "reason": null
+    },
+    {
+      "club": "Tottenham",
+      "crest": "https://crests.football-data.org/73.png",
+      "from": 11,
+      "to": 12,
+      "reason": null
+    },
+    {
+      "club": "Nottingham",
+      "crest": "https://crests.football-data.org/351.png",
+      "from": 15,
+      "to": 14,
+      "reason": "Drew 2-2 with Sunderland away"
+    },
+    {
+      "club": "Coventry City",
+      "crest": "https://crests.football-data.org/1076.png",
+      "from": 14,
+      "to": 15,
+      "reason": null
     }
   ],
   "players": {

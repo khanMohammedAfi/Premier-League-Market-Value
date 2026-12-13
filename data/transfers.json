@@ -22,7 +22,19 @@
       "stage": "interest",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Brighton's goalkeeper Bart Verbruggen is a target for Manchester United.",
+      "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United.",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "from": "Aston Villa",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
+      "to": "Aston Villa",
+      "type": "loan",
+      "stage": "agreed",
+      "source": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTV9KS2RRWkZOb2UtNzhiTEFrTFZJV0NhVXlHMUgtaVRzbHRlOENjMGlqZkl0djVGdllBbjk1LWdYeTM3QndhbjJrOG1UckE?oc=5",
+      "summary": "Chelsea will not recall Alejandro Garnacho from Aston Villa loan.",
       "date": "2026-12-12"
     },
     {
@@ -31,7 +43,7 @@
       "photo": null,
       "to": "Arsenal",
       "type": "permanent",
-      "stage": "talks",
+      "stage": "interest",
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
       "summary": "Arsenal interest intensifying ahead of January transfer window for Antonio Nusa.",
@@ -106,7 +118,7 @@
       "stage": "talks",
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNFRlVFYxOUU1d3NjTjNXT3ZfeVAzMmt4QTRhLS0xRkhESVgwNzZLeG9kUGpRa3p0LUVxX0FQbFgtUVdOOGpHSU1XMkYxZm4wa3k4SWNwd2JHTmp2aTVDVjZRcEN2MkFzajUxYWpzT0paT1YzMWtyRU9VV0dheV9uZDR1V1hUOVktVHJOOXJ1SXFPY0xkanVabDFLODRJZTNzdGVydFFwZ3V5bi1wTzluQmVFUzJDdUxTV0tmcGFoMGNxejZTZUJkOXA1Yk1rVHFRNThkVFF1eXFlZDY1akE?oc=5",
-      "summary": "Arsenal hold further talks over Breno Sales transfer from Vasco da Gama.",
+      "summary": "Arsenal hold further talks for move for Vasco da Gama starlet Breno Sales.",
       "date": "2026-12-11"
     },
     {
@@ -130,19 +142,7 @@
       "stage": "interest",
       "source": "The Sun",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWZObm9KdXhFMEQxTkR6ZTlaWGdWZjl3Szl6RFRnQ01McUR4bkxhdnZnZHVUQko4Z29OTy1YSG1lM2p6dmpaa3pURFJWUlpxaG4yQTFBeDZ1cm0zQlZIT3BSWGVWaTNmUXpUajRlZTRPMHVGekR3UUFJdkwxb0poaHJYYW9ocXk0VFE0WWZQSmMzMXVWNDgtS3lnVHNjc2Rq?oc=5",
-      "summary": "Richarlison wants Man Utd transfer to rescue Pochettino's season after Tottenham exile.",
-      "date": "2026-12-10"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "The Sun",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWZObm9KdXhFMEQxTkR6ZTlaWGdWZjl3Szl6RFRnQ01McUR4bkxhdnZnZHVUQko4Z29OTy1YSG1lM2p6dmpaa3pURFJWUlpxaG4yQTFBeDZ1cm0zQlZIT3BSWGVWaTNmUXpUajRlZTRPMHVGekR3UUFJdkwxb0poaHJYYW9ocXk0VFE0WWZQSmMzMXVWNDgtS3lnVHNjc2Rq?oc=5",
-      "summary": "Richarlison wants Man Utd transfer after Tottenham exile.",
+      "summary": "Richarlison wants Man Utd transfer after Tottenham exile to help Pochettino's season.",
       "date": "2026-12-10"
     }
   ]
