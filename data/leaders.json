@@ -1,11 +1,26 @@
 {
-  "updated": "2026-12-13T17:40:34.251Z",
+  "updated": "2026-12-14T01:21:11.923Z",
   "week": {
-    "since": "2026-12-06",
+    "since": "2026-12-07",
     "leaders": [
+      {
+        "name": "Nicolas Jackson",
+        "team": "Aston Villa",
+        "goals": 3
+      },
+      {
+        "name": "Alysson",
+        "team": "Aston Villa",
+        "goals": 2
+      },
       {
         "name": "Martin Ødegaard",
         "team": "Arsenal",
+        "goals": 2
+      },
+      {
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace",
         "goals": 2
       },
       {
@@ -16,11 +31,6 @@
       {
         "name": "Erling Haaland",
         "team": "Man City",
-        "goals": 1
-      },
-      {
-        "name": "Nicolas Jackson",
-        "team": "Aston Villa",
         "goals": 1
       },
       {
@@ -42,16 +52,6 @@
         "name": "Pascal Groß",
         "team": "Brighton Hove",
         "goals": 1
-      },
-      {
-        "name": "Cole Palmer",
-        "team": "Chelsea",
-        "goals": 1
-      },
-      {
-        "name": "Liam Delap",
-        "team": "Nottingham",
-        "goals": 1
       }
     ]
   },
@@ -59,13 +59,23 @@
     "since": "2026-11-30",
     "leaders": [
       {
+        "name": "Jean-Philippe Mateta",
+        "team": "Crystal Palace",
+        "goals": 5
+      },
+      {
         "name": "Erling Haaland",
         "team": "Man City",
         "goals": 3
       },
       {
-        "name": "Jean-Philippe Mateta",
-        "team": "Crystal Palace",
+        "name": "Nicolas Jackson",
+        "team": "Aston Villa",
+        "goals": 3
+      },
+      {
+        "name": "Alysson",
+        "team": "Aston Villa",
         "goals": 3
       },
       {
@@ -96,16 +106,6 @@
       {
         "name": "Brandon Thomas-Asante",
         "team": "Coventry City",
-        "goals": 2
-      },
-      {
-        "name": "Levi Colwill",
-        "team": "Chelsea",
-        "goals": 2
-      },
-      {
-        "name": "Estevao",
-        "team": "Chelsea",
         "goals": 2
       }
     ]

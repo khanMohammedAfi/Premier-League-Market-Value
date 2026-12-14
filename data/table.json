@@ -85,6 +85,18 @@
   },
   {
     "position": 8,
+    "club": "Aston Villa",
+    "crest": "https://crests.football-data.org/58.png",
+    "id": 58,
+    "played": 15,
+    "won": 5,
+    "drawn": 7,
+    "lost": 3,
+    "gd": 4,
+    "points": 22
+  },
+  {
+    "position": 9,
     "club": "Newcastle",
     "crest": "https://crests.football-data.org/67.png",
     "id": 67,
@@ -93,18 +105,6 @@
     "drawn": 4,
     "lost": 5,
     "gd": 1,
-    "points": 22
-  },
-  {
-    "position": 9,
-    "club": "Aston Villa",
-    "crest": "https://crests.football-data.org/58.png",
-    "id": 58,
-    "played": 15,
-    "won": 5,
-    "drawn": 7,
-    "lost": 3,
-    "gd": 0,
     "points": 22
   },
   {
@@ -176,7 +176,7 @@
     "won": 5,
     "drawn": 0,
     "lost": 10,
-    "gd": -13,
+    "gd": -17,
     "points": 15
   },
   {
@@ -220,11 +220,11 @@
     "club": "Man United",
     "crest": "https://crests.football-data.org/66.png",
     "id": 66,
-    "played": 14,
+    "played": 15,
     "won": 2,
     "drawn": 5,
-    "lost": 7,
-    "gd": -12,
+    "lost": 8,
+    "gd": -13,
     "points": 11
   },
   {
@@ -232,11 +232,11 @@
     "club": "Crystal Palace",
     "crest": "https://crests.football-data.org/354.png",
     "id": 354,
-    "played": 14,
-    "won": 2,
+    "played": 15,
+    "won": 3,
     "drawn": 2,
     "lost": 10,
-    "gd": -17,
-    "points": 8
+    "gd": -16,
+    "points": 11
   }
 ]

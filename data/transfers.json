@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "player": "Harvey Elliott",
@@ -35,6 +35,18 @@
       "source": "懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTV9KS2RRWkZOb2UtNzhiTEFrTFZJV0NhVXlHMUgtaVRzbHRlOENjMGlqZkl0djVGdllBbjk1LWdYeTM3QndhbjJrOG1UckE?oc=5",
       "summary": "Chelsea will not recall Alejandro Garnacho from Aston Villa loan.",
+      "date": "2026-12-12"
+    },
+    {
+      "player": "Hall",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPOGd6TWRmd1E0UHpmR0s2ei1WNUxjdzBkZll1NkpUelNEU2hIODcxRU1raWNuX0ZVbkxDVHVBbTJxZDBzU25aR1BzYVRKR3pTalkyeXZQMXdKYWlSQW5ENUlnTTZuZl80M1BDaW5NMmtSNUlYbzJMa01vWHdwN3o0T0VDY0ZGRkRGd0dHclZXX0xNeTdQR1JpQzNhYXdKbXZnR0dBRDdmRHZUYWg2RmN2NmlwWjNYRHZTajh1MXhNT2dRTWlOTUJ2aGViV0pxOFhLWkZTUE9pazVLS0ZHNzV4eS1ud29PeEV6QTJCeF96ODY3dVNnTWhXbzFPSVFoWmRRTGhfVVZCcnVVc3N4bHVMYVVlQTMzOXhJclR2TFZfVmxzUjdqMGs2d19BU2RPd2N2dkNwc3N1Rmg1SXczb0hyUU40OHN1Sk1YWGthaFFVRXRaanJvZW5sQ2luQmRHaDdlZ1MxUFVESV9LUFJCckE?oc=5",
+      "summary": "Man Utd target Hall transfer as Raum move blocked.",
       "date": "2026-12-12"
     },
     {
@@ -131,18 +143,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
       "summary": "Chelsea keen on Antonio Nusa but RB Leipzig do not plan to sell.",
-      "date": "2026-12-10"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "The Sun",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWZObm9KdXhFMEQxTkR6ZTlaWGdWZjl3Szl6RFRnQ01McUR4bkxhdnZnZHVUQko4Z29OTy1YSG1lM2p6dmpaa3pURFJWUlpxaG4yQTFBeDZ1cm0zQlZIT3BSWGVWaTNmUXpUajRlZTRPMHVGekR3UUFJdkwxb0poaHJYYW9ocXk0VFE0WWZQSmMzMXVWNDgtS3lnVHNjc2Rq?oc=5",
-      "summary": "Richarlison wants Man Utd transfer after Tottenham exile to help Pochettino's season.",
       "date": "2026-12-10"
     }
   ]

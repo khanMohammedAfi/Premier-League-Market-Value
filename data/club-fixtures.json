@@ -1912,7 +1912,7 @@
   },
   {
     "date": "2026-12-13T16:30:00Z",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 1076,
     "home": "Coventry City",
@@ -1921,11 +1921,11 @@
     "away": "Aston Villa",
     "awayCrest": "https://crests.football-data.org/58.png",
     "homeGoals": 0,
-    "awayGoals": 2
+    "awayGoals": 6
   },
   {
     "date": "2026-12-13T19:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 354,
     "home": "Crystal Palace",
@@ -1933,8 +1933,8 @@
     "awayId": 66,
     "away": "Man United",
     "awayCrest": "https://crests.football-data.org/66.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-14T20:00:00Z",

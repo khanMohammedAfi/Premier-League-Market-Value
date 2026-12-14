@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-13T17:40:35.893Z",
+  "updated": "2026-12-14T01:21:13.980Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
+    {
+      "name": "Jean-Philippe Mateta",
+      "team": "Crystal Palace",
+      "goals": 5
+    },
     {
       "name": "Erling Haaland",
       "team": "Man City",
       "goals": 3
     },
     {
-      "name": "Jean-Philippe Mateta",
-      "team": "Crystal Palace",
+      "name": "Nicolas Jackson",
+      "team": "Aston Villa",
       "goals": 3
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
-      "goals": 2
     }
   ],
   "managerNominees": [
@@ -52,12 +52,12 @@
       "crest": "https://crests.football-data.org/341.png"
     },
     {
-      "team": "Liverpool FC",
+      "team": "Aston Villa FC",
       "played": 5,
       "won": 2,
-      "points": 8,
-      "manager": "Andoni Iraola",
-      "crest": "https://crests.football-data.org/64.png"
+      "points": 9,
+      "manager": "Unai Emery",
+      "crest": "https://crests.football-data.org/58.png"
     }
   ]
 }
