@@ -2,6 +2,30 @@
   "updated": "2026-12-14",
   "items": [
     {
+      "player": "Mikey Moore",
+      "from": "Tottenham Hotspur",
+      "photo": null,
+      "to": "Köln",
+      "type": "loan",
+      "stage": "interest",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga",
+      "summary": "Mikey Moore, Tottenham loanee at Köln, helped in Bundesliga victory against Leipzig.",
+      "date": "2026-12-14"
+    },
+    {
+      "player": "John Stones",
+      "from": "Inter Milan",
+      "photo": null,
+      "to": "Premier League clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSy1PMnB0S3VwOTYySEtaM25WNXB3T0Zvc0xqUHFvT2h4NTNtcXFGZ01tYjB4Z2Rka0ZHZW0yMWluMVJHT3NxU2JRNXlzSTZyV3ZJSEJyZlg3ams1STFWVmxxQ2pJb0I0ck9xcm1QWV9RRjlCYnVVQ3BGVkZ5YzFYd1p1X3RpOXh0aWtxYkNwa1RLRjJwYThxaEtQUmhteloya0ptc3ZlV1owZ3RoMHhtaFVhMVR6S2w0ZWUwbUtsaDhLWjV4RzUzVUlHdlJfaW56SW5xVUxaNW9NQ3RrRWl0b2loQ09ra3pJZzJuczRIb2xobm94NjdJTA?oc=5",
+      "summary": "Inter Milan willing to let John Stones leave in January after six months.",
+      "date": "2026-12-14"
+    },
+    {
       "player": "Harvey Elliott",
       "from": "Liverpool",
       "photo": null,
@@ -120,30 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY0pqSVE3ZWFsSFRmVmgwUGZrRU5aRC0wa1BCbC1LWGRPSFRnLVd0ZFNDUWtxbkg3YVJ0RlF2YTd0Y3BvSGVEVENib3V2VnZXQnZfS2pFdlRtQ09kRTNLRGRqeEhDeWl6OVFsa0JKeENuSkRPSGpfT0JHa1N4Q2s5UlZlUGUzVlRzMjV5SEhISERYTFo4eElhN3ZhS1QtTWRVYkNfaFJuUmI2TkdoYUhzX0VDN05SWk5kRk9zeU91X0lwQ1JnaGRvNHhwWGVyVk12RzlkOEtHbGx6Qk9XU0EwSFZCQ2JMNW5Hcy1sT1g0ZGpVUQ?oc=5",
       "summary": "Middlesbrough insist striker Will Lankshear not for sale amid interest from Everton and Newcastle.",
       "date": "2026-12-11"
-    },
-    {
-      "player": "Breno Sales",
-      "from": "Vasco da Gama",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "talks",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNFRlVFYxOUU1d3NjTjNXT3ZfeVAzMmt4QTRhLS0xRkhESVgwNzZLeG9kUGpRa3p0LUVxX0FQbFgtUVdOOGpHSU1XMkYxZm4wa3k4SWNwd2JHTmp2aTVDVjZRcEN2MkFzajUxYWpzT0paT1YzMWtyRU9VV0dheV9uZDR1V1hUOVktVHJOOXJ1SXFPY0xkanVabDFLODRJZTNzdGVydFFwZ3V5bi1wTzluQmVFUzJDdUxTV0tmcGFoMGNxejZTZUJkOXA1Yk1rVHFRNThkVFF1eXFlZDY1akE?oc=5",
-      "summary": "Arsenal hold further talks for move for Vasco da Gama starlet Breno Sales.",
-      "date": "2026-12-11"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "RB Leipzig",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea keen on Antonio Nusa but RB Leipzig do not plan to sell.",
-      "date": "2026-12-10"
     }
   ]
 }

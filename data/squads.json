@@ -3177,11 +3177,11 @@
     "position": "-",
     "age": 19,
     "nationality": "England",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p576622.png",
     "goals": 0,
     "appearances": 0,
     "minutes": 0,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p576622.png"
+    "assists": 0
   },
   {
     "apiId": 3310,
