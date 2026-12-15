@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T19:13:25.324Z",
+  "updated": "2026-12-15T07:03:54.858Z",
   "week": {
-    "since": "2026-12-07",
+    "since": "2026-12-08",
     "leaders": [
       {
         "name": "Nicolas Jackson",
@@ -34,6 +34,11 @@
         "goals": 1
       },
       {
+        "name": "Oliver McBurnie",
+        "team": "Hull City",
+        "goals": 1
+      },
+      {
         "name": "Morgan Rogers",
         "team": "Chelsea",
         "goals": 1
@@ -46,11 +51,6 @@
       {
         "name": "Keane Lewis-Potter",
         "team": "Brentford",
-        "goals": 1
-      },
-      {
-        "name": "Pascal Groß",
-        "team": "Brighton Hove",
         "goals": 1
       }
     ]
@@ -84,6 +84,11 @@
         "goals": 2
       },
       {
+        "name": "Oliver McBurnie",
+        "team": "Hull City",
+        "goals": 2
+      },
+      {
         "name": "Harvey Barnes",
         "team": "Newcastle",
         "goals": 2
@@ -101,11 +106,6 @@
       {
         "name": "Matheus Cunha",
         "team": "Man United",
-        "goals": 2
-      },
-      {
-        "name": "Brandon Thomas-Asante",
-        "team": "Coventry City",
         "goals": 2
       }
     ]

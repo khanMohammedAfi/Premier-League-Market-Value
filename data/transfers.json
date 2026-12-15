@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "player": "Mikey Moore",
@@ -24,6 +24,42 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSy1PMnB0S3VwOTYySEtaM25WNXB3T0Zvc0xqUHFvT2h4NTNtcXFGZ01tYjB4Z2Rka0ZHZW0yMWluMVJHT3NxU2JRNXlzSTZyV3ZJSEJyZlg3ams1STFWVmxxQ2pJb0I0ck9xcm1QWV9RRjlCYnVVQ3BGVkZ5YzFYd1p1X3RpOXh0aWtxYkNwa1RLRjJwYThxaEtQUmhteloya0ptc3ZlV1owZ3RoMHhtaFVhMVR6S2w0ZWUwbUtsaDhLWjV4RzUzVUlHdlJfaW56SW5xVUxaNW9NQ3RrRWl0b2loQ09ra3pJZzJuczRIb2xobm94NjdJTA?oc=5",
       "summary": "Inter Milan willing to let John Stones leave in January after six months.",
       "date": "2026-12-14"
+    },
+    {
+      "player": "Romelu Lukaku",
+      "from": "Fenerbahce",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0QzVHQ3RWUtQ09sVW5XVS1OQlh4OVk0aFdRcnVCUzZhTVJXbDg4M2I4QWFuQVlmZ1dPRjBQOVZxckl0dldCMnlhZXlqN1pIRjM5Y1U3MXQ5YkFPWWZONzhfNTJPemdtdGFoNmFKMmZCQ0llcnl3N3lFQ0dCaXNQSmNwRmVkXzdFQk82ejFHNXRKUUpzekdOVEZldDdreUNobnBXOUkyMDBxZDZPNXM5TTNjVldVV09XVkxnOWpB?oc=5",
+      "summary": "Chelsea interested in signing Romelu Lukaku from Fenerbahce.",
+      "date": "2026-12-14"
+    },
+    {
+      "player": "Victor Osimhen",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "LiveScore",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORF9rdHlqX3BDd0hJcUs4UDBqS1l0QkZ6UVpsY0YwYjh3bEt3SmtsQnk5SUZoY3lVYzZJYkNtQkZidmNlNFh6bWQ4dkFpaUppMzVXWlZ1bHFvQlYxdGlpR05BTVBnYzlrX1RKblEybDVfSm9hZkFvRUNKQVpRN1hROXNHOXpSQ2xIWDVYRmJkNFM2Z00xdnMzSjJkUzlOOE4tcmR5ZTVLMWdnQUU5MkZlT2EwNEZHNW5Jb2JkT3ZsdG9BbXN2T09DV21WdEJ5MnVQYlpsQU5FM0NuNGhJZDhQNnNScnhwZGd2bnF2SjQ1a0hRenc?oc=5",
+      "summary": "Manchester United have made contact about Victor Osimhen, though January transfer seems unlikely.",
+      "date": "2026-12-14"
+    },
+    {
+      "player": "Jean-Philippe Mateta",
+      "from": "Crystal Palace",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3hzOG9wcEJxVzNTWVdlM0ZCbmluaUtLQXVCOS1DRk0ydHVGR3FkS1kwM08ybVpjYm5fM0dIZ1lSTDJvbUdDc2xzbDVHUmlFeHQ0TlF2c2h4cE9OeW1jaHdRdW5rcm1Wdnk5a0E0alV5RmtnVXkta281RTI1WmlXTURUQTRHY2liamk2czJuOV8tWkxscElma0NUUDA4SHRGc3FBQjVtUDYyNFBzMlRxYtIBtgFBVV95cUxPSFV2TnZSS3o1dk5TSUdhcDRhNlhWdzBUN2VGdkFfa2JHdnl1QVlXTkVmQVpvYlFEUHlSMWdjeDhzTVA0OTQwaDFXUGQyYlgxck9pQnU3S2FRZ05DRGk5NFU2UkRYWUpvZjdXUGxtSW50VTRxQnBYajFLVEVWRUd0QWxVa1l4S2YycklJREJlOEZEaXRpSFludGtKOFRHUDQ1ZG1lb3dqZ1h6bzVuNHNlajRQMVZXQQ?oc=5",
+      "summary": "Clear transfer message sent to Manchester United regarding Jean-Philippe Mateta.",
+      "date": "2026-12-13"
     },
     {
       "player": "Harvey Elliott",
@@ -107,42 +143,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
       "summary": "Liverpool and Man City interested in Brentford defender Michael Kayode.",
-      "date": "2026-12-11"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Man United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sportscape Magazine",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUh6N3kwcURDR2FmLXQ1QmhSS3czNEotczA1VHhnOVNuYzNFekRfQmJLazZuQ0VLMTQwZnc4X2stbWJONXRoVmZwUU54TW43LXk4UEhRMDNYQVZ6WVNCUGJWZ09mUnhoVGRZM3I3NlNiUG9uQWNsRzNYOHJOZGpNRmJLNWZlRU1ueEliSjFNZnBhRjFyR3VDdQ?oc=5",
-      "summary": "Richarlison wants a Premier League move to Man United from Trabzonspor.",
-      "date": "2026-12-11"
-    },
-    {
-      "player": "Vinicius",
-      "from": "Real Madrid",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR2RhNkJNTVFyY25TRldlYVJzUDZmWVBvWlY3aUdLYlhqQmxnWWJhR1FqUXpad2h2V1FvNWd2aU9ULWlDaGxiU3I5YjUwOWtwZEl4Wi1oTU1DdWVRc3hEVnNNTmVDal80VHItUzFScjV4Tzh2WHNNT1RJdjFyMC0xVkx1cFZVZ0FwUlV3UlJhMFREOFRFRzNNN293YVd5TXZ1WjBrcVFHVVpqTjBHZURLRUtPZGZEdmVwcUpJQThURHZ2NF92TS13cGI0dzJqUTY5Uk9Jd240NmREbnlKUEh1ZEJSaGNMeUhE?oc=5",
-      "summary": "Vinicius gives green light for Madrid exit as Man Utd stance revealed.",
-      "date": "2026-12-11"
-    },
-    {
-      "player": "Will Lankshear",
-      "from": "Middlesbrough",
-      "photo": null,
-      "to": "Everton",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY0pqSVE3ZWFsSFRmVmgwUGZrRU5aRC0wa1BCbC1LWGRPSFRnLVd0ZFNDUWtxbkg3YVJ0RlF2YTd0Y3BvSGVEVENib3V2VnZXQnZfS2pFdlRtQ09kRTNLRGRqeEhDeWl6OVFsa0JKeENuSkRPSGpfT0JHa1N4Q2s5UlZlUGUzVlRzMjV5SEhISERYTFo4eElhN3ZhS1QtTWRVYkNfaFJuUmI2TkdoYUhzX0VDN05SWk5kRk9zeU91X0lwQ1JnaGRvNHhwWGVyVk12RzlkOEtHbGx6Qk9XU0EwSFZCQ2JMNW5Hcy1sT1g0ZGpVUQ?oc=5",
-      "summary": "Middlesbrough insist striker Will Lankshear not for sale amid interest from Everton and Newcastle.",
       "date": "2026-12-11"
     }
   ]

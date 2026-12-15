@@ -1,29 +1,61 @@
 {
-  "updated": "2026-12-14T19:14:05.291Z",
-  "lastChange": "2026-12-14T01:21:54.851Z",
-  "summary": "Aston Villa moved up to 8th place after a 6-0 away win against Coventry City. Newcastle dropped to 9th following a 3-0 away win against Ipswich Town.",
+  "updated": "2026-12-15T07:04:15.643Z",
+  "lastChange": "2026-12-15T07:04:12.637Z",
+  "summary": "Hull City rose from 11th to 6th place. Leeds United dropped from 6th to 7th after a goalless draw with Liverpool away. Chelsea moved down from 7th to 8th following a 3-3 draw with Manchester City away. Aston Villa climbed from 8th to 9th after a 6-0 away win against Coventry City. Newcastle advanced from 9th to 10th after beating Ipswich Town 3-0 away. Bournemouth fell from 10th to 11th after a 1-4 loss to Arsenal away.",
   "items": [
-    "Aston Villa moved from 9 to 8 (Beat Coventry City 6-0 away)",
-    "Newcastle moved from 8 to 9 (Beat Ipswich Town 3-0 away)"
+    "Hull City moved from 11 to 6",
+    "Leeds United moved from 6 to 7 (Drew 0-0 with Liverpool away)",
+    "Chelsea moved from 7 to 8 (Drew 3-3 with Man City away)",
+    "Aston Villa moved from 8 to 9 (Beat Coventry City 6-0 away)",
+    "Newcastle moved from 9 to 10 (Beat Ipswich Town 3-0 away)",
+    "Bournemouth moved from 10 to 11 (Lost 1-4 to Arsenal away)"
   ],
   "moves": [
     {
+      "club": "Hull City",
+      "crest": "https://crests.football-data.org/322.png",
+      "from": 11,
+      "to": 6,
+      "reason": null
+    },
+    {
+      "club": "Leeds United",
+      "crest": "https://crests.football-data.org/341.png",
+      "from": 6,
+      "to": 7,
+      "reason": "Drew 0-0 with Liverpool away"
+    },
+    {
+      "club": "Chelsea",
+      "crest": "https://crests.football-data.org/61.png",
+      "from": 7,
+      "to": 8,
+      "reason": "Drew 3-3 with Man City away"
+    },
+    {
       "club": "Aston Villa",
       "crest": "https://crests.football-data.org/58.png",
-      "from": 9,
-      "to": 8,
+      "from": 8,
+      "to": 9,
       "reason": "Beat Coventry City 6-0 away"
     },
     {
       "club": "Newcastle",
       "crest": "https://crests.football-data.org/67.png",
-      "from": 8,
-      "to": 9,
+      "from": 9,
+      "to": 10,
       "reason": "Beat Ipswich Town 3-0 away"
+    },
+    {
+      "club": "Bournemouth",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "from": 10,
+      "to": 11,
+      "reason": "Lost 1-4 to Arsenal away"
     }
   ],
   "players": {
-    "windowDays": 19,
+    "windowDays": 20,
     "risers": [],
     "fallers": []
   }
