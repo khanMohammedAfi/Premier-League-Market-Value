@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:03:56.218Z",
+  "updated": "2026-12-15T23:04:45.351Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -20,6 +20,14 @@
   ],
   "managerNominees": [
     {
+      "team": "Hull City AFC",
+      "played": 5,
+      "won": 4,
+      "points": 13,
+      "manager": "Sergej Jakirović",
+      "crest": "https://crests.football-data.org/322.png"
+    },
+    {
       "team": "Brentford FC",
       "played": 5,
       "won": 3,
@@ -34,14 +42,6 @@
       "points": 10,
       "manager": "Matthias Jaissle",
       "crest": "https://crests.football-data.org/67.png"
-    },
-    {
-      "team": "Hull City AFC",
-      "played": 4,
-      "won": 3,
-      "points": 10,
-      "manager": "Sergej Jakirović",
-      "crest": "https://crests.football-data.org/322.png"
     },
     {
       "team": "Leeds United FC",

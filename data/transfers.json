@@ -2,6 +2,78 @@
   "updated": "2026-12-15",
   "items": [
     {
+      "player": "Romelu Lukaku",
+      "from": "Fenerbahce",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0QzVHQ3RWUtQ09sVW5XVS1OQlh4OVk0aFdRcnVCUzZhTVJXbDg4M2I4QWFuQVlmZ1dPRjBQOVZxckl0dldCMnlhZXlqN1pIRjM5Y1U3MXQ5YkFPWWZONzhfNTJPemdtdGFoNmFKMmZCQ0llcnl3N3lFQ0dCaXNQSmNwRmVkXzdFQk82ejFHNXRKUUpzekdOVEZldDdreUNobnBXOUkyMDBxZDZPNXM5TTNjVldVV09XVkxnOWpB?oc=5",
+      "summary": "Romelu Lukaku to leave Fenerbahce, Chelsea eye Mayulu.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Joe Willock",
+      "from": "Newcastle",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p200089.png",
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Liverpool are interested in Newcastle midfielder Joe Willock.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Jarell Quansah",
+      "from": "Bayer Leverkusen",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2FqZDlnVUx6Sk9tV0hkYVZlOWZmNWFjZk0yUFRoRFJlNjVLNXd4WXJLOHV2UW82dWQwQWR2ckY4VXNJcXNRVThQWkFIVTV4X05LZ0FKVDFXbGxBc3I0MzNTcG1MNU9ENS1yTGpFUnFZeDA1cC1oaEQtd2pmallJSzhNbnBSaHg0bTg1Um5rRXBhRUVtN0hNNGd2YllQTDl4MnRyRVR3cjZqMkY0bF8wSjBzaWlvQV9ncXhn?oc=5",
+      "summary": "Chelsea and Man Utd monitor Bayer Leverkusen centreback Jarell Quansah.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Jarell Quansah",
+      "from": "Bayer Leverkusen",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2FqZDlnVUx6Sk9tV0hkYVZlOWZmNWFjZk0yUFRoRFJlNjVLNXd4WXJLOHV2UW82dWQwQWR2ckY4VXNJcXNRVThQWkFIVTV4X05LZ0FKVDFXbGxBc3I0MzNTcG1MNU9ENS1yTGpFUnFZeDA1cC1oaEQtd2pmallJSzhNbnBSaHg0bTg1Um5rRXBhRUVtN0hNNGd2YllQTDl4MnRyRVR3cjZqMkY0bF8wSjBzaWlvQV9ncXhn?oc=5",
+      "summary": "Chelsea and Man Utd monitor Bayer Leverkusen centreback Jarell Quansah.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Victor Osimhen",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV24xRmhrMEkwWjRkQTM1UGdGTGVnMWE5bno4VVBONTY0ckZqTEx5RkNMeEZ2LXd1Z2FjUnNiWEhmODFFMXU4OGF2dFhqYTRzanNWREdud2VxYmlWbFBmWEUyb2d1cE9YaWRlbkhQMVZhdUJYaUZJRmxmTldpU2dCUHJoaUNaYlVibjlnenYxejY3dFF6MkE?oc=5",
+      "summary": "Victor Osimhen responds as talks with Man Utd begin regarding transfer interest.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Ronald Araujo",
+      "from": "Liverpool",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445087.png",
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "This Is Anfield",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjdMaUpzcldDdXh1ZG5rU2tQOGVZU1JFWmpHQnZLaWRHNEJGWmVkbjA3VjlPY2pHZGR1RllnaE5DT183YWFWNWdoU3Qwb1pPTTgzM2x5ZTVuSkstWU1VTFJ1UG9wUWpESjduaU04S0JiRTVkRnVwTGlsTUp3ampzVDl4Q0JwTC1TT3BNVmZFTQ?oc=5",
+      "summary": "Barcelona willing to lower fee for Ronald Araujo; Liverpool have a transfer plan.",
+      "date": "2026-12-15"
+    },
+    {
       "player": "Mikey Moore",
       "from": "Tottenham Hotspur",
       "photo": null,
@@ -23,18 +95,6 @@
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSy1PMnB0S3VwOTYySEtaM25WNXB3T0Zvc0xqUHFvT2h4NTNtcXFGZ01tYjB4Z2Rka0ZHZW0yMWluMVJHT3NxU2JRNXlzSTZyV3ZJSEJyZlg3ams1STFWVmxxQ2pJb0I0ck9xcm1QWV9RRjlCYnVVQ3BGVkZ5YzFYd1p1X3RpOXh0aWtxYkNwa1RLRjJwYThxaEtQUmhteloya0ptc3ZlV1owZ3RoMHhtaFVhMVR6S2w0ZWUwbUtsaDhLWjV4RzUzVUlHdlJfaW56SW5xVUxaNW9NQ3RrRWl0b2loQ09ra3pJZzJuczRIb2xobm94NjdJTA?oc=5",
       "summary": "Inter Milan willing to let John Stones leave in January after six months.",
-      "date": "2026-12-14"
-    },
-    {
-      "player": "Romelu Lukaku",
-      "from": "Fenerbahce",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0QzVHQ3RWUtQ09sVW5XVS1OQlh4OVk0aFdRcnVCUzZhTVJXbDg4M2I4QWFuQVlmZ1dPRjBQOVZxckl0dldCMnlhZXlqN1pIRjM5Y1U3MXQ5YkFPWWZONzhfNTJPemdtdGFoNmFKMmZCQ0llcnl3N3lFQ0dCaXNQSmNwRmVkXzdFQk82ejFHNXRKUUpzekdOVEZldDdreUNobnBXOUkyMDBxZDZPNXM5TTNjVldVV09XVkxnOWpB?oc=5",
-      "summary": "Chelsea interested in signing Romelu Lukaku from Fenerbahce.",
       "date": "2026-12-14"
     },
     {
@@ -84,66 +144,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
       "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United.",
       "date": "2026-12-12"
-    },
-    {
-      "player": "Alejandro Garnacho",
-      "from": "Aston Villa",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
-      "to": "Aston Villa",
-      "type": "loan",
-      "stage": "agreed",
-      "source": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTV9KS2RRWkZOb2UtNzhiTEFrTFZJV0NhVXlHMUgtaVRzbHRlOENjMGlqZkl0djVGdllBbjk1LWdYeTM3QndhbjJrOG1UckE?oc=5",
-      "summary": "Chelsea will not recall Alejandro Garnacho from Aston Villa loan.",
-      "date": "2026-12-12"
-    },
-    {
-      "player": "Hall",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPOGd6TWRmd1E0UHpmR0s2ei1WNUxjdzBkZll1NkpUelNEU2hIODcxRU1raWNuX0ZVbkxDVHVBbTJxZDBzU25aR1BzYVRKR3pTalkyeXZQMXdKYWlSQW5ENUlnTTZuZl80M1BDaW5NMmtSNUlYbzJMa01vWHdwN3o0T0VDY0ZGRkRGd0dHclZXX0xNeTdQR1JpQzNhYXdKbXZnR0dBRDdmRHZUYWg2RmN2NmlwWjNYRHZTajh1MXhNT2dRTWlOTUJ2aGViV0pxOFhLWkZTUE9pazVLS0ZHNzV4eS1ud29PeEV6QTJCeF96ODY3dVNnTWhXbzFPSVFoWmRRTGhfVVZCcnVVc3N4bHVMYVVlQTMzOXhJclR2TFZfVmxzUjdqMGs2d19BU2RPd2N2dkNwc3N1Rmg1SXczb0hyUU40OHN1Sk1YWGthaFFVRXRaanJvZW5sQ2luQmRHaDdlZ1MxUFVESV9LUFJCckE?oc=5",
-      "summary": "Man Utd target Hall transfer as Raum move blocked.",
-      "date": "2026-12-12"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
-      "summary": "Arsenal interest intensifying ahead of January transfer window for Antonio Nusa.",
-      "date": "2026-12-11"
-    },
-    {
-      "player": "Lamine Camara",
-      "from": "Monaco",
-      "photo": null,
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "talks",
-      "source": "KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2tteS1BU0xyZVI4R2VGMkxabUEtQUNidXBUZkx3Z0wtMk50TVRMbzBDNElTUlZkbXpLaC1NazBOTzhiX0l0US13bTYxWThHS0ZPOEp2TUhzakpfamQyRUVsRFdiR21DMjNWcUtTZ24tRmVBTG13ZjN3UHc3cDByOFcwa3pFRzNZd3R3bXlKcGhFQkgzU2w2a3U2YlFiMnpDRVFwVWdnWHhSMVRiTVl4RVN2TDNYZDA?oc=5",
-      "summary": "Liverpool target Lamine Camara in Monaco transfer talks.",
-      "date": "2026-12-11"
-    },
-    {
-      "player": "Michael Kayode",
-      "from": "Brentford",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p607464.png",
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Liverpool and Man City interested in Brentford defender Michael Kayode.",
-      "date": "2026-12-11"
     }
   ]
 }
