@@ -1938,7 +1938,7 @@
   },
   {
     "date": "2026-12-14T20:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 15,
     "homeId": 322,
     "home": "Hull City",
@@ -1946,8 +1946,8 @@
     "awayId": 73,
     "away": "Tottenham",
     "awayCrest": "https://crests.football-data.org/73.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 2,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-19T12:30:00Z",

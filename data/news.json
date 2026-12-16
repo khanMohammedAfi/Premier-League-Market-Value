@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T23:04:43.840Z",
+  "updated": "2026-12-16T04:32:28.857Z",
   "news": [
+    {
+      "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+      "link": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+      "date": "2026-12-15T23:32:39.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/7545da080b168f9d01ace24b054141d7f0f9323a/297_0_2971_2377/master/2971.jpg?width=700&quality=85&auto=format&fit=max&s=b25174d15b361ce84b9e3e0039aef929"
+    },
+    {
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15T23:20:06.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg"
+    },
     {
       "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
       "link": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
@@ -91,20 +105,6 @@
       "date": "2026-12-15T15:18:51.000Z",
       "source": "The Guardian",
       "image": "https://i.guim.co.uk/img/media/cc7d868fd0f4ca4dcdb16a1d41590dc4fdf74c01/329_165_2069_1655/master/2069.jpg?width=700&quality=85&auto=format&fit=max&s=6a7724c89cb3b5338853af5a2f7b7248"
-    },
-    {
-      "title": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
-      "link": "https://www.theguardian.com/football/2026/dec/15/keep-it-tight-there-are-more-early-goals-than-ever-in-this-premier-league-season",
-      "date": "2026-12-15T15:15:27.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/c522f203a5da5aefe9c507f0463860a45b32c9dd/0_0_4393_3515/master/4393.jpg?width=700&quality=85&auto=format&fit=max&s=30ac9d445fcc3d7a840a11f2d9a54496"
-    },
-    {
-      "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-      "link": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-      "date": "2026-12-15T15:03:39.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=700&quality=85&auto=format&fit=max&s=8df9b6eb5e196572451e494276db9a9c"
     }
   ],
   "rumours": [
@@ -160,6 +160,13 @@
     ],
     "Rayan Cherki": [
       {
+        "title": "Cherki's perfect response serves as reminder of magical talent",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+        "date": "2026-12-15T23:20:06.000Z",
+        "source": "BBC Sport",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg"
+      },
+      {
         "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
         "link": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
         "date": "2026-12-15T22:00:26.000Z",
@@ -201,15 +208,6 @@
         "date": "2026-12-15T12:08:58.000Z",
         "source": "BBC Sport",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg"
-      }
-    ],
-    "Igor Jesus": [
-      {
-        "title": "European football: López and Jesus star as Barcelona hit Málaga for six",
-        "link": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
-        "date": "2026-12-12T22:31:06.000Z",
-        "source": "The Guardian",
-        "image": "https://i.guim.co.uk/img/media/5915acf0850f5cd5a092122d3b8126cdfe13cdb0/92_0_2217_1773/master/2217.jpg?width=700&quality=85&auto=format&fit=max&s=2198cb672c56c2c55a5d2d3699ea93fb"
       }
     ],
     "Chema Andrés": [
