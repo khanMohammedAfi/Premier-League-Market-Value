@@ -2,6 +2,18 @@
   "updated": "2026-12-16",
   "items": [
     {
+      "player": "Jurrien Timber",
+      "from": "Arsenal",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445122.png",
+      "to": "Arsenal",
+      "type": "contract",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Jurrien Timber extends Arsenal contract until 2031.",
+      "date": "2026-12-16"
+    },
+    {
       "player": "Romelu Lukaku",
       "from": "Fenerbahce",
       "photo": null,
@@ -10,7 +22,7 @@
       "stage": "interest",
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0QzVHQ3RWUtQ09sVW5XVS1OQlh4OVk0aFdRcnVCUzZhTVJXbDg4M2I4QWFuQVlmZ1dPRjBQOVZxckl0dldCMnlhZXlqN1pIRjM5Y1U3MXQ5YkFPWWZONzhfNTJPemdtdGFoNmFKMmZCQ0llcnl3N3lFQ0dCaXNQSmNwRmVkXzdFQk82ejFHNXRKUUpzekdOVEZldDdreUNobnBXOUkyMDBxZDZPNXM5TTNjVldVV09XVkxnOWpB?oc=5",
-      "summary": "Romelu Lukaku to leave Fenerbahce, Chelsea eye Mayulu.",
+      "summary": "Romelu Lukaku to leave Fenerbahce with Chelsea eyeing Mayulu.",
       "date": "2026-12-15"
     },
     {
@@ -20,9 +32,9 @@
       "to": "Liverpool",
       "type": "permanent",
       "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Liverpool are interested in Newcastle midfielder Joe Willock.",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHVWctVmZPdGVzZkJGT0E4TXpxQ21NUjdPaVlFTUptSzJPR3pVandKUzRZQzg3cTVXNjRkQWFSZkt2TG9yb1ByeHdaNndzSHVSamdmX0hwZWQ3X1dJc1JMY1QyaE9RMFll?oc=5",
+      "summary": "Liverpool scouting Newcastle's Joe Willock.",
       "date": "2026-12-15"
     },
     {
@@ -70,7 +82,31 @@
       "stage": "interest",
       "source": "This Is Anfield",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjdMaUpzcldDdXh1ZG5rU2tQOGVZU1JFWmpHQnZLaWRHNEJGWmVkbjA3VjlPY2pHZGR1RllnaE5DT183YWFWNWdoU3Qwb1pPTTgzM2x5ZTVuSkstWU1VTFJ1UG9wUWpESjduaU04S0JiRTVkRnVwTGlsTUp3ampzVDl4Q0JwTC1TT3BNVmZFTQ?oc=5",
-      "summary": "Barcelona willing to lower fee for Ronald Araujo; Liverpool have a transfer plan.",
+      "summary": "Barcelona willing to lower fee for Ronald Araujo, Liverpool plan revealed.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Antonio Nusa",
+      "from": "RB Leipzig",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
+      "summary": "Antonio Nusa has told Arsenal his transfer preference amid PSG links.",
+      "date": "2026-12-15"
+    },
+    {
+      "player": "Will Lankshear",
+      "from": "Middlesbrough",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY0p1bW9wOXRjR0xTSjEwSnEyUDNEY21TLVc1dXo0V0pjc2ZTT2hLTE9FUU9QWlJNUkotUXNjdHRhQnlDSEJ2RGJ4UjZGTl9hN1lEQ1g0Y0NoSmFPaFJkVm5zLTN0dEpLd1BmZWM5VkhoUXhBbDVQalp1QmQtQjhjWlphb003UEhuZkRVVXFIN3RnQlE0dWZXYk50VHpFSVE4ZTkzcHhTT0gxYkxITjl6ME0zazZtYTJtdDN1VVlSMjdlZjdHSVBLY05iX3ZrZUNzLUdiX1d0bGRqMFcyU1N1VVZtX09uR0NHcU9vdg?oc=5",
+      "summary": "Manchester United monitor Middlesbrough striker Will Lankshear ahead of January move.",
       "date": "2026-12-15"
     },
     {
@@ -108,42 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORF9rdHlqX3BDd0hJcUs4UDBqS1l0QkZ6UVpsY0YwYjh3bEt3SmtsQnk5SUZoY3lVYzZJYkNtQkZidmNlNFh6bWQ4dkFpaUppMzVXWlZ1bHFvQlYxdGlpR05BTVBnYzlrX1RKblEybDVfSm9hZkFvRUNKQVpRN1hROXNHOXpSQ2xIWDVYRmJkNFM2Z00xdnMzSjJkUzlOOE4tcmR5ZTVLMWdnQUU5MkZlT2EwNEZHNW5Jb2JkT3ZsdG9BbXN2T09DV21WdEJ5MnVQYlpsQU5FM0NuNGhJZDhQNnNScnhwZGd2bnF2SjQ1a0hRenc?oc=5",
       "summary": "Manchester United have made contact about Victor Osimhen, though January transfer seems unlikely.",
       "date": "2026-12-14"
-    },
-    {
-      "player": "Jean-Philippe Mateta",
-      "from": "Crystal Palace",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Metro.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3hzOG9wcEJxVzNTWVdlM0ZCbmluaUtLQXVCOS1DRk0ydHVGR3FkS1kwM08ybVpjYm5fM0dIZ1lSTDJvbUdDc2xzbDVHUmlFeHQ0TlF2c2h4cE9OeW1jaHdRdW5rcm1Wdnk5a0E0alV5RmtnVXkta281RTI1WmlXTURUQTRHY2liamk2czJuOV8tWkxscElma0NUUDA4SHRGc3FBQjVtUDYyNFBzMlRxYtIBtgFBVV95cUxPSFV2TnZSS3o1dk5TSUdhcDRhNlhWdzBUN2VGdkFfa2JHdnl1QVlXTkVmQVpvYlFEUHlSMWdjeDhzTVA0OTQwaDFXUGQyYlgxck9pQnU3S2FRZ05DRGk5NFU2UkRYWUpvZjdXUGxtSW50VTRxQnBYajFLVEVWRUd0QWxVa1l4S2YycklJREJlOEZEaXRpSFludGtKOFRHUDQ1ZG1lb3dqZ1h6bzVuNHNlajRQMVZXQQ?oc=5",
-      "summary": "Clear transfer message sent to Manchester United regarding Jean-Philippe Mateta.",
-      "date": "2026-12-13"
-    },
-    {
-      "player": "Harvey Elliott",
-      "from": "Liverpool",
-      "photo": null,
-      "to": "Valencia",
-      "type": "loan",
-      "stage": "talks",
-      "source": "LiveScore",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLXlKcHhsNmxqd0Uzaldra3d0bkF2VkR2VXBWNEE5YzM2c3MxZlJUbjQ4R2lXN0U1dVZiRGdmbzYyTk01QzdocElGYk8zb1d0RWN1NDlsVmZJLTM0aHdycy1LTzJzY1kwODFubkRHTlIycUZQQlBMTkFwVGF2YU9qd0dUYkk0LVZXRjNCUEp6dUFuaXRyaWNiX1dVdWk4U25yZXlvWnhBTk1RRGZENUZ6Nm5aUGVDZkdndkpSUHltUzRISDg2TTQyay1YUzY1cllMYUV6X2lkMFRhdG90bHM0Z3FocnNqbkNfdHp1LTV0NmE0WUdLSWZUZnE4Y1pwWkNBbDQ3cQ?oc=5",
-      "summary": "Liverpool and Valencia hold talks to cut Harvey Elliott's loan spell short.",
-      "date": "2026-12-12"
-    },
-    {
-      "player": "Bart Verbruggen",
-      "from": "Brighton Hove",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p489639.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United.",
-      "date": "2026-12-12"
     }
   ]
 }
