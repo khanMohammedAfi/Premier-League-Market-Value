@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "player": "Jurrien Timber",
@@ -23,6 +23,54 @@
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUg1TDJQU1JBUXZ3VlZuRzh1LUozYXVFOGpISnhlREgyU1JmVUYtdlZkSzRDdmNlMFVJanZadllYRU9RYmVhamI5UjY1YTFEN0pNV1J3TENfNTAxQmtaeXJqVjQxdE41MU1ZRmZCejhXbEFHS0tyQ25hdHNPT0YxMXZIZF84M3FTSDVmRHpRd0U2MVNjdWdubWdyTlo1dlFxVEhrM1JTekktYUtBSDFYTk5xSUQyNEJhMWZzVFBIcDlfYzJEdUV0XzFpaXpYSHFCZkxRdlMwVnc2bEpsU0czMQ?oc=5",
       "summary": "Liverpool interested in Monaco midfielder Lamine Camara ahead of January window.",
+      "date": "2026-12-16"
+    },
+    {
+      "player": "Nico Schlotterbeck",
+      "from": "Borussia Dortmund",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck.",
+      "date": "2026-12-16"
+    },
+    {
+      "player": "Adrien Truffert",
+      "from": "Bournemouth",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p494521.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Football Insider",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQzhHeHVDS1lUM1cyVm5IdW1ObF93VmNBMDFjejZpbUhZbEFJQ2EycmNKcWFWMFVOVm8tcXhfT1k2ajhZdzZHbjdqYVQydHFhMW5peVNjQjRyV3JZMjA1NlQ3bkFZWW5KdTR2QktoZkl6enNWbHBnb0NSX2lpWkdWMzZDUUhpcUppVFNteDNXY2Noa21aUERtMmdqRUlwUzlydEpWcm9mUjNhXzktcWpnZVRjaUFlMWE0YmtxMmVLVWRwUmNLUVJIWjNDQVdxSWxaaW5NRXRwdDlxZ3FOT1E?oc=5",
+      "summary": "Bournemouth make decision amid Tottenham and Manchester United interest in Adrien Truffert.",
+      "date": "2026-12-16"
+    },
+    {
+      "player": "Marcus Rashford",
+      "from": "Man United",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p176297.png",
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWRQNXh2NFZQWmVEa2VSM2xHUFZtdmRTb2otVjNQVTNmUWdTdlhlV3RDYkUyNHVkUDhzY0Y2dUtkRWZ5d0psSVBnU0RMOF9fRWEtZmNScXJJeFpJWWVhWnJpUGppemNBNzIycm44ZVdZRERKVUwtdV9TRXVPVVlEQk9zaGQxb3VINzhaYTc4MW52Q3dmOWYyNC1Kell5aTdlRXVoSFBybmh2b2Q5bzk1MHlBSDI0N2pSOFE?oc=5",
+      "summary": "Rumour of Marcus Rashford potentially moving to Arsenal from Manchester United.",
+      "date": "2026-12-16"
+    },
+    {
+      "player": "Ryan Gravenberch",
+      "from": "Liverpool",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Football365",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0p3S3dNdFZjNi1ldThvajc0TEs2V2ROSy1Bd1RTY0MySHpSZEstQ2Y4djBILUtDREI5SUVZWkhWTFJZRm1waWtEdE1CY3FkWmdMdXNMLXV6NkxPdlBYbk9QS0o5UzI0ZVh2VWtCSjVPQjZFUVBnVTZLeTIyaHFnNEx1SDkzYUpseHVqR1BPY1JMVFliczRKdFNaekUwZw?oc=5",
+      "summary": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer plans.",
       "date": "2026-12-16"
     },
     {
@@ -96,54 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjdMaUpzcldDdXh1ZG5rU2tQOGVZU1JFWmpHQnZLaWRHNEJGWmVkbjA3VjlPY2pHZGR1RllnaE5DT183YWFWNWdoU3Qwb1pPTTgzM2x5ZTVuSkstWU1VTFJ1UG9wUWpESjduaU04S0JiRTVkRnVwTGlsTUp3ampzVDl4Q0JwTC1TT3BNVmZFTQ?oc=5",
       "summary": "Barcelona willing to lower fee for Ronald Araujo, Liverpool plan revealed.",
       "date": "2026-12-15"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "RB Leipzig",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjdzQkYxNURHRkFJMklvd0pqV19ud24wOXVSTGhDeUNTQXRNQlduQzR1cWlycG5zMy1TTTlCTW5tUTZXZnJ6UE05T2M2N1djRE1ZNnE2RWNaS3NKMDA2WG9STnRjUjhrZEFyQ1hIcDdRSmItM1EzekpjQi1mdjhrcmo2NEt4Vk9udkxRZ0M0S056MUh5MWNCWC10M1hhZw?oc=5",
-      "summary": "Antonio Nusa has told Arsenal his transfer preference amid PSG links.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Will Lankshear",
-      "from": "Middlesbrough",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY0p1bW9wOXRjR0xTSjEwSnEyUDNEY21TLVc1dXo0V0pjc2ZTT2hLTE9FUU9QWlJNUkotUXNjdHRhQnlDSEJ2RGJ4UjZGTl9hN1lEQ1g0Y0NoSmFPaFJkVm5zLTN0dEpLd1BmZWM5VkhoUXhBbDVQalp1QmQtQjhjWlphb003UEhuZkRVVXFIN3RnQlE0dWZXYk50VHpFSVE4ZTkzcHhTT0gxYkxITjl6ME0zazZtYTJtdDN1VVlSMjdlZjdHSVBLY05iX3ZrZUNzLUdiX1d0bGRqMFcyU1N1VVZtX09uR0NHcU9vdg?oc=5",
-      "summary": "Manchester United monitor Middlesbrough striker Will Lankshear ahead of January move.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Mikey Moore",
-      "from": "Tottenham Hotspur",
-      "photo": null,
-      "to": "Köln",
-      "type": "loan",
-      "stage": "interest",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga",
-      "summary": "Mikey Moore, Tottenham loanee at Köln, helped in Bundesliga victory against Leipzig.",
-      "date": "2026-12-14"
-    },
-    {
-      "player": "John Stones",
-      "from": "Inter Milan",
-      "photo": null,
-      "to": "Premier League clubs",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSy1PMnB0S3VwOTYySEtaM25WNXB3T0Zvc0xqUHFvT2h4NTNtcXFGZ01tYjB4Z2Rka0ZHZW0yMWluMVJHT3NxU2JRNXlzSTZyV3ZJSEJyZlg3ams1STFWVmxxQ2pJb0I0ck9xcm1QWV9RRjlCYnVVQ3BGVkZ5YzFYd1p1X3RpOXh0aWtxYkNwa1RLRjJwYThxaEtQUmhteloya0ptc3ZlV1owZ3RoMHhtaFVhMVR6S2w0ZWUwbUtsaDhLWjV4RzUzVUlHdlJfaW56SW5xVUxaNW9NQ3RrRWl0b2loQ09ra3pJZzJuczRIb2xobm94NjdJTA?oc=5",
-      "summary": "Inter Milan willing to let John Stones leave in January after six months.",
-      "date": "2026-12-14"
     }
   ]
 }
