@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:49:01.366Z",
+  "updated": "2026-12-17T16:03:23.210Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -24,7 +24,7 @@
       "played": 5,
       "won": 4,
       "points": 13,
-      "manager": "Sergej Jakirović",
+      "manager": null,
       "crest": "https://crests.football-data.org/322.png"
     },
     {
@@ -32,7 +32,7 @@
       "played": 5,
       "won": 3,
       "points": 11,
-      "manager": "Keith Andrews",
+      "manager": null,
       "crest": "https://crests.football-data.org/402.png"
     },
     {
@@ -40,7 +40,7 @@
       "played": 5,
       "won": 3,
       "points": 10,
-      "manager": "Matthias Jaissle",
+      "manager": null,
       "crest": "https://crests.football-data.org/67.png"
     },
     {
@@ -48,7 +48,7 @@
       "played": 5,
       "won": 3,
       "points": 10,
-      "manager": "Daniel Farke",
+      "manager": null,
       "crest": "https://crests.football-data.org/341.png"
     },
     {
@@ -56,7 +56,7 @@
       "played": 5,
       "won": 2,
       "points": 9,
-      "manager": "Unai Emery",
+      "manager": null,
       "crest": "https://crests.football-data.org/58.png"
     }
   ]

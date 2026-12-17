@@ -2,6 +2,30 @@
   "updated": "2026-12-17",
   "items": [
     {
+      "player": "Lamine Camara",
+      "from": "Monaco",
+      "photo": null,
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUg1TDJQU1JBUXZ3VlZuRzh1LUozYXVFOGpISnhlREgyU1JmVUYtdlZkSzRDdmNlMFVJanZadllYRU9RYmVhamI5UjY1YTFEN0pNV1J3TENfNTAxQmtaeXJqVjQxdE41MU1ZRmZCejhXbEFHS0tyQ25hdHNPT0YxMXZIZF84M3FTSDVmRHpRd0U2MVNjdWdubWdyTlo1dlFxVEhrM1JTekktYUtBSDFYTk5xSUQyNEJhMWZzVFBIcDlfYzJEdUV0XzFpaXpYSHFCZkxRdlMwVnc2bEpsU0czMQ?oc=5",
+      "summary": "Liverpool interested in Monaco midfielder Lamine Camara ahead of January window.",
+      "date": "2026-12-17"
+    },
+    {
+      "player": "Lewis Hall",
+      "from": "Newcastle",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487838.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTlFxTUJ1ZWpJcEtHeXdXSVp1b0tTYWx4c1hzRUdwRnJFa1I4N05vME5idGZIdVV3M2xEOGh3VXVRWXY0MVBBN0lwTWt4LUFEdmx3Q2lNOUg2NEwzb0JwWE90ZzVkWUpFN2VIYXprdWlrWnJPdnNBcFdtMXlGWUJ1TmtMMVBiX3VYNlBHTzdMUW5QRDhrblpjdGxvMHRqRlBpbVp4c0d0N1Q3UHpieS00Yl9vVXNTdTkxVGN6cXhCbXVCa2t6SXRoamF3TkFtazBMa056dnRvbG1YUE0xMG9SQQ?oc=5",
+      "summary": "Manchester United target Lewis Hall among January transfer targets.",
+      "date": "2026-12-17"
+    },
+    {
       "player": "Jurrien Timber",
       "from": "Arsenal",
       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445122.png",
@@ -14,27 +38,15 @@
       "date": "2026-12-16"
     },
     {
-      "player": "Lamine Camara",
-      "from": "Monaco",
-      "photo": null,
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUg1TDJQU1JBUXZ3VlZuRzh1LUozYXVFOGpISnhlREgyU1JmVUYtdlZkSzRDdmNlMFVJanZadllYRU9RYmVhamI5UjY1YTFEN0pNV1J3TENfNTAxQmtaeXJqVjQxdE41MU1ZRmZCejhXbEFHS0tyQ25hdHNPT0YxMXZIZF84M3FTSDVmRHpRd0U2MVNjdWdubWdyTlo1dlFxVEhrM1JTekktYUtBSDFYTk5xSUQyNEJhMWZzVFBIcDlfYzJEdUV0XzFpaXpYSHFCZkxRdlMwVnc2bEpsU0czMQ?oc=5",
-      "summary": "Liverpool interested in Monaco midfielder Lamine Camara ahead of January window.",
-      "date": "2026-12-16"
-    },
-    {
       "player": "Nico Schlotterbeck",
       "from": "Borussia Dortmund",
       "photo": null,
       "to": "Manchester United",
       "type": "permanent",
       "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck.",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUNuMXc1Um4zUnNQOHV3LXJyZ09hUVVOajlXeTVfcGlIeVkxOURQUGRKU2o0bkJQYlZFRHlxUUl0NVpKSzdMT3NwRzlic0hUR3c0T05vdzdFWXN6Ym1VM3FZTE9PbjYwQ0dXWWdGaHFQT0FpWlJKVWJJT0JFckRlTFRlUzRRdw?oc=5",
+      "summary": "Borussia Dortmund defender Nico Schlotterbeck made prime January target for Man Utd.",
       "date": "2026-12-16"
     },
     {
@@ -71,6 +83,18 @@
       "source": "Football365",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0p3S3dNdFZjNi1ldThvajc0TEs2V2ROSy1Bd1RTY0MySHpSZEstQ2Y4djBILUtDREI5SUVZWkhWTFJZRm1waWtEdE1CY3FkWmdMdXNMLXV6NkxPdlBYbk9QS0o5UzI0ZVh2VWtCSjVPQjZFUVBnVTZLeTIyaHFnNEx1SDkzYUpseHVqR1BPY1JMVFliczRKdFNaekUwZw?oc=5",
       "summary": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer plans.",
+      "date": "2026-12-16"
+    },
+    {
+      "player": "Lamine Camara",
+      "from": "Monaco",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sports Mole",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT19JU2JyaTRDcHY1S3hOUmpNcTlGTFhhZ1liV0U2Y2pvTXpIZ1d0QzFSY3I5eEZidXowZEFha0ljclVLMmF0OXdQenZseUx5QUJ4TzYyVnJjcEV2dlFoT0xJaDNjdGVFbkFnX0JyWUJGT0lsd3V1eFA2cEN0YVhWanhxUkpOWkhlWEctdHVzRVl4UktTSHd4VXdwUnprMXRTT3dlLU9vcGJCQ3JLVncyTjQyYUFDck9zZDJPTmM0RXBjMF9Pb0Z2U2F2S01PRG1JWktad1psQktRLS1XdXlRdnAwM01GcUE?oc=5",
+      "summary": "Chelsea decision on Lamine Camara as January move to Premier League touted.",
       "date": "2026-12-16"
     },
     {
@@ -119,30 +143,6 @@
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2FqZDlnVUx6Sk9tV0hkYVZlOWZmNWFjZk0yUFRoRFJlNjVLNXd4WXJLOHV2UW82dWQwQWR2ckY4VXNJcXNRVThQWkFIVTV4X05LZ0FKVDFXbGxBc3I0MzNTcG1MNU9ENS1yTGpFUnFZeDA1cC1oaEQtd2pmallJSzhNbnBSaHg0bTg1Um5rRXBhRUVtN0hNNGd2YllQTDl4MnRyRVR3cjZqMkY0bF8wSjBzaWlvQV9ncXhn?oc=5",
       "summary": "Chelsea and Man Utd monitor Bayer Leverkusen centreback Jarell Quansah.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Victor Osimhen",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "talks",
-      "source": "London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV24xRmhrMEkwWjRkQTM1UGdGTGVnMWE5bno4VVBONTY0ckZqTEx5RkNMeEZ2LXd1Z2FjUnNiWEhmODFFMXU4OGF2dFhqYTRzanNWREdud2VxYmlWbFBmWEUyb2d1cE9YaWRlbkhQMVZhdUJYaUZJRmxmTldpU2dCUHJoaUNaYlVibjlnenYxejY3dFF6MkE?oc=5",
-      "summary": "Victor Osimhen responds as talks with Man Utd begin regarding transfer interest.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Ronald Araujo",
-      "from": "Liverpool",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445087.png",
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "This Is Anfield",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjdMaUpzcldDdXh1ZG5rU2tQOGVZU1JFWmpHQnZLaWRHNEJGWmVkbjA3VjlPY2pHZGR1RllnaE5DT183YWFWNWdoU3Qwb1pPTTgzM2x5ZTVuSkstWU1VTFJ1UG9wUWpESjduaU04S0JiRTVkRnVwTGlsTUp3ampzVDl4Q0JwTC1TT3BNVmZFTQ?oc=5",
-      "summary": "Barcelona willing to lower fee for Ronald Araujo, Liverpool plan revealed.",
       "date": "2026-12-15"
     }
   ]
