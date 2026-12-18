@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "player": "Lamine Camara",
@@ -23,6 +23,42 @@
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTlFxTUJ1ZWpJcEtHeXdXSVp1b0tTYWx4c1hzRUdwRnJFa1I4N05vME5idGZIdVV3M2xEOGh3VXVRWXY0MVBBN0lwTWt4LUFEdmx3Q2lNOUg2NEwzb0JwWE90ZzVkWUpFN2VIYXprdWlrWnJPdnNBcFdtMXlGWUJ1TmtMMVBiX3VYNlBHTzdMUW5QRDhrblpjdGxvMHRqRlBpbVp4c0d0N1Q3UHpieS00Yl9vVXNTdTkxVGN6cXhCbXVCa2t6SXRoamF3TkFtazBMa056dnRvbG1YUE0xMG9SQQ?oc=5",
       "summary": "Manchester United target Lewis Hall among January transfer targets.",
+      "date": "2026-12-17"
+    },
+    {
+      "player": "Mohamed Simakan",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "summary": "Man Utd target defender Mohamed Simakan.",
+      "date": "2026-12-17"
+    },
+    {
+      "player": "Mohamed Simakan",
+      "from": "Al-Nassr",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "loan",
+      "stage": "interest",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+      "summary": "Manchester United target Mohamed Simakan, open to initial loan move.",
+      "date": "2026-12-17"
+    },
+    {
+      "player": "Antonio Nusa",
+      "from": "RB Leipzig",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "Football365",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ0xVNzk1SVdld05lUHZycmczSlZrdkxsOHhIRFJoR0VSZFphRTRNUm5ZQ0xjZGk1dl9LYVl4cWZFUFpxay02aWJJMldSckhHMmFoWjNEWnVhS2xVaUhycGZzOW1pQ1FzOW9aS2dNbXR0UGlTVHo3Y25DVnZPajVKZGNKUUd4TXRCY3NwMGVBbU1nSXJQc0NHWVdtb1JOWmFpX2hvQlBkcmdTVzF2UHV3?oc=5",
+      "summary": "Arsenal agree Antonio Nusa transfer with condition for January completion.",
       "date": "2026-12-17"
     },
     {
@@ -107,42 +143,6 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0QzVHQ3RWUtQ09sVW5XVS1OQlh4OVk0aFdRcnVCUzZhTVJXbDg4M2I4QWFuQVlmZ1dPRjBQOVZxckl0dldCMnlhZXlqN1pIRjM5Y1U3MXQ5YkFPWWZONzhfNTJPemdtdGFoNmFKMmZCQ0llcnl3N3lFQ0dCaXNQSmNwRmVkXzdFQk82ejFHNXRKUUpzekdOVEZldDdreUNobnBXOUkyMDBxZDZPNXM5TTNjVldVV09XVkxnOWpB?oc=5",
       "summary": "Romelu Lukaku to leave Fenerbahce with Chelsea eyeing Mayulu.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Joe Willock",
-      "from": "Newcastle",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p200089.png",
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHVWctVmZPdGVzZkJGT0E4TXpxQ21NUjdPaVlFTUptSzJPR3pVandKUzRZQzg3cTVXNjRkQWFSZkt2TG9yb1ByeHdaNndzSHVSamdmX0hwZWQ3X1dJc1JMY1QyaE9RMFll?oc=5",
-      "summary": "Liverpool show interest in Newcastle player Joe Willock.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Jarell Quansah",
-      "from": "Bayer Leverkusen",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2FqZDlnVUx6Sk9tV0hkYVZlOWZmNWFjZk0yUFRoRFJlNjVLNXd4WXJLOHV2UW82dWQwQWR2ckY4VXNJcXNRVThQWkFIVTV4X05LZ0FKVDFXbGxBc3I0MzNTcG1MNU9ENS1yTGpFUnFZeDA1cC1oaEQtd2pmallJSzhNbnBSaHg0bTg1Um5rRXBhRUVtN0hNNGd2YllQTDl4MnRyRVR3cjZqMkY0bF8wSjBzaWlvQV9ncXhn?oc=5",
-      "summary": "Chelsea and Man Utd monitor Bayer Leverkusen centreback Jarell Quansah.",
-      "date": "2026-12-15"
-    },
-    {
-      "player": "Jarell Quansah",
-      "from": "Bayer Leverkusen",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2FqZDlnVUx6Sk9tV0hkYVZlOWZmNWFjZk0yUFRoRFJlNjVLNXd4WXJLOHV2UW82dWQwQWR2ckY4VXNJcXNRVThQWkFIVTV4X05LZ0FKVDFXbGxBc3I0MzNTcG1MNU9ENS1yTGpFUnFZeDA1cC1oaEQtd2pmallJSzhNbnBSaHg0bTg1Um5rRXBhRUVtN0hNNGd2YllQTDl4MnRyRVR3cjZqMkY0bF8wSjBzaWlvQV9ncXhn?oc=5",
-      "summary": "Chelsea and Man Utd monitor Bayer Leverkusen centreback Jarell Quansah.",
       "date": "2026-12-15"
     }
   ]

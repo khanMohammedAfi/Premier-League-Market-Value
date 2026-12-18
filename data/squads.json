@@ -2090,12 +2090,12 @@
     "position": "DF",
     "age": 22,
     "nationality": "England",
+    "value": 1500000,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p462491.png",
     "goals": 0,
     "appearances": 0,
     "minutes": 0,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p462491.png",
-    "value": 1500000
+    "assists": 0
   },
   {
     "apiId": 192563,
@@ -2326,12 +2326,12 @@
     "position": "FW",
     "age": 20,
     "nationality": "England",
+    "value": 800000,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p500058.png",
     "goals": 0,
     "appearances": 0,
     "minutes": 0,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p500058.png",
-    "value": 800000
+    "assists": 0
   },
   {
     "apiId": 273423,
@@ -2551,11 +2551,11 @@
     "position": "DF",
     "age": 18,
     "nationality": "England",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p554054.png",
     "goals": 0,
     "appearances": 0,
     "minutes": 1,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p554054.png"
+    "assists": 0
   },
   {
     "apiId": 65,
@@ -2655,11 +2655,11 @@
     "position": "MF",
     "age": 17,
     "nationality": "France",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p595480.png",
     "goals": 0,
     "appearances": 0,
     "minutes": 0,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p595480.png"
+    "assists": 0
   },
   {
     "apiId": 4417,
@@ -4714,12 +4714,12 @@
     "position": "MF",
     "age": 32,
     "nationality": "England",
+    "value": 1500000,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p101282.png",
     "goals": 0,
     "appearances": 9,
     "minutes": 695,
-    "assists": 1,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p101282.png",
-    "value": 1500000
+    "assists": 1
   },
   {
     "apiId": 230388,
@@ -5804,12 +5804,12 @@
     "position": "DF",
     "age": 23,
     "nationality": "Ivory Coast",
+    "value": 42000000,
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p568420.png",
     "goals": 0,
     "appearances": 7,
     "minutes": 613,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p568420.png",
-    "value": 42000000
+    "assists": 0
   },
   {
     "apiId": 192637,
