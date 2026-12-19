@@ -1951,7 +1951,7 @@
   },
   {
     "date": "2026-12-19T12:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 16,
     "homeId": 402,
     "home": "Brentford",
@@ -1959,12 +1959,12 @@
     "awayId": 67,
     "away": "Newcastle",
     "awayCrest": "https://crests.football-data.org/67.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 4
   },
   {
     "date": "2026-12-19T15:00:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 16,
     "homeId": 341,
     "home": "Leeds United",
@@ -1972,12 +1972,12 @@
     "awayId": 63,
     "away": "Fulham",
     "awayCrest": "https://crests.football-data.org/63.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-19T15:00:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 16,
     "homeId": 65,
     "home": "Man City",
@@ -1985,12 +1985,12 @@
     "awayId": 322,
     "away": "Hull City",
     "awayCrest": "https://crests.football-data.org/322.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-19T15:00:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 16,
     "homeId": 1044,
     "home": "Bournemouth",
@@ -1998,8 +1998,8 @@
     "awayId": 1076,
     "away": "Coventry City",
     "awayCrest": "https://crests.football-data.org/1076.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-19T17:30:00Z",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:13:13.377Z",
+  "updated": "2026-12-19T15:11:14.673Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -8,17 +8,25 @@
       "goals": 5
     },
     {
-      "name": "Erling Haaland",
-      "team": "Man City",
-      "goals": 3
+      "name": "Harvey Barnes",
+      "team": "Newcastle",
+      "goals": 4
     },
     {
-      "name": "Nicolas Jackson",
-      "team": "Aston Villa",
+      "name": "Erling Haaland",
+      "team": "Man City",
       "goals": 3
     }
   ],
   "managerNominees": [
+    {
+      "team": "Newcastle United FC",
+      "played": 6,
+      "won": 4,
+      "points": 13,
+      "manager": null,
+      "crest": "https://crests.football-data.org/67.png"
+    },
     {
       "team": "Hull City AFC",
       "played": 5,
@@ -29,19 +37,11 @@
     },
     {
       "team": "Brentford FC",
-      "played": 5,
+      "played": 6,
       "won": 3,
       "points": 11,
       "manager": null,
       "crest": "https://crests.football-data.org/402.png"
-    },
-    {
-      "team": "Newcastle United FC",
-      "played": 5,
-      "won": 3,
-      "points": 10,
-      "manager": null,
-      "crest": "https://crests.football-data.org/67.png"
     },
     {
       "team": "Leeds United FC",

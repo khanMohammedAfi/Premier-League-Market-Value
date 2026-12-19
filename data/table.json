@@ -16,12 +16,12 @@
     "club": "Man City",
     "crest": "https://crests.football-data.org/65.png",
     "id": 65,
-    "played": 15,
+    "played": 16,
     "won": 8,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 3,
     "gd": 10,
-    "points": 28
+    "points": 29
   },
   {
     "position": 3,
@@ -52,11 +52,11 @@
     "club": "Brentford",
     "crest": "https://crests.football-data.org/402.png",
     "id": 402,
-    "played": 15,
+    "played": 16,
     "won": 6,
     "drawn": 7,
-    "lost": 2,
-    "gd": 15,
+    "lost": 3,
+    "gd": 12,
     "points": 25
   },
   {
@@ -64,27 +64,39 @@
     "club": "Hull City",
     "crest": "https://crests.football-data.org/322.png",
     "id": 322,
-    "played": 15,
+    "played": 16,
     "won": 6,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 3,
     "gd": 7,
-    "points": 24
+    "points": 25
   },
   {
     "position": 7,
     "club": "Leeds United",
     "crest": "https://crests.football-data.org/341.png",
     "id": 341,
-    "played": 15,
+    "played": 16,
     "won": 6,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 3,
     "gd": 7,
-    "points": 24
+    "points": 25
   },
   {
     "position": 8,
+    "club": "Newcastle",
+    "crest": "https://crests.football-data.org/67.png",
+    "id": 67,
+    "played": 16,
+    "won": 7,
+    "drawn": 4,
+    "lost": 5,
+    "gd": 4,
+    "points": 25
+  },
+  {
+    "position": 9,
     "club": "Chelsea",
     "crest": "https://crests.football-data.org/61.png",
     "id": 61,
@@ -96,7 +108,19 @@
     "points": 23
   },
   {
-    "position": 9,
+    "position": 10,
+    "club": "Bournemouth",
+    "crest": "https://crests.football-data.org/bournemouth.png",
+    "id": 1044,
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "gd": 0,
+    "points": 23
+  },
+  {
+    "position": 11,
     "club": "Aston Villa",
     "crest": "https://crests.football-data.org/58.png",
     "id": 58,
@@ -105,30 +129,6 @@
     "drawn": 7,
     "lost": 3,
     "gd": 4,
-    "points": 22
-  },
-  {
-    "position": 10,
-    "club": "Newcastle",
-    "crest": "https://crests.football-data.org/67.png",
-    "id": 67,
-    "played": 15,
-    "won": 6,
-    "drawn": 4,
-    "lost": 5,
-    "gd": 1,
-    "points": 22
-  },
-  {
-    "position": 11,
-    "club": "Bournemouth",
-    "crest": "https://crests.football-data.org/bournemouth.png",
-    "id": 1044,
-    "played": 15,
-    "won": 6,
-    "drawn": 4,
-    "lost": 5,
-    "gd": 0,
     "points": 22
   },
   {
@@ -157,6 +157,18 @@
   },
   {
     "position": 14,
+    "club": "Coventry City",
+    "crest": "https://crests.football-data.org/1076.png",
+    "id": 1076,
+    "played": 16,
+    "won": 5,
+    "drawn": 1,
+    "lost": 10,
+    "gd": -17,
+    "points": 16
+  },
+  {
+    "position": 15,
     "club": "Nottingham",
     "crest": "https://crests.football-data.org/351.png",
     "id": 351,
@@ -168,28 +180,16 @@
     "points": 15
   },
   {
-    "position": 15,
-    "club": "Coventry City",
-    "crest": "https://crests.football-data.org/1076.png",
-    "id": 1076,
-    "played": 15,
-    "won": 5,
-    "drawn": 0,
-    "lost": 10,
-    "gd": -17,
-    "points": 15
-  },
-  {
     "position": 16,
     "club": "Fulham",
     "crest": "https://crests.football-data.org/63.png",
     "id": 63,
-    "played": 15,
+    "played": 16,
     "won": 2,
-    "drawn": 7,
+    "drawn": 8,
     "lost": 6,
     "gd": -5,
-    "points": 13
+    "points": 14
   },
   {
     "position": 17,
