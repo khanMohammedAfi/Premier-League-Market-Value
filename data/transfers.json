@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "player": "JJ Gabriel",
+      "from": "Real Madrid",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "advanced",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFVjRUhwLXdUd09SOVVUeXNMd2hzZlVvZUtvRXZQU0g1cEVtT21IWnc2b08ybEZyLWdyV0QwRUFRbl9VNE5hVEdFRXp4SGh5TE11Nzk3R3BfdTdka3loMDBUZWs4bnVSUTI2UHg4djNYanZaSUxweDQwX1BrMTFrNDAwQVhEdV9qX1IzZEk5MFlrWFdvbEdERmI2UkFiNnRaVXlIR0x0NEhsdjlOWHRnaUNIZVVLNmI3dUdQVGVDaDVjal9VcEc4akZRY21PeVdiU0duVmQ4b19pWVFRNnVVblRWVzJUMUFh?oc=5",
+      "summary": "Manchester United and Real Madrid progressing over deal for 16-year-old forward JJ Gabriel.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Mohamed Simakan",
+      "from": "Al-Nassr",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGxNeTN1Z2puczVYdzhXSVpDYlJOa1lzQnU4aFNTMHY0ZFJhVVpaRGhLc2IzQXdIaVhndkRKZHRRdTMwQzZ4bElTTktCYzNYOHU0TGt0Z0JDdVFmeWJDYmREaHRlMEVTWTByczRYQWRoczJjemdlNE9xZk5DdzVjOHpTajdNYzlGMXJNN2NTUk1YZmZTdFVwOWhJeDM1LUEwLThtSUp4OW5oY3M?oc=5",
+      "summary": "Manchester United target Al-Nassr centre-back Mohamed Simakan.",
+      "date": "2026-12-18"
+    },
     {
       "player": "Lamine Camara",
       "from": "Monaco",
@@ -27,18 +51,6 @@
     },
     {
       "player": "Mohamed Simakan",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
-      "summary": "Man Utd target defender Mohamed Simakan.",
-      "date": "2026-12-17"
-    },
-    {
-      "player": "Mohamed Simakan",
       "from": "Al-Nassr",
       "photo": null,
       "to": "Manchester United",
@@ -51,14 +63,14 @@
     },
     {
       "player": "Antonio Nusa",
-      "from": "RB Leipzig",
+      "from": "Unknown club",
       "photo": null,
       "to": "Arsenal",
       "type": "permanent",
       "stage": "agreed",
       "source": "Metro.co.uk",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnlXSzJmWmRFYjFWRENnX2h3b3dQUWxEMl9IWk1qZ3NJT2otYW9RcGpTWHVHOFF3aG1iRlRuVUNzYW82Mk9Ca3FSaE11SmJ4V1FxOEYxbFlxN0J4cUJxU2ZzY2lOVlRPMm5LV0p0TDRQWXIzTXBvVEU3dzRaQ3lmWTZpT2xrel9NSVZoUG5tWjhwdXdmYUhCWjhFUElKUUt4YTVz0gGoAUFVX3lxTE4xRkJkQmczN3ZUcUxxSTZDSGRPZ3ZwMlJRWlBvTlBOcjJSSHJidS0tcTM4LXpkRXUzMkROOU5nQzZSeGx0c012bl9OeEI0YmVZQXJJUDNuSTIzUXJ1VEdqUVBCNjdTSmlTYzY1M0hySUw5dlhWZF9xdXZxc19saGxCWDRHd1dwV2VLdzQwbTFvSjMxdXVZa2k1aUQ1OGJEUnRnNmdSSXdySA?oc=5",
-      "summary": "Arsenal reached agreement for Antonio Nusa for January transfer window.",
+      "summary": "Arsenal reach agreement to sign Antonio Nusa in January transfer window.",
       "date": "2026-12-17"
     },
     {
@@ -131,18 +143,6 @@
       "source": "Football365",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0p3S3dNdFZjNi1ldThvajc0TEs2V2ROSy1Bd1RTY0MySHpSZEstQ2Y4djBILUtDREI5SUVZWkhWTFJZRm1waWtEdE1CY3FkWmdMdXNMLXV6NkxPdlBYbk9QS0o5UzI0ZVh2VWtCSjVPQjZFUVBnVTZLeTIyaHFnNEx1SDkzYUpseHVqR1BPY1JMVFliczRKdFNaekUwZw?oc=5",
       "summary": "Liverpool react to Chelsea attempt for Ryan Gravenberch with transfer plans.",
-      "date": "2026-12-16"
-    },
-    {
-      "player": "Lamine Camara",
-      "from": "Monaco",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sports Mole",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT19JU2JyaTRDcHY1S3hOUmpNcTlGTFhhZ1liV0U2Y2pvTXpIZ1d0QzFSY3I5eEZidXowZEFha0ljclVLMmF0OXdQenZseUx5QUJ4TzYyVnJjcEV2dlFoT0xJaDNjdGVFbkFnX0JyWUJGT0lsd3V1eFA2cEN0YVhWanhxUkpOWkhlWEctdHVzRVl4UktTSHd4VXdwUnprMXRTT3dlLU9vcGJCQ3JLVncyTjQyYUFDck9zZDJPTmM0RXBjMF9Pb0Z2U2F2S01PRG1JWktad1psQktRLS1XdXlRdnAwM01GcUE?oc=5",
-      "summary": "Chelsea decision on Lamine Camara as January move to Premier League touted.",
       "date": "2026-12-16"
     }
   ]

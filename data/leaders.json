@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T15:57:00.102Z",
+  "updated": "2026-12-19T09:13:11.552Z",
   "week": {
-    "since": "2026-12-11",
+    "since": "2026-12-12",
     "leaders": [
       {
         "name": "Nicolas Jackson",
@@ -21,11 +21,6 @@
       {
         "name": "Jean-Philippe Mateta",
         "team": "Crystal Palace",
-        "goals": 2
-      },
-      {
-        "name": "Matias Fernandez-Pardo",
-        "team": "Newcastle",
         "goals": 2
       },
       {
@@ -49,8 +44,13 @@
         "goals": 1
       },
       {
-        "name": "Keane Lewis-Potter",
-        "team": "Brentford",
+        "name": "Pascal Groß",
+        "team": "Brighton Hove",
+        "goals": 1
+      },
+      {
+        "name": "Bryan Mbeumo",
+        "team": "Man United",
         "goals": 1
       }
     ]
