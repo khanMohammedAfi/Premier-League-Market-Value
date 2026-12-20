@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:22:21.588Z",
+  "updated": "2026-12-20T15:26:54.418Z",
   "week": {
     "since": "2026-12-13",
     "leaders": [
@@ -34,23 +34,23 @@
         "goals": 2
       },
       {
+        "name": "Diego Gómez",
+        "team": "Brighton Hove",
+        "goals": 2
+      },
+      {
         "name": "Cody Gakpo",
         "team": "Liverpool",
         "goals": 2
       },
       {
+        "name": "Darío Osorio",
+        "team": "Crystal Palace",
+        "goals": 2
+      },
+      {
         "name": "Oliver McBurnie",
         "team": "Hull City",
-        "goals": 1
-      },
-      {
-        "name": "Bryan Mbeumo",
-        "team": "Man United",
-        "goals": 1
-      },
-      {
-        "name": "James Maddison",
-        "team": "Tottenham",
         "goals": 1
       }
     ]
@@ -104,8 +104,8 @@
         "goals": 2
       },
       {
-        "name": "Cody Gakpo",
-        "team": "Liverpool",
+        "name": "Liam Delap",
+        "team": "Nottingham",
         "goals": 2
       }
     ]

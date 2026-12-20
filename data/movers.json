@@ -1,58 +1,89 @@
 {
-  "updated": "2026-12-20T09:22:39.615Z",
-  "lastChange": "2026-12-20T09:22:36.965Z",
-  "summary": "Liverpool moved up to 3rd after beating Tottenham 2-1 at home, while Brighton Hove dropped to 4th. Leeds United climbed to 5th with a 3-0 home win over Fulham, and Brentford slipped to 6th after losing 1-4 to Newcastle. Newcastle moved up to 7th following their win against Brentford, and Hull City fell to 8th after a 1-2 loss to Man City. Erling Haaland scored two more goals, bringing his total to 15.",
+  "updated": "2026-12-20T15:27:26.449Z",
+  "lastChange": "2026-12-20T15:27:24.141Z",
+  "summary": "Brighton Hove has moved up to 3rd place, while Liverpool has dropped to 4th. Nottingham has climbed to 13th, and Everton has fallen to 14th. Coventry City is now 15th, Crystal Palace has risen to 16th, and Fulham has dropped to 17th. Sunderland is 18th, Ipswich Town is 19th, and Manchester United is last in 20th place.",
   "items": [
-    "Liverpool moved from 4 to 3 (Beat Tottenham 2-1 at home)",
-    "Brighton Hove moved from 3 to 4",
-    "Leeds United moved from 7 to 5 (Beat Fulham 3-0 at home)",
-    "Brentford moved from 5 to 6 (Lost 1-4 to Newcastle at home)",
-    "Newcastle moved from 8 to 7 (Beat Brentford 4-1 away)",
-    "Hull City moved from 6 to 8 (Lost 1-2 to Man City away)",
-    "Erling Haaland scored 2 more (now 15)"
+    "Brighton Hove moved from 4 to 3",
+    "Liverpool moved from 3 to 4",
+    "Nottingham moved from 15 to 13",
+    "Everton moved from 13 to 14",
+    "Coventry City moved from 14 to 15",
+    "Crystal Palace moved from 20 to 16",
+    "Fulham moved from 16 to 17",
+    "Sunderland moved from 17 to 18",
+    "Ipswich Town moved from 18 to 19",
+    "Man United moved from 19 to 20"
   ],
   "moves": [
     {
-      "club": "Liverpool",
-      "crest": "https://crests.football-data.org/64.png",
-      "from": 4,
-      "to": 3,
-      "reason": "Beat Tottenham 2-1 at home"
-    },
-    {
       "club": "Brighton Hove",
       "crest": "https://crests.football-data.org/397.png",
+      "from": 4,
+      "to": 3,
+      "reason": null
+    },
+    {
+      "club": "Liverpool",
+      "crest": "https://crests.football-data.org/64.png",
       "from": 3,
       "to": 4,
       "reason": null
     },
     {
-      "club": "Leeds United",
-      "crest": "https://crests.football-data.org/341.png",
-      "from": 7,
-      "to": 5,
-      "reason": "Beat Fulham 3-0 at home"
+      "club": "Nottingham",
+      "crest": "https://crests.football-data.org/351.png",
+      "from": 15,
+      "to": 13,
+      "reason": null
     },
     {
-      "club": "Brentford",
-      "crest": "https://crests.football-data.org/402.png",
-      "from": 5,
-      "to": 6,
-      "reason": "Lost 1-4 to Newcastle at home"
+      "club": "Everton",
+      "crest": "https://crests.football-data.org/62.png",
+      "from": 13,
+      "to": 14,
+      "reason": null
     },
     {
-      "club": "Newcastle",
-      "crest": "https://crests.football-data.org/67.png",
-      "from": 8,
-      "to": 7,
-      "reason": "Beat Brentford 4-1 away"
+      "club": "Coventry City",
+      "crest": "https://crests.football-data.org/1076.png",
+      "from": 14,
+      "to": 15,
+      "reason": null
     },
     {
-      "club": "Hull City",
-      "crest": "https://crests.football-data.org/322.png",
-      "from": 6,
-      "to": 8,
-      "reason": "Lost 1-2 to Man City away"
+      "club": "Crystal Palace",
+      "crest": "https://crests.football-data.org/354.png",
+      "from": 20,
+      "to": 16,
+      "reason": null
+    },
+    {
+      "club": "Fulham",
+      "crest": "https://crests.football-data.org/63.png",
+      "from": 16,
+      "to": 17,
+      "reason": null
+    },
+    {
+      "club": "Sunderland",
+      "crest": "https://crests.football-data.org/71.png",
+      "from": 17,
+      "to": 18,
+      "reason": null
+    },
+    {
+      "club": "Ipswich Town",
+      "crest": "https://crests.football-data.org/349.png",
+      "from": 18,
+      "to": 19,
+      "reason": null
+    },
+    {
+      "club": "Man United",
+      "crest": "https://crests.football-data.org/66.png",
+      "from": 19,
+      "to": 20,
+      "reason": null
     }
   ],
   "players": {

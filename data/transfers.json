@@ -2,6 +2,18 @@
   "updated": "2026-12-20",
   "items": [
     {
+      "player": "John Stones",
+      "from": "Everton",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXQzckItYjU2cE5kN0lhYTVybWNFOXJYM09YZS1vMDhWNXUyamtNRTlRMUkwRXVYUjV6dTl4TkdZc3BVVktZUTNEZG9WSkRZMGxLZ05BMVF3ZXVBQy14NTgzYW1Ra0Y4Q1l6VENUNHdqM0M3bW9oTHF5dURGRnI3Q3dxNE1lTXB5UFFPd3BQUXl4Y0EyR2ExVUkzODdfMnpKdUpkQmg3SHhaalFrRmFXaTl5T0REc29nM1llMUJPUUdBRmNLNjh3aXZCRGZ6RlNH?oc=5",
+      "summary": "Manchester United are eyeing John Stones from Everton after their bid for another player was rejected.",
+      "date": "2026-12-20"
+    },
+    {
       "player": "JJ Gabriel",
       "from": "Real Madrid",
       "photo": null,
@@ -22,7 +34,7 @@
       "stage": "talks",
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFVjRUhwLXdUd09SOVVUeXNMd2hzZlVvZUtvRXZQU0g1cEVtT21IWnc2b08ybEZyLWdyV0QwRUFRbl9VNE5hVEdFRXp4SGh5TE11Nzk3R3BfdTdka3loMDBUZWs4bnVSUTI2UHg4djNYanZaSUxweDQwX1BrMTFrNDAwQVhEdV9qX1IzZEk5MFlrWFdvbEdERmI2UkFiNnRaVXlIR0x0NEhsdjlOWHRnaUNIZVVLNmI3dUdQVGVDaDVjal9VcEc4akZRY21PeVdiU0duVmQ4b19pWVFRNnVVblRWVzJUMUFh?oc=5",
-      "summary": "Manchester United and Real Madrid progressing over deal for 16-year-old forward JJ Gabriel.",
+      "summary": "Manchester United and Real Madrid are progressing with a deal for 16-year-old forward JJ Gabriel.",
       "date": "2026-12-19"
     },
     {
@@ -62,6 +74,54 @@
       "date": "2026-12-19"
     },
     {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Premier League clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ollie Watkins attracting Premier League interest with potential return to the league considered.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Premier League return",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "talkSPORT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalBfVHJiXzR1S2xlVHlaNEZzTzU4YzIxd2hzUERPWGExVnFPanNSYzFBM3hVOFpJS2J5dFRSbHpOZGVNRFNPWnl3VDQ4dVFtRGdpVEdod1FmYWtwYklMcW5YYlBzdXNmQndONThPRjRDMHpDNnVkQjJkQWJiX0xTNmx1SWpBVnVoc0dIV3htVDZicDZZME9xekEtaE12MHVVNjhxWmE1VQ?oc=5",
+      "summary": "Ollie Watkins considered for Premier League return months after transfer to Saudi club.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Tottenham",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Football365",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRUdVaXNSSjNkUXBRY2Z6YmpxV1NldWFqNFhaWUxfbmd5Q3NsNklCV3NFNGgzWWpKc2tlSVRua0oyWkxIdUhzWG51MUZxSklHYXBOT2hkdFdGTHQ5ajYyQl82OHhsRW10U1hJbGlsVGhrR1EzQlNlMzNMMklEZw?oc=5",
+      "summary": "Ollie Watkins transfer to Tottenham is described as perfect with Spurs warned of competition.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man United and Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXhVaWxVZVpENmhESG1maEE3aklOYUR3WEtsUl9VZkowbTNTVWNMV2ZuYUR2LWhnS0lXa1BsMGo3WXJzSmh4RGdYYVRXaWw4amRUaWZDYlg4TXdOZEZQWUNDR21QMjJZMEFENFFtZjZqMm42VEZkTWFGSGZvci1LX3M1X2NfaTVSa3g3UjdoQk9zRHVHendPSmViZjNhamUyVUd1b3hWWmo1OWFVUWZNcmpfZUw1R24td3Z6XzdqYmgtQ1lzanZHa0JrNFRISndNNjNtRDNDN3hYZXowTEtmT090WDEwVFppMlZnRFI2Z2ZXZE93RWFINmp4X2VSaEU?oc=5",
+      "summary": "Man United and Arsenal are rivals to sign Ollie Watkins in the Premier League transfer race.",
+      "date": "2026-12-19"
+    },
+    {
       "player": "Mohamed Simakan",
       "from": "Al-Nassr",
       "photo": null,
@@ -84,66 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUZKRHFQd0hDVWkteXNPbnFaYjk3cUtyMy1QY3hUUndxOGhtQ1RkRkZxUldzU25uZGxEdHpaS3JoU0Y5REZZcnVCdnd5Xzc1Y0twbTNMeEhGT2pkbEU2T2tmMGdoVVRXM2dKd0FxcDdDMnFuZWJ0UERGbTByWHRJNWp3dXNBVXh6b2xBcUd5a2x3VktTRnpnTlZLYkNaV3hhQ1lfSDg0d3JoSGZlWXF2N3NMRWlCNXB4ckFhb0FneURSdlE2T0UzM2d3VXJDSU12?oc=5",
       "summary": "Manchester United target Mohamed Simakan as part of January transfers.",
       "date": "2026-12-18"
-    },
-    {
-      "player": "Fullkrug",
-      "from": "West Ham",
-      "photo": null,
-      "to": "AC Milan",
-      "type": "loan",
-      "stage": "agreed",
-      "source": "Premier League",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQME1oTmdXZTBUNmVHS1MzcUpleGZSNWRMYlpoLV9ESXZWSDd5WUlMbmpaaE1lYjBLRFNEM095ejdKQXM1aGFmcy1jbHFSLW9LeXA1dU5SakVvSlhnZTZPaUl5WFRiZUV6VE5FRUlTbEZHZGM5SVg3YzJ1OW1PLVV6ME9IOEJ1c0pPLTVXeXppSEhtYjk0b0VTaFdn?oc=5",
-      "summary": "West Ham striker Fullkrug joins AC Milan on loan.",
-      "date": "2026-12-18"
-    },
-    {
-      "player": "Onana",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Trabzonspor",
-      "type": "loan",
-      "stage": "agreed",
-      "source": "Premier League",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0x1ekZXZG80SE9rSm5ldDlWdWtCdG5fV2M4bE1zdjl5VlBDZGhGMXhRb05DclRLTE1sT1MxWnZaWTlRY2RaVnBpd3YxdzBjdnNBc2Z4VkgzV2w4RVNlYU1xZnl6ejhjWktnZTBlNzFXZTJuSk5fMkwzZGlKbUpOOUN6WQ?oc=5",
-      "summary": "Onana joins Trabzonspor on loan.",
-      "date": "2026-12-18"
-    },
-    {
-      "player": "Lamine Camara",
-      "from": "Monaco",
-      "photo": null,
-      "to": "Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUg1TDJQU1JBUXZ3VlZuRzh1LUozYXVFOGpISnhlREgyU1JmVUYtdlZkSzRDdmNlMFVJanZadllYRU9RYmVhamI5UjY1YTFEN0pNV1J3TENfNTAxQmtaeXJqVjQxdE41MU1ZRmZCejhXbEFHS0tyQ25hdHNPT0YxMXZIZF84M3FTSDVmRHpRd0U2MVNjdWdubWdyTlo1dlFxVEhrM1JTekktYUtBSDFYTk5xSUQyNEJhMWZzVFBIcDlfYzJEdUV0XzFpaXpYSHFCZkxRdlMwVnc2bEpsU0czMQ?oc=5",
-      "summary": "Liverpool interested in Monaco midfielder Lamine Camara ahead of January window.",
-      "date": "2026-12-17"
-    },
-    {
-      "player": "Lewis Hall",
-      "from": "Newcastle",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p487838.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTlFxTUJ1ZWpJcEtHeXdXSVp1b0tTYWx4c1hzRUdwRnJFa1I4N05vME5idGZIdVV3M2xEOGh3VXVRWXY0MVBBN0lwTWt4LUFEdmx3Q2lNOUg2NEwzb0JwWE90ZzVkWUpFN2VIYXprdWlrWnJPdnNBcFdtMXlGWUJ1TmtMMVBiX3VYNlBHTzdMUW5QRDhrblpjdGxvMHRqRlBpbVp4c0d0N1Q3UHpieS00Yl9vVXNTdTkxVGN6cXhCbXVCa2t6SXRoamF3TkFtazBMa056dnRvbG1YUE0xMG9SQQ?oc=5",
-      "summary": "Lewis Hall is among Manchester United January targets.",
-      "date": "2026-12-17"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "Metro.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnlXSzJmWmRFYjFWRENnX2h3b3dQUWxEMl9IWk1qZ3NJT2otYW9RcGpTWHVHOFF3aG1iRlRuVUNzYW82Mk9Ca3FSaE11SmJ4V1FxOEYxbFlxN0J4cUJxU2ZzY2lOVlRPMm5LV0p0TDRQWXIzTXBvVEU3dzRaQ3lmWTZpT2xrel9NSVZoUG5tWjhwdXdmYUhCWjhFUElKUUt4YTVz0gGoAUFVX3lxTE4xRkJkQmczN3ZUcUxxSTZDSGRPZ3ZwMlJRWlBvTlBOcjJSSHJidS0tcTM4LXpkRXUzMkROOU5nQzZSeGx0c012bl9OeEI0YmVZQXJJUDNuSTIzUXJ1VEdqUVBCNjdTSmlTYzY1M0hySUw5dlhWZF9xdXZxc19saGxCWDRHd1dwV2VLdzQwbTFvSjMxdXVZa2k1aUQ1OGJEUnRnNmdSSXdySA?oc=5",
-      "summary": "Arsenal reach agreement for Antonio Nusa transfer in January window.",
-      "date": "2026-12-17"
     }
   ]
 }
