@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "player": "JJ Gabriel",
@@ -19,10 +19,46 @@
       "photo": null,
       "to": "Manchester United",
       "type": "permanent",
-      "stage": "advanced",
+      "stage": "talks",
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFVjRUhwLXdUd09SOVVUeXNMd2hzZlVvZUtvRXZQU0g1cEVtT21IWnc2b08ybEZyLWdyV0QwRUFRbl9VNE5hVEdFRXp4SGh5TE11Nzk3R3BfdTdka3loMDBUZWs4bnVSUTI2UHg4djNYanZaSUxweDQwX1BrMTFrNDAwQVhEdV9qX1IzZEk5MFlrWFdvbEdERmI2UkFiNnRaVXlIR0x0NEhsdjlOWHRnaUNIZVVLNmI3dUdQVGVDaDVjal9VcEc4akZRY21PeVdiU0duVmQ4b19pWVFRNnVVblRWVzJUMUFh?oc=5",
       "summary": "Manchester United and Real Madrid progressing over deal for 16-year-old forward JJ Gabriel.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ollie Watkins might return to Premier League; Manchester United assessing options.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXhVaWxVZVpENmhESG1maEE3aklOYUR3WEtsUl9VZkowbTNTVWNMV2ZuYUR2LWhnS0lXa1BsMGo3WXJzSmh4RGdYYVRXaWw4amRUaWZDYlg4TXdOZEZQWUNDR21QMjJZMEFENFFtZjZqMm42VEZkTWFGSGZvci1LX3M1X2NfaTVSa3g3UjdoQk9zRHVHendPSmViZjNhamUyVUd1b3hWWmo1OWFVUWZNcmpfZUw1R24td3Z6XzdqYmgtQ1lzanZHa0JrNFRISndNNjNtRDNDN3hYZXowTEtmT090WDEwVFppMlZnRFI2Z2ZXZE93RWFINmp4X2VSaEU?oc=5",
+      "summary": "Manchester United and Arsenal rival to sign Ollie Watkins.",
+      "date": "2026-12-19"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Tottenham Hotspur",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Football365",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRUdVaXNSSjNkUXBRY2Z6YmpxV1NldWFqNFhaWUxfbmd5Q3NsNklCV3NFNGgzWWpKc2tlSVRua0oyWkxIdUhzWG51MUZxSklHYXBOT2hkdFdGTHQ5ajYyQl82OHhsRW10U1hJbGlsVGhrR1EzQlNlMzNMMklEZw?oc=5",
+      "summary": "Ollie Watkins told Tottenham transfer 'perfect' with Spurs warning sent.",
       "date": "2026-12-19"
     },
     {
@@ -57,8 +93,20 @@
       "type": "loan",
       "stage": "agreed",
       "source": "Premier League",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd0s4dG9vcGFHdUd3RkV2QTVuUFRZSEloMkp2VlRLbmhpeFZ3dHM5azNGWkdxSllGZUZUVjdyWEtFbFVzM2ZkNnNoT20yclFGdHZRTjlNTURoSm5MZXJjQlU2R2xjMFBLUThOQkYwQnZJVTZzOWIxLVhyX0FpWHBpRUVDeGs5MVpTSUlYZG1HaU5lR0R4ei1MX3NR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQME1oTmdXZTBUNmVHS1MzcUpleGZSNWRMYlpoLV9ESXZWSDd5WUlMbmpaaE1lYjBLRFNEM095ejdKQXM1aGFmcy1jbHFSLW9LeXA1dU5SakVvSlhnZTZPaUl5WFRiZUV6VE5FRUlTbEZHZGM5SVg3YzJ1OW1PLVV6ME9IOEJ1c0pPLTVXeXppSEhtYjk0b0VTaFdn?oc=5",
       "summary": "West Ham striker Fullkrug joins AC Milan on loan.",
+      "date": "2026-12-18"
+    },
+    {
+      "player": "Onana",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Trabzonspor",
+      "type": "loan",
+      "stage": "agreed",
+      "source": "Premier League",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0x1ekZXZG80SE9rSm5ldDlWdWtCdG5fV2M4bE1zdjl5VlBDZGhGMXhRb05DclRLTE1sT1MxWnZaWTlRY2RaVnBpd3YxdzBjdnNBc2Z4VkgzV2w4RVNlYU1xZnl6ejhjWktnZTBlNzFXZTJuSk5fMkwzZGlKbUpOOUN6WQ?oc=5",
+      "summary": "Onana joins Trabzonspor on loan.",
       "date": "2026-12-18"
     },
     {
@@ -96,54 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnlXSzJmWmRFYjFWRENnX2h3b3dQUWxEMl9IWk1qZ3NJT2otYW9RcGpTWHVHOFF3aG1iRlRuVUNzYW82Mk9Ca3FSaE11SmJ4V1FxOEYxbFlxN0J4cUJxU2ZzY2lOVlRPMm5LV0p0TDRQWXIzTXBvVEU3dzRaQ3lmWTZpT2xrel9NSVZoUG5tWjhwdXdmYUhCWjhFUElKUUt4YTVz0gGoAUFVX3lxTE4xRkJkQmczN3ZUcUxxSTZDSGRPZ3ZwMlJRWlBvTlBOcjJSSHJidS0tcTM4LXpkRXUzMkROOU5nQzZSeGx0c012bl9OeEI0YmVZQXJJUDNuSTIzUXJ1VEdqUVBCNjdTSmlTYzY1M0hySUw5dlhWZF9xdXZxc19saGxCWDRHd1dwV2VLdzQwbTFvSjMxdXVZa2k1aUQ1OGJEUnRnNmdSSXdySA?oc=5",
       "summary": "Arsenal reach agreement for Antonio Nusa transfer in January window.",
       "date": "2026-12-17"
-    },
-    {
-      "player": "Antonee Robinson",
-      "from": "Fulham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p169528.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTlFxTUJ1ZWpJcEtHeXdXSVp1b0tTYWx4c1hzRUdwRnJFa1I4N05vME5idGZIdVV3M2xEOGh3VXVRWXY0MVBBN0lwTWt4LUFEdmx3Q2lNOUg2NEwzb0JwWE90ZzVkWUpFN2VIYXprdWlrWnJPdnNBcFdtMXlGWUJ1TmtMMVBiX3VYNlBHTzdMUW5QRDhrblpjdGxvMHRqRlBpbVp4c0d0N1Q3UHpieS00Yl9vVXNTdTkxVGN6cXhCbXVCa2t6SXRoamF3TkFtazBMa056dnRvbG1YUE0xMG9SQQ?oc=5",
-      "summary": "Antonee Robinson is among Manchester United January targets.",
-      "date": "2026-12-17"
-    },
-    {
-      "player": "Jurrien Timber",
-      "from": "Arsenal",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p445122.png",
-      "to": "Arsenal",
-      "type": "contract",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Jurrien Timber extends Arsenal contract until 2031.",
-      "date": "2026-12-16"
-    },
-    {
-      "player": "Nico Schlotterbeck",
-      "from": "Borussia Dortmund",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWUNuMXc1Um4zUnNQOHV3LXJyZ09hUVVOajlXeTVfcGlIeVkxOURQUGRKU2o0bkJQYlZFRHlxUUl0NVpKSzdMT3NwRzlic0hUR3c0T05vdzdFWXN6Ym1VM3FZTE9PbjYwQ0dXWWdGaHFQT0FpWlJKVWJJT0JFckRlTFRlUzRRdw?oc=5",
-      "summary": "Borussia Dortmund defender Nico Schlotterbeck is a prime Manchester United target for January.",
-      "date": "2026-12-16"
-    },
-    {
-      "player": "Adrien Truffert",
-      "from": "Bournemouth",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p494521.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football Insider",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQzhHeHVDS1lUM1cyVm5IdW1ObF93VmNBMDFjejZpbUhZbEFJQ2EycmNKcWFWMFVOVm8tcXhfT1k2ajhZdzZHbjdqYVQydHFhMW5peVNjQjRyV3JZMjA1NlQ3bkFZWW5KdTR2QktoZkl6enNWbHBnb0NSX2lpWkdWMzZDUUhpcUppVFNteDNXY2Noa21aUERtMmdqRUlwUzlydEpWcm9mUjNhXzktcWpnZVRjaUFlMWE0YmtxMmVLVWRwUmNLUVJIWjNDQVdxSWxaaW5NRXRwdDlxZ3FOT1E?oc=5",
-      "summary": "Bournemouth make decision amid Tottenham and Manchester United interest in Adrien Truffert.",
-      "date": "2026-12-16"
     }
   ]
 }
