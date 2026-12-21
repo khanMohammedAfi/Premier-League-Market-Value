@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "player": "Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Premier League clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVA4ZjhDSGhVQnpBNk1xcjMzZk52cXR6bHN5WGdwX0lwTnRlVW9hTEVwbWhQVWREbUhKZFM0UlZiUXRJQjQyWHBMeFkxYm5GRm8tbXRzRTlCM2xYX2Q4NlgwTkk5WlJrbVpKODNnbW9aWHFGSjdxNE9iZGpvVV9nd3RFeWRKR2l1cm9tVEI2UUU4WDdPVnlESUFJVVpTdXlCcE9iUk5RNVdyZWNDdG5vV0dvcl9UV3dRdVMxYVRkNjJWWEYz?oc=5",
+      "summary": "Watkins chased by Premier League quartet, Man Utd step up Balde move.",
+      "date": "2026-12-21"
+    },
     {
       "player": "John Stones",
       "from": "Everton",
@@ -11,6 +23,90 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXQzckItYjU2cE5kN0lhYTVybWNFOXJYM09YZS1vMDhWNXUyamtNRTlRMUkwRXVYUjV6dTl4TkdZc3BVVktZUTNEZG9WSkRZMGxLZ05BMVF3ZXVBQy14NTgzYW1Ra0Y4Q1l6VENUNHdqM0M3bW9oTHF5dURGRnI3Q3dxNE1lTXB5UFFPd3BQUXl4Y0EyR2ExVUkzODdfMnpKdUpkQmg3SHhaalFrRmFXaTl5T0REc29nM1llMUJPUUdBRmNLNjh3aXZCRGZ6RlNH?oc=5",
       "summary": "Manchester United are eyeing John Stones from Everton after their bid for another player was rejected.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "Ollie Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSW0xU25NRzhSaW1EVjhYYmc4VzJNclNRM3MtYm56Wm5pcE1MS2N0MXN6ZE5UMmNWRWxVMmd4SWZBSDVLR09Mbkg0WGNzTl9TODhuNm5pTVYwN1pHWXdBQ20tYXZUSUxxc2xWeXFwdGdITF9sekNaQUFVaXZwSUxZeEtUNUJRdVNwdEpreHdKMGRFbEJRS0ZzcWhaSlRaODJRY3pDeTNycHhYc0xFMzhEMXZCYnNnRkhxN3ZkVnhYUVBXQ2pkM3FlV01hcGtsZVdhUnBFN2o2R0dwYmhzU0N2TTRlRnBRdEkwVkhaTUxlOHNIcGZfYmpCbWtvS0ZOUW1QQkFpamR3?oc=5",
+      "summary": "Ollie Watkins on Manchester United January transfer shortlist.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "John Stones",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Football Insider",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
+      "summary": "Chelsea in five-way race to sign John Stones.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "Declan Rice",
+      "from": "Arsenal",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204480.png",
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Sun",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFd0Y0pOLTBfQjh3MF9aalZsTjV1UkRBVUlmb1RhUTJTZmw2NnplQkp6b0oyNGRWWUYySXlzaEd3NUdZQ3pna2pSYXhZMnBLU004RmpjQjRpTVdrTzAtb0FfNHlpLTR4d0lyb3Jaa0VpUkJPMGZhdUFmUFZYVjlzem0zWmpoZnUxQXBWcHBUa2ZFXy1IRWVveFVERkU4OEc2amxucFR5cl9Hb2NyRFE?oc=5",
+      "summary": "Arsenal given boost in transfer pursuit of Declan Rice.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "Caicedo",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Premier League clubs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Sun",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFd0Y0pOLTBfQjh3MF9aalZsTjV1UkRBVUlmb1RhUTJTZmw2NnplQkp6b0oyNGRWWUYySXlzaEd3NUdZQ3pna2pSYXhZMnBLU004RmpjQjRpTVdrTzAtb0FfNHlpLTR4d0lyb3Jaa0VpUkJPMGZhdUFmUFZYVjlzem0zWmpoZnUxQXBWcHBUa2ZFXy1IRWVveFVERkU4OEc2amxucFR5cl9Hb2NyRFE?oc=5",
+      "summary": "Competition emerges for Caicedo from Premier League sides.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "Alejandro Garnacho",
+      "from": "Aston Villa",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
+      "to": "Aston Villa",
+      "type": "loan",
+      "stage": "interest",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+      "summary": "Chelsea not ready to end Alejandro Garnacho's loan spell at Aston Villa.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "Antonio Nusa",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Arsenal",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal eye winger Antonio Nusa for January transfer.",
+      "date": "2026-12-20"
+    },
+    {
+      "player": "Endrick",
+      "from": "Real Madrid",
+      "photo": null,
+      "to": "Liverpool",
+      "type": "loan",
+      "stage": "interest",
+      "source": "Liverpool FC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXc3UGtESUs4MHhsQ0tHZHYxbkhmOG5wUWwxX2p1OFBBeGpsbmk2aEQ0VFVmZVZNQ1lPVlVyR2s2MElqX0Q4MGNuMmVYRjNQcUk1NVZmVE8wZXp0SFRHRkV4M3dMT2N5WTV6am1yNjZvV3kzUzhlNm9Wa1VaVWJaaDZHVGxtSVA1M2xreUktTEI2Y2hDeTlGYjhhd3hReFJWYm5rbEpQc2QtZEN2QmZUMQ?oc=5",
+      "summary": "Liverpool make fresh approach to sign Real Madrid star Endrick on loan in January.",
       "date": "2026-12-20"
     },
     {
@@ -41,18 +137,6 @@
       "player": "Ollie Watkins",
       "from": "Unknown club",
       "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ollie Watkins might return to Premier League; Manchester United assessing options.",
-      "date": "2026-12-19"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
       "to": "Arsenal",
       "type": "permanent",
       "stage": "interest",
@@ -60,90 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXhVaWxVZVpENmhESG1maEE3aklOYUR3WEtsUl9VZkowbTNTVWNMV2ZuYUR2LWhnS0lXa1BsMGo3WXJzSmh4RGdYYVRXaWw4amRUaWZDYlg4TXdOZEZQWUNDR21QMjJZMEFENFFtZjZqMm42VEZkTWFGSGZvci1LX3M1X2NfaTVSa3g3UjdoQk9zRHVHendPSmViZjNhamUyVUd1b3hWWmo1OWFVUWZNcmpfZUw1R24td3Z6XzdqYmgtQ1lzanZHa0JrNFRISndNNjNtRDNDN3hYZXowTEtmT090WDEwVFppMlZnRFI2Z2ZXZE93RWFINmp4X2VSaEU?oc=5",
       "summary": "Manchester United and Arsenal rival to sign Ollie Watkins.",
       "date": "2026-12-19"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Tottenham Hotspur",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football365",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRUdVaXNSSjNkUXBRY2Z6YmpxV1NldWFqNFhaWUxfbmd5Q3NsNklCV3NFNGgzWWpKc2tlSVRua0oyWkxIdUhzWG51MUZxSklHYXBOT2hkdFdGTHQ5ajYyQl82OHhsRW10U1hJbGlsVGhrR1EzQlNlMzNMMklEZw?oc=5",
-      "summary": "Ollie Watkins told Tottenham transfer 'perfect' with Spurs warning sent.",
-      "date": "2026-12-19"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Premier League clubs",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ollie Watkins attracting Premier League interest with potential return to the league considered.",
-      "date": "2026-12-19"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Premier League return",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "talkSPORT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalBfVHJiXzR1S2xlVHlaNEZzTzU4YzIxd2hzUERPWGExVnFPanNSYzFBM3hVOFpJS2J5dFRSbHpOZGVNRFNPWnl3VDQ4dVFtRGdpVEdod1FmYWtwYklMcW5YYlBzdXNmQndONThPRjRDMHpDNnVkQjJkQWJiX0xTNmx1SWpBVnVoc0dIV3htVDZicDZZME9xekEtaE12MHVVNjhxWmE1VQ?oc=5",
-      "summary": "Ollie Watkins considered for Premier League return months after transfer to Saudi club.",
-      "date": "2026-12-19"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Tottenham",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football365",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRUdVaXNSSjNkUXBRY2Z6YmpxV1NldWFqNFhaWUxfbmd5Q3NsNklCV3NFNGgzWWpKc2tlSVRua0oyWkxIdUhzWG51MUZxSklHYXBOT2hkdFdGTHQ5ajYyQl82OHhsRW10U1hJbGlsVGhrR1EzQlNlMzNMMklEZw?oc=5",
-      "summary": "Ollie Watkins transfer to Tottenham is described as perfect with Spurs warned of competition.",
-      "date": "2026-12-19"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man United and Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVXhVaWxVZVpENmhESG1maEE3aklOYUR3WEtsUl9VZkowbTNTVWNMV2ZuYUR2LWhnS0lXa1BsMGo3WXJzSmh4RGdYYVRXaWw4amRUaWZDYlg4TXdOZEZQWUNDR21QMjJZMEFENFFtZjZqMm42VEZkTWFGSGZvci1LX3M1X2NfaTVSa3g3UjdoQk9zRHVHendPSmViZjNhamUyVUd1b3hWWmo1OWFVUWZNcmpfZUw1R24td3Z6XzdqYmgtQ1lzanZHa0JrNFRISndNNjNtRDNDN3hYZXowTEtmT090WDEwVFppMlZnRFI2Z2ZXZE93RWFINmp4X2VSaEU?oc=5",
-      "summary": "Man United and Arsenal are rivals to sign Ollie Watkins in the Premier League transfer race.",
-      "date": "2026-12-19"
-    },
-    {
-      "player": "Mohamed Simakan",
-      "from": "Al-Nassr",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGxNeTN1Z2puczVYdzhXSVpDYlJOa1lzQnU4aFNTMHY0ZFJhVVpaRGhLc2IzQXdIaVhndkRKZHRRdTMwQzZ4bElTTktCYzNYOHU0TGt0Z0JDdVFmeWJDYmREaHRlMEVTWTByczRYQWRoczJjemdlNE9xZk5DdzVjOHpTajdNYzlGMXJNN2NTUk1YZmZTdFVwOWhJeDM1LUEwLThtSUp4OW5oY3M?oc=5",
-      "summary": "Manchester United target Al-Nassr centre-back Mohamed Simakan.",
-      "date": "2026-12-18"
-    },
-    {
-      "player": "Mohamed Simakan",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUZKRHFQd0hDVWkteXNPbnFaYjk3cUtyMy1QY3hUUndxOGhtQ1RkRkZxUldzU25uZGxEdHpaS3JoU0Y5REZZcnVCdnd5Xzc1Y0twbTNMeEhGT2pkbEU2T2tmMGdoVVRXM2dKd0FxcDdDMnFuZWJ0UERGbTByWHRJNWp3dXNBVXh6b2xBcUd5a2x3VktTRnpnTlZLYkNaV3hhQ1lfSDg0d3JoSGZlWXF2N3NMRWlCNXB4ckFhb0FneURSdlE2T0UzM2d3VXJDSU12?oc=5",
-      "summary": "Manchester United target Mohamed Simakan as part of January transfers.",
-      "date": "2026-12-18"
     }
   ]
 }

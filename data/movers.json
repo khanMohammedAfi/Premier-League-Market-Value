@@ -1,93 +1,30 @@
 {
-  "updated": "2026-12-20T15:27:26.449Z",
-  "lastChange": "2026-12-20T15:27:24.141Z",
-  "summary": "Brighton Hove has moved up to 3rd place, while Liverpool has dropped to 4th. Nottingham has climbed to 13th, and Everton has fallen to 14th. Coventry City is now 15th, Crystal Palace has risen to 16th, and Fulham has dropped to 17th. Sunderland is 18th, Ipswich Town is 19th, and Manchester United is last in 20th place.",
+  "updated": "2026-12-21T10:34:07.559Z",
+  "lastChange": "2026-12-21T10:34:04.915Z",
+  "summary": "Sunderland moved up to 16th and Crystal Palace dropped to 18th after a 2-2 draw between the two teams. Bruno Fernandes scored 2 more goals, bringing his total to 7.",
   "items": [
-    "Brighton Hove moved from 4 to 3",
-    "Liverpool moved from 3 to 4",
-    "Nottingham moved from 15 to 13",
-    "Everton moved from 13 to 14",
-    "Coventry City moved from 14 to 15",
-    "Crystal Palace moved from 20 to 16",
-    "Fulham moved from 16 to 17",
-    "Sunderland moved from 17 to 18",
-    "Ipswich Town moved from 18 to 19",
-    "Man United moved from 19 to 20"
+    "Sunderland moved from 18 to 16 (Drew 2-2 with Crystal Palace at home)",
+    "Crystal Palace moved from 16 to 18 (Drew 2-2 with Sunderland away)",
+    "Bruno Fernandes scored 2 more (now 7)"
   ],
   "moves": [
     {
-      "club": "Brighton Hove",
-      "crest": "https://crests.football-data.org/397.png",
-      "from": 4,
-      "to": 3,
-      "reason": null
-    },
-    {
-      "club": "Liverpool",
-      "crest": "https://crests.football-data.org/64.png",
-      "from": 3,
-      "to": 4,
-      "reason": null
-    },
-    {
-      "club": "Nottingham",
-      "crest": "https://crests.football-data.org/351.png",
-      "from": 15,
-      "to": 13,
-      "reason": null
-    },
-    {
-      "club": "Everton",
-      "crest": "https://crests.football-data.org/62.png",
-      "from": 13,
-      "to": 14,
-      "reason": null
-    },
-    {
-      "club": "Coventry City",
-      "crest": "https://crests.football-data.org/1076.png",
-      "from": 14,
-      "to": 15,
-      "reason": null
+      "club": "Sunderland",
+      "crest": "https://crests.football-data.org/71.png",
+      "from": 18,
+      "to": 16,
+      "reason": "Drew 2-2 with Crystal Palace at home"
     },
     {
       "club": "Crystal Palace",
       "crest": "https://crests.football-data.org/354.png",
-      "from": 20,
-      "to": 16,
-      "reason": null
-    },
-    {
-      "club": "Fulham",
-      "crest": "https://crests.football-data.org/63.png",
       "from": 16,
-      "to": 17,
-      "reason": null
-    },
-    {
-      "club": "Sunderland",
-      "crest": "https://crests.football-data.org/71.png",
-      "from": 17,
       "to": 18,
-      "reason": null
-    },
-    {
-      "club": "Ipswich Town",
-      "crest": "https://crests.football-data.org/349.png",
-      "from": 18,
-      "to": 19,
-      "reason": null
-    },
-    {
-      "club": "Man United",
-      "crest": "https://crests.football-data.org/66.png",
-      "from": 19,
-      "to": 20,
-      "reason": null
+      "reason": "Drew 2-2 with Sunderland away"
     }
   ],
   "players": {
-    "windowDays": 25,
+    "windowDays": 26,
     "risers": [],
     "fallers": []
   }

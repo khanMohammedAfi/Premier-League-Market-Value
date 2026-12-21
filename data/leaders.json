@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T15:26:54.418Z",
+  "updated": "2026-12-21T10:33:06.574Z",
   "week": {
-    "since": "2026-12-13",
+    "since": "2026-12-14",
     "leaders": [
       {
         "name": "Erling Haaland",
@@ -14,23 +14,13 @@
         "goals": 2
       },
       {
-        "name": "Nicolas Jackson",
-        "team": "Aston Villa",
-        "goals": 2
-      },
-      {
         "name": "Harvey Barnes",
         "team": "Newcastle",
         "goals": 2
       },
       {
-        "name": "Alysson",
-        "team": "Aston Villa",
-        "goals": 2
-      },
-      {
-        "name": "Jean-Philippe Mateta",
-        "team": "Crystal Palace",
+        "name": "Bruno Fernandes",
+        "team": "Man United",
         "goals": 2
       },
       {
@@ -51,6 +41,16 @@
       {
         "name": "Oliver McBurnie",
         "team": "Hull City",
+        "goals": 1
+      },
+      {
+        "name": "Kai Havertz",
+        "team": "Arsenal",
+        "goals": 1
+      },
+      {
+        "name": "Pascal Groß",
+        "team": "Brighton Hove",
         "goals": 1
       }
     ]
@@ -84,6 +84,11 @@
         "goals": 3
       },
       {
+        "name": "Bruno Fernandes",
+        "team": "Man United",
+        "goals": 3
+      },
+      {
         "name": "Alysson",
         "team": "Aston Villa",
         "goals": 3
@@ -99,13 +104,8 @@
         "goals": 2
       },
       {
-        "name": "Martin Ødegaard",
+        "name": "Kai Havertz",
         "team": "Arsenal",
-        "goals": 2
-      },
-      {
-        "name": "Liam Delap",
-        "team": "Nottingham",
         "goals": 2
       }
     ]

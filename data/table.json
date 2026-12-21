@@ -4,12 +4,12 @@
     "club": "Arsenal",
     "crest": "https://crests.football-data.org/57.png",
     "id": 57,
-    "played": 15,
-    "won": 10,
+    "played": 16,
+    "won": 11,
     "drawn": 4,
     "lost": 1,
-    "gd": 13,
-    "points": 34
+    "gd": 14,
+    "points": 37
   },
   {
     "position": 2,
@@ -32,7 +32,7 @@
     "won": 9,
     "drawn": 3,
     "lost": 4,
-    "gd": 19,
+    "gd": 21,
     "points": 30
   },
   {
@@ -181,14 +181,14 @@
   },
   {
     "position": 16,
-    "club": "Crystal Palace",
-    "crest": "https://crests.football-data.org/354.png",
-    "id": 354,
+    "club": "Sunderland",
+    "crest": "https://crests.football-data.org/71.png",
+    "id": 71,
     "played": 16,
-    "won": 4,
-    "drawn": 2,
-    "lost": 10,
-    "gd": -15,
+    "won": 3,
+    "drawn": 5,
+    "lost": 8,
+    "gd": -11,
     "points": 14
   },
   {
@@ -205,15 +205,15 @@
   },
   {
     "position": 18,
-    "club": "Sunderland",
-    "crest": "https://crests.football-data.org/71.png",
-    "id": 71,
+    "club": "Crystal Palace",
+    "crest": "https://crests.football-data.org/354.png",
+    "id": 354,
     "played": 16,
     "won": 3,
-    "drawn": 4,
-    "lost": 9,
-    "gd": -12,
-    "points": 13
+    "drawn": 3,
+    "lost": 10,
+    "gd": -16,
+    "points": 12
   },
   {
     "position": 19,
@@ -224,7 +224,7 @@
     "won": 3,
     "drawn": 3,
     "lost": 10,
-    "gd": -15,
+    "gd": -17,
     "points": 12
   },
   {
@@ -232,11 +232,11 @@
     "club": "Man United",
     "crest": "https://crests.football-data.org/66.png",
     "id": 66,
-    "played": 15,
+    "played": 16,
     "won": 2,
     "drawn": 5,
-    "lost": 8,
-    "gd": -13,
+    "lost": 9,
+    "gd": -14,
     "points": 11
   }
 ]

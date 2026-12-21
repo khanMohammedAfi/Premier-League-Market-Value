@@ -431,6 +431,15 @@
   ],
   "57-66": [
     {
+      "date": "2026-12-20T16:30:00Z",
+      "homeId": 57,
+      "home": "Arsenal",
+      "awayId": 66,
+      "away": "Man United",
+      "homeGoals": 3,
+      "awayGoals": 2
+    },
+    {
       "date": "2026-01-25T16:30:00Z",
       "homeId": 57,
       "home": "Arsenal",
@@ -1703,6 +1712,15 @@
   ],
   "71-354": [
     {
+      "date": "2026-12-20T14:00:00Z",
+      "homeId": 71,
+      "home": "Sunderland",
+      "awayId": 354,
+      "away": "Crystal Palace",
+      "homeGoals": 2,
+      "awayGoals": 2
+    },
+    {
       "date": "2026-01-17T15:00:00Z",
       "homeId": 71,
       "home": "Sunderland",
@@ -1787,6 +1805,15 @@
     }
   ],
   "63-341": [
+    {
+      "date": "2026-12-19T15:00:00Z",
+      "homeId": 341,
+      "home": "Leeds United",
+      "awayId": 63,
+      "away": "Fulham",
+      "homeGoals": 3,
+      "awayGoals": 0
+    },
     {
       "date": "2026-01-17T15:00:00Z",
       "homeId": 341,
@@ -5579,6 +5606,15 @@
   ],
   "67-402": [
     {
+      "date": "2026-12-19T12:30:00Z",
+      "homeId": 402,
+      "home": "Brentford",
+      "awayId": 67,
+      "away": "Newcastle",
+      "homeGoals": 1,
+      "awayGoals": 4
+    },
+    {
       "date": "2026-02-07T17:30:00Z",
       "homeId": 67,
       "home": "Newcastle",
@@ -7440,6 +7476,15 @@
   ],
   "62-351": [
     {
+      "date": "2026-12-20T14:00:00Z",
+      "homeId": 351,
+      "home": "Nottingham",
+      "awayId": 62,
+      "away": "Everton",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
+    {
       "date": "2025-12-30T19:30:00Z",
       "homeId": 351,
       "home": "Nottingham",
@@ -8601,6 +8646,15 @@
     }
   ],
   "64-73": [
+    {
+      "date": "2026-12-19T17:30:00Z",
+      "homeId": 64,
+      "home": "Liverpool",
+      "awayId": 73,
+      "away": "Tottenham",
+      "homeGoals": 2,
+      "awayGoals": 1
+    },
     {
       "date": "2026-03-15T16:30:00Z",
       "homeId": 64,
@@ -10201,6 +10255,15 @@
     }
   ],
   "349-397": [
+    {
+      "date": "2026-12-20T14:00:00Z",
+      "homeId": 397,
+      "home": "Brighton Hove",
+      "awayId": 349,
+      "away": "Ipswich Town",
+      "homeGoals": 4,
+      "awayGoals": 0
+    },
     {
       "date": "2025-01-16T19:30:00Z",
       "homeId": 349,
@@ -12220,6 +12283,39 @@
       "away": "Aston Villa",
       "homeGoals": 0,
       "awayGoals": 6
+    }
+  ],
+  "73-322": [
+    {
+      "date": "2026-12-14T20:00:00Z",
+      "homeId": 322,
+      "home": "Hull City",
+      "awayId": 73,
+      "away": "Tottenham",
+      "homeGoals": 2,
+      "awayGoals": 0
+    }
+  ],
+  "65-322": [
+    {
+      "date": "2026-12-19T15:00:00Z",
+      "homeId": 65,
+      "home": "Man City",
+      "awayId": 322,
+      "away": "Hull City",
+      "homeGoals": 2,
+      "awayGoals": 1
+    }
+  ],
+  "1044-1076": [
+    {
+      "date": "2026-12-19T15:00:00Z",
+      "homeId": 1044,
+      "home": "Bournemouth",
+      "awayId": 1076,
+      "away": "Coventry City",
+      "homeGoals": 1,
+      "awayGoals": 1
     }
   ]
 }
