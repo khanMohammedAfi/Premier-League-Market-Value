@@ -385,8 +385,8 @@
     "value": 20000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p433969.png",
     "goals": 0,
-    "appearances": 14,
-    "minutes": 1260,
+    "appearances": 15,
+    "minutes": 1350,
     "assists": 0
   },
   {
@@ -430,7 +430,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p214590.png",
     "goals": 0,
     "appearances": 4,
-    "minutes": 363,
+    "minutes": 365,
     "assists": 0
   },
   {
@@ -445,7 +445,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p149484.png",
     "goals": 0,
     "appearances": 5,
-    "minutes": 515,
+    "minutes": 527,
     "assists": 0
   },
   {
@@ -459,8 +459,8 @@
     "value": 22000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p199796.png",
     "goals": 0,
-    "appearances": 9,
-    "minutes": 846,
+    "appearances": 10,
+    "minutes": 923,
     "assists": 1
   },
   {
@@ -474,8 +474,8 @@
     "value": 20000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244954.png",
     "goals": 0,
-    "appearances": 10,
-    "minutes": 845,
+    "appearances": 11,
+    "minutes": 935,
     "assists": 1
   },
   {
@@ -489,8 +489,8 @@
     "value": 20000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p245719.png",
     "goals": 0,
-    "appearances": 5,
-    "minutes": 472,
+    "appearances": 6,
+    "minutes": 562,
     "assists": 0
   },
   {
@@ -504,8 +504,8 @@
     "value": 30000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p441302.png",
     "goals": 0,
-    "appearances": 12,
-    "minutes": 1055,
+    "appearances": 13,
+    "minutes": 1145,
     "assists": 0
   },
   {
@@ -565,7 +565,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p88894.png",
     "goals": 0,
     "appearances": 4,
-    "minutes": 425,
+    "minutes": 427,
     "assists": 0
   },
   {
@@ -579,8 +579,8 @@
     "value": 40000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p226944.png",
     "goals": 0,
-    "appearances": 14,
-    "minutes": 1196,
+    "appearances": 15,
+    "minutes": 1286,
     "assists": 1
   },
   {
@@ -596,7 +596,7 @@
     "appearances": 9,
     "goals": 1,
     "assists": 4,
-    "minutes": 811
+    "minutes": 823
   },
   {
     "apiId": 34646,
@@ -608,10 +608,10 @@
     "nationality": "Scotland",
     "value": 13000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p122806.png",
-    "appearances": 13,
+    "appearances": 14,
     "goals": 2,
     "assists": 5,
-    "minutes": 1154
+    "minutes": 1241
   },
   {
     "apiId": 114024,
@@ -638,10 +638,10 @@
     "nationality": "Brazil",
     "value": 40000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p448089.png",
-    "appearances": 8,
+    "appearances": 9,
     "goals": 2,
     "assists": 2,
-    "minutes": 694
+    "minutes": 748
   },
   {
     "apiId": 172899,
@@ -668,10 +668,10 @@
     "nationality": "Switzerland",
     "value": 50000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p614071.png",
-    "appearances": 11,
+    "appearances": 12,
     "goals": 3,
-    "assists": 5,
-    "minutes": 794
+    "assists": 7,
+    "minutes": 871
   },
   {
     "apiId": 7985,
@@ -698,10 +698,10 @@
     "nationality": "Senegal",
     "value": 40000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p517052.png",
-    "appearances": 14,
+    "appearances": 15,
     "goals": 9,
     "assists": 2,
-    "minutes": 1098
+    "minutes": 1185
   },
   {
     "apiId": 181901,
@@ -728,10 +728,10 @@
     "nationality": "Brazil",
     "value": 10000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p653481.png",
-    "appearances": 7,
-    "goals": 6,
+    "appearances": 8,
+    "goals": 8,
     "assists": 2,
-    "minutes": 591
+    "minutes": 663
   },
   {
     "apiId": 265040,
@@ -746,7 +746,7 @@
     "appearances": 1,
     "goals": 1,
     "assists": 2,
-    "minutes": 320
+    "minutes": 337
   },
   {
     "apiId": 280446,
@@ -788,8 +788,8 @@
     "value": 12000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p98980.png",
     "goals": 0,
-    "appearances": 11,
-    "minutes": 974,
+    "appearances": 12,
+    "minutes": 1064,
     "assists": 0
   },
   {
@@ -889,8 +889,8 @@
     "value": 10000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p498444.png",
     "goals": 0,
-    "appearances": 8,
-    "minutes": 817,
+    "appearances": 9,
+    "minutes": 896,
     "assists": 1
   },
   {
@@ -904,8 +904,8 @@
     "value": 35000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p482609.png",
     "goals": 0,
-    "appearances": 4,
-    "minutes": 414,
+    "appearances": 5,
+    "minutes": 475,
     "assists": 0
   },
   {
@@ -918,10 +918,10 @@
     "nationality": "England",
     "value": 50000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p460028.png",
-    "appearances": 13,
+    "appearances": 14,
     "goals": 2,
     "assists": 0,
-    "minutes": 1140
+    "minutes": 1230
   },
   {
     "apiId": 189477,
@@ -979,8 +979,8 @@
     "value": 25000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p577016.png",
     "goals": 0,
-    "appearances": 10,
-    "minutes": 945,
+    "appearances": 11,
+    "minutes": 1035,
     "assists": 1
   },
   {
@@ -1008,10 +1008,10 @@
     "nationality": "Ecuador",
     "value": 100000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p486672.png",
-    "appearances": 10,
+    "appearances": 11,
     "goals": 1,
     "assists": 1,
-    "minutes": 806
+    "minutes": 896
   },
   {
     "apiId": 144892,
@@ -1026,7 +1026,7 @@
     "appearances": 15,
     "goals": 4,
     "assists": 5,
-    "minutes": 1320
+    "minutes": 1348
   },
   {
     "apiId": 170261,
@@ -1040,7 +1040,7 @@
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p543158.png",
     "goals": 0,
     "appearances": 1,
-    "minutes": 131,
+    "minutes": 141,
     "assists": 1
   },
   {
@@ -1053,10 +1053,10 @@
     "nationality": "Belgium",
     "value": 22000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p514356.png",
-    "appearances": 11,
+    "appearances": 12,
     "goals": 1,
     "assists": 1,
-    "minutes": 892
+    "minutes": 953
   },
   {
     "apiId": 301113,
@@ -1082,10 +1082,10 @@
     "nationality": "Portugal",
     "value": 60000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p247632.png",
-    "appearances": 13,
+    "appearances": 14,
     "goals": 3,
     "assists": 6,
-    "minutes": 1116
+    "minutes": 1206
   },
   {
     "apiId": 3328,
@@ -1098,8 +1098,8 @@
     "value": 3000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p50175.png",
     "goals": 0,
-    "appearances": 3,
-    "minutes": 310,
+    "appearances": 4,
+    "minutes": 400,
     "assists": 0
   },
   {
@@ -1112,10 +1112,10 @@
     "nationality": "England",
     "value": 90000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p244850.png",
-    "appearances": 15,
+    "appearances": 16,
     "goals": 6,
     "assists": 2,
-    "minutes": 1330
+    "minutes": 1420
   },
   {
     "apiId": 103125,
@@ -1130,7 +1130,7 @@
     "appearances": 6,
     "goals": 5,
     "assists": 3,
-    "minutes": 521
+    "minutes": 549
   },
   {
     "apiId": 150599,
@@ -1186,10 +1186,10 @@
     "nationality": "Brazil",
     "value": 80000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p624773.png",
-    "appearances": 2,
+    "appearances": 3,
     "goals": 2,
     "assists": 0,
-    "minutes": 290
+    "minutes": 380
   },
   {
     "apiId": 3309,
@@ -6637,7 +6637,7 @@
     "club": "Brighton Hove",
     "crest": "https://crests.football-data.org/397.png",
     "position": "MF",
-    "age": 25,
+    "age": 26,
     "nationality": "Belgium",
     "value": 22000000,
     "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p465730.png",
