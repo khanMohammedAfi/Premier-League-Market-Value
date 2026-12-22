@@ -2,6 +2,30 @@
   "updated": "2026-12-22",
   "items": [
     {
+      "player": "Sam Kerr",
+      "from": "Gotham FC",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal.",
+      "date": "2026-12-22"
+    },
+    {
+      "player": "Lauren Davidson",
+      "from": "SK Brann",
+      "photo": null,
+      "to": "Tottenham",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+      "date": "2026-12-22"
+    },
+    {
       "player": "Watkins",
       "from": "Unknown club",
       "photo": null,
@@ -34,19 +58,7 @@
       "stage": "agreed",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93TDB4RlBTaDRTV1dqU05hY0RRYXEzd3FpSkxlMGdEZGdrU09XVkltNG1tUTR0QVZYMEJVckJ1c2wwcVhvdXp4a2swRmJUeU1ieHE0YmJjWUN3ZE1xWm1wRjF2ek9EVG80?oc=5",
-      "summary": "Tottenham agree to sell Richarlison to Trabzonspor.",
-      "date": "2026-12-21"
-    },
-    {
-      "player": "Sam Kerr",
-      "from": "Gotham FC",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-      "summary": "Chelsea are exploring the possibility of re-signing Sam Kerr from Gotham FC in January.",
+      "summary": "Richarlison agrees to join Trabzonspor from Tottenham.",
       "date": "2026-12-21"
     },
     {
@@ -59,6 +71,42 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPalU0NnBnTHI1cERPNFpoMmc0OFJVbV9FaGpGenc2TmgtNXFBRXZLaHIyUHNZd0V6VkRraVRkSjVpWi1kOXVzY0lKdGlvR0ZpcllXT2QtQWRvd2hwYXJSNW5GWkRsb3VneXBOcWFyZE53VDREWmpQcUNHTmNxc0V2emVMMm1WLUJ1UW1HY2I3dUl4NThnbWd2X1MtVHlNX25DdzJRa3JmUVYybEU2SFZQWUNmalhnREJyR2NmNW11M2x2VXBxNU5pYzhfdnlDYjI2NVBF?oc=5",
       "summary": "Ollie Watkins is chased by four Premier League clubs, with Man Utd stepping up their move for Balde.",
+      "date": "2026-12-21"
+    },
+    {
+      "player": "Jacquet",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "Premier League",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnh6Y3hxdUpwMlJ4aExqTlVTcjFFR0VES1dDMkxYX2JocVdYejAxaHVKanByQU5TMkJXeGJnOFh0MUVobDZ3ZzFTR2xmLVZMVmZVOF9ENmxaa2x2ZzJ2R0xzbWttaS1ZcXdUTzNrbm5PUXJiR08zVGM0OC1ZN0tRMktNTG9aR3ZkQnNSbnUxNkRQOEZxWE5hTXo1dWZGdHNORXpUM0Q1Q1R3UjFHMzluWVlKcXk?oc=5",
+      "summary": "Jacquet to join Liverpool, announced on transfer deadline day.",
+      "date": "2026-12-21"
+    },
+    {
+      "player": "Roberto Fernandez",
+      "from": "Espanyol",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez.",
+      "date": "2026-12-21"
+    },
+    {
+      "player": "Antonee Robinson",
+      "from": "Fulham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p169528.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWE4xMjZUODFYdGtHdkJMb0puaEZLODNXbHE2RWFWVERpLXUtcGh0MVNUNGYzN0hMZ20tYkZsNlVUbER2RDRFY2lXT09uOXEwOUZZcUF5d0pQMENyWHBZUUdrZXJUZVkwSm1WTS10RFF0OHpqLUZIajRVMXpIU09Eb2t4ZWxfckVoWFdwWEtkWDZPUHVPeElnMEVqTDU2RW1fQ3FSZTUyeDYwOXBvVmdhTUFvek9YTUhmZ0R1WnpZYy1sYjdqb09lRjAyd0VVeHNaM3FFdkxZU3ROcGlvdUgyMlVVVHdEdjVwYmsyZ3lFcmRtSy1tVFVNZS1pNV8?oc=5",
+      "summary": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window.",
       "date": "2026-12-21"
     },
     {
@@ -95,54 +143,6 @@
       "source": "Football Insider",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
       "summary": "Chelsea in five-way race to sign John Stones.",
-      "date": "2026-12-20"
-    },
-    {
-      "player": "Declan Rice",
-      "from": "Arsenal",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p204480.png",
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "The Sun",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFd0Y0pOLTBfQjh3MF9aalZsTjV1UkRBVUlmb1RhUTJTZmw2NnplQkp6b0oyNGRWWUYySXlzaEd3NUdZQ3pna2pSYXhZMnBLU004RmpjQjRpTVdrTzAtb0FfNHlpLTR4d0lyb3Jaa0VpUkJPMGZhdUFmUFZYVjlzem0zWmpoZnUxQXBWcHBUa2ZFXy1IRWVveFVERkU4OEc2amxucFR5cl9Hb2NyRFE?oc=5",
-      "summary": "Arsenal given boost in transfer pursuit of Declan Rice.",
-      "date": "2026-12-20"
-    },
-    {
-      "player": "Caicedo",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Premier League clubs",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "The Sun",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFd0Y0pOLTBfQjh3MF9aalZsTjV1UkRBVUlmb1RhUTJTZmw2NnplQkp6b0oyNGRWWUYySXlzaEd3NUdZQ3pna2pSYXhZMnBLU004RmpjQjRpTVdrTzAtb0FfNHlpLTR4d0lyb3Jaa0VpUkJPMGZhdUFmUFZYVjlzem0zWmpoZnUxQXBWcHBUa2ZFXy1IRWVveFVERkU4OEc2amxucFR5cl9Hb2NyRFE?oc=5",
-      "summary": "Competition emerges for Caicedo from Premier League sides.",
-      "date": "2026-12-20"
-    },
-    {
-      "player": "Alejandro Garnacho",
-      "from": "Aston Villa",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493105.png",
-      "to": "Aston Villa",
-      "type": "loan",
-      "stage": "interest",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
-      "summary": "Chelsea not ready to end Alejandro Garnacho's loan spell at Aston Villa.",
-      "date": "2026-12-20"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arsenal eye winger Antonio Nusa for January transfer.",
       "date": "2026-12-20"
     }
   ]
