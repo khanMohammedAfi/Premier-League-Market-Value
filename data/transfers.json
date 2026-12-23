@@ -2,15 +2,39 @@
   "updated": "2026-12-23",
   "items": [
     {
+      "player": "Amad",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Sunderland",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
+      "summary": "Sunderland want Amad in the January transfer window.",
+      "date": "2026-12-23"
+    },
+    {
+      "player": "Balogun",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
+      "summary": "Man Utd are interested in Balogun for a transfer.",
+      "date": "2026-12-23"
+    },
+    {
       "player": "Sam Kerr",
       "from": "Gotham FC",
       "photo": null,
       "to": "Chelsea",
-      "type": "contract",
+      "type": "permanent",
       "stage": "agreed",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-      "summary": "Sam Kerr signs a three-and-a-half-year contract rejoining Chelsea.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal.",
       "date": "2026-12-22"
     },
     {
@@ -22,7 +46,7 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Scotland forward Lauren Davidson will join Tottenham from SK Brann in January.",
+      "summary": "Scotland forward Lauren Davidson to join Tottenham from SK Brann in January.",
       "date": "2026-12-22"
     },
     {
@@ -34,7 +58,7 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Richarlison set to join Trabzonspor from Tottenham after agreeing terms.",
+      "summary": "Richarlison agrees personal terms to join Trabzonspor from Tottenham.",
       "date": "2026-12-22"
     },
     {
@@ -46,12 +70,12 @@
       "stage": "interest",
       "source": "Sports Mole",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXp5SmZsck4tbkI0WE5KT05CdG8zOTBIUTk3d2VNQjVkM2dCWlZNNU90cTdzMVg1Y05VVkM0VlEtMmh6RWVxaW9sV19ETTRGazZ5QXlDZEIxaFhyOVFrNHZFWkZVQVZsM25jUGRTZW4ybWM4NE5wRGhTR215RzJNelJ5MVhtbU1yQWVzdFdma3hSWXZOdWsyaG02UERJczV5N0JyenVWcnpiTVo2REZqZ09YeFZPOW9qMG56V1BnX0VCamhZM2pJZ2prRWFiS2FiNzdZS3BuX3lGZEk?oc=5",
-      "summary": "Amad Diallo linked with move to Premier League rival.",
+      "summary": "Amad Diallo is expected to move to a Premier League rival from Man United.",
       "date": "2026-12-22"
     },
     {
       "player": "Amad",
-      "from": "Manchester United",
+      "from": "Man United",
       "photo": null,
       "to": "Premier League rivals",
       "type": "permanent",
@@ -59,6 +83,18 @@
       "source": "talkSPORT",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNseHJoY1NVbGdwTXVNdm1DbnpmVW10cF9PdHZiSjI0ajgzdXZwUm5ha1BrMjhLSjZZQ2RZRFpGSm90QTRtRDh1cDlVRWhzQWhUQ0wteWJCY1labHFRVjF0RERKcVhJZGd2ZnlvM1FyWjV5NFZQUkNHRjdPTjA4eWNmV1Q5M2ZkR3dUZWZNLXRoTjg2bFFxZVFUUkc4LTBMODl2eVZn?oc=5",
       "summary": "Amad could sign for Premier League rivals as Man United plan January sales.",
+      "date": "2026-12-22"
+    },
+    {
+      "player": "Ivan Toney",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United are looking at England striker Ivan Toney as a forward target.",
       "date": "2026-12-22"
     },
     {
@@ -108,42 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnh6Y3hxdUpwMlJ4aExqTlVTcjFFR0VES1dDMkxYX2JocVdYejAxaHVKanByQU5TMkJXeGJnOFh0MUVobDZ3ZzFTR2xmLVZMVmZVOF9ENmxaa2x2ZzJ2R0xzbWttaS1ZcXdUTzNrbm5PUXJiR08zVGM0OC1ZN0tRMktNTG9aR3ZkQnNSbnUxNkRQOEZxWE5hTXo1dWZGdHNORXpUM0Q1Q1R3UjFHMzluWVlKcXk?oc=5",
       "summary": "Jacquet to join Liverpool, announced on transfer deadline day.",
       "date": "2026-12-21"
-    },
-    {
-      "player": "Roberto Fernandez",
-      "from": "Espanyol",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez.",
-      "date": "2026-12-21"
-    },
-    {
-      "player": "Antonee Robinson",
-      "from": "Fulham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p169528.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWE4xMjZUODFYdGtHdkJMb0puaEZLODNXbHE2RWFWVERpLXUtcGh0MVNUNGYzN0hMZ20tYkZsNlVUbER2RDRFY2lXT09uOXEwOUZZcUF5d0pQMENyWHBZUUdrZXJUZVkwSm1WTS10RFF0OHpqLUZIajRVMXpIU09Eb2t4ZWxfckVoWFdwWEtkWDZPUHVPeElnMEVqTDU2RW1fQ3FSZTUyeDYwOXBvVmdhTUFvek9YTUhmZ0R1WnpZYy1sYjdqb09lRjAyd0VVeHNaM3FFdkxZU3ROcGlvdUgyMlVVVHdEdjVwYmsyZ3lFcmRtSy1tVFVNZS1pNV8?oc=5",
-      "summary": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window.",
-      "date": "2026-12-21"
-    },
-    {
-      "player": "John Stones",
-      "from": "Everton",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXQzckItYjU2cE5kN0lhYTVybWNFOXJYM09YZS1vMDhWNXUyamtNRTlRMUkwRXVYUjV6dTl4TkdZc3BVVktZUTNEZG9WSkRZMGxLZ05BMVF3ZXVBQy14NTgzYW1Ra0Y4Q1l6VENUNHdqM0M3bW9oTHF5dURGRnI3Q3dxNE1lTXB5UFFPd3BQUXl4Y0EyR2ExVUkzODdfMnpKdUpkQmg3SHhaalFrRmFXaTl5T0REc29nM1llMUJPUUdBRmNLNjh3aXZCRGZ6RlNH?oc=5",
-      "summary": "Manchester United are eyeing John Stones from Everton after their bid for another player was rejected.",
-      "date": "2026-12-20"
     }
   ]
 }
