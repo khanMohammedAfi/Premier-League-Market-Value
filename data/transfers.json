@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "player": "Sam Kerr",
       "from": "Gotham FC",
       "photo": null,
       "to": "Chelsea",
-      "type": "permanent",
+      "type": "contract",
       "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "summary": "Sam Kerr signs a three-and-a-half-year contract rejoining Chelsea.",
       "date": "2026-12-22"
     },
     {
@@ -22,7 +22,43 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+      "summary": "Scotland forward Lauren Davidson will join Tottenham from SK Brann in January.",
+      "date": "2026-12-22"
+    },
+    {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Trabzonspor",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Richarlison set to join Trabzonspor from Tottenham after agreeing terms.",
+      "date": "2026-12-22"
+    },
+    {
+      "player": "Amad Diallo",
+      "from": "Man United",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493250.png",
+      "to": "Premier League rival",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sports Mole",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXp5SmZsck4tbkI0WE5KT05CdG8zOTBIUTk3d2VNQjVkM2dCWlZNNU90cTdzMVg1Y05VVkM0VlEtMmh6RWVxaW9sV19ETTRGazZ5QXlDZEIxaFhyOVFrNHZFWkZVQVZsM25jUGRTZW4ybWM4NE5wRGhTR215RzJNelJ5MVhtbU1yQWVzdFdma3hSWXZOdWsyaG02UERJczV5N0JyenVWcnpiTVo2REZqZ09YeFZPOW9qMG56V1BnX0VCamhZM2pJZ2prRWFiS2FiNzdZS3BuX3lGZEk?oc=5",
+      "summary": "Amad Diallo linked with move to Premier League rival.",
+      "date": "2026-12-22"
+    },
+    {
+      "player": "Amad",
+      "from": "Manchester United",
+      "photo": null,
+      "to": "Premier League rivals",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "talkSPORT",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNseHJoY1NVbGdwTXVNdm1DbnpmVW10cF9PdHZiSjI0ajgzdXZwUm5ha1BrMjhLSjZZQ2RZRFpGSm90QTRtRDh1cDlVRWhzQWhUQ0wteWJCY1labHFRVjF0RERKcVhJZGd2ZnlvM1FyWjV5NFZQUkNHRjdPTjA4eWNmV1Q5M2ZkR3dUZWZNLXRoTjg2bFFxZVFUUkc4LTBMODl2eVZn?oc=5",
+      "summary": "Amad could sign for Premier League rivals as Man United plan January sales.",
       "date": "2026-12-22"
     },
     {
@@ -47,18 +83,6 @@
       "source": "Liverpool FC",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXc3UGtESUs4MHhsQ0tHZHYxbkhmOG5wUWwxX2p1OFBBeGpsbmk2aEQ0VFVmZVZNQ1lPVlVyR2s2MElqX0Q4MGNuMmVYRjNQcUk1NVZmVE8wZXp0SFRHRkV4M3dMT2N5WTV6am1yNjZvV3kzUzhlNm9Wa1VaVWJaaDZHVGxtSVA1M2xreUktTEI2Y2hDeTlGYjhhd3hReFJWYm5rbEpQc2QtZEN2QmZUMQ?oc=5",
       "summary": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan.",
-      "date": "2026-12-21"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Trabzonspor",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93TDB4RlBTaDRTV1dqU05hY0RRYXEzd3FpSkxlMGdEZGdrU09XVkltNG1tUTR0QVZYMEJVckJ1c2wwcVhvdXp4a2swRmJUeU1ieHE0YmJjWUN3ZE1xWm1wRjF2ek9EVG80?oc=5",
-      "summary": "Richarlison agrees to join Trabzonspor from Tottenham.",
       "date": "2026-12-21"
     },
     {
@@ -119,30 +143,6 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXQzckItYjU2cE5kN0lhYTVybWNFOXJYM09YZS1vMDhWNXUyamtNRTlRMUkwRXVYUjV6dTl4TkdZc3BVVktZUTNEZG9WSkRZMGxLZ05BMVF3ZXVBQy14NTgzYW1Ra0Y4Q1l6VENUNHdqM0M3bW9oTHF5dURGRnI3Q3dxNE1lTXB5UFFPd3BQUXl4Y0EyR2ExVUkzODdfMnpKdUpkQmg3SHhaalFrRmFXaTl5T0REc29nM1llMUJPUUdBRmNLNjh3aXZCRGZ6RlNH?oc=5",
       "summary": "Manchester United are eyeing John Stones from Everton after their bid for another player was rejected.",
-      "date": "2026-12-20"
-    },
-    {
-      "player": "Ollie Watkins",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "TNT Sports",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSW0xU25NRzhSaW1EVjhYYmc4VzJNclNRM3MtYm56Wm5pcE1MS2N0MXN6ZE5UMmNWRWxVMmd4SWZBSDVLR09Mbkg0WGNzTl9TODhuNm5pTVYwN1pHWXdBQ20tYXZUSUxxc2xWeXFwdGdITF9sekNaQUFVaXZwSUxZeEtUNUJRdVNwdEpreHdKMGRFbEJRS0ZzcWhaSlRaODJRY3pDeTNycHhYc0xFMzhEMXZCYnNnRkhxN3ZkVnhYUVBXQ2pkM3FlV01hcGtsZVdhUnBFN2o2R0dwYmhzU0N2TTRlRnBRdEkwVkhaTUxlOHNIcGZfYmpCbWtvS0ZOUW1QQkFpamR3?oc=5",
-      "summary": "Ollie Watkins on Manchester United January transfer shortlist.",
-      "date": "2026-12-20"
-    },
-    {
-      "player": "John Stones",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football Insider",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
-      "summary": "Chelsea in five-way race to sign John Stones.",
       "date": "2026-12-20"
     }
   ]
