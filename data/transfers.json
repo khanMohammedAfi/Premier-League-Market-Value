@@ -14,6 +14,30 @@
       "date": "2026-12-24"
     },
     {
+      "player": "Richarlison",
+      "from": "Tottenham",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
+      "to": "Trabzonspor",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVN1VVhNUS1xZ1NQUDEwQzhVeTA4YXI1N0lLMG1kWTVJWWRScGJQSURmYnZLRXMzUjI2VHJGaHNlekEwN09uMHZmRVRDWWNXRG1ZcjdoWWJQVXJ6b3pQZjRReEZRRldjZVhhWFFPVjhheHZJVkVzYzRmUWs0enpiVlg3cms2LWdKRl9xSjFR?oc=5",
+      "summary": "Richarlison set for transfer to Trabzonspor after Tottenham agree deal.",
+      "date": "2026-12-24"
+    },
+    {
+      "player": "Núñez",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
+      "summary": "Manchester United keen on Núñez for transfer window.",
+      "date": "2026-12-24"
+    },
+    {
       "player": "Amad",
       "from": "Unknown club",
       "photo": null,
@@ -55,10 +79,10 @@
       "photo": null,
       "to": "Manchester United",
       "type": "permanent",
-      "stage": "talks",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez in January.",
+      "stage": "interest",
+      "source": "Football Insider",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlZMMDQzSHBId01TWXc2T2FrV2FnTC1tdXpSQ3VzZy1PSmZRemhQUFdHOWprdllaTk9ETloydnZWd1poTGlOYXJTZnlJd254M3IzbkhCSzlIUmJwWkRxajN0Q01COTBTa1pHNlJXSjZ0a192TjFNMWd3OFlZUVpfVGFLMmVsV1FZVl8yTDFTUEYxS2lUNUtiX0FySmtxUjQ5VTR6SzlIcjN6cm1SMEV6RzVlQ3NUR1k?oc=5",
+      "summary": "Sources say Manchester United target Darwin Nunez for signing.",
       "date": "2026-12-23"
     },
     {
@@ -82,7 +106,7 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal.",
+      "summary": "Chelsea re-sign Sam Kerr on a three-and-a-half year deal six months after leaving.",
       "date": "2026-12-22"
     },
     {
@@ -95,18 +119,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
       "summary": "Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-      "date": "2026-12-22"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Trabzonspor",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Richarlison agrees personal terms to join Trabzonspor from Tottenham.",
       "date": "2026-12-22"
     },
     {
@@ -131,18 +143,6 @@
       "source": "talkSPORT",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNseHJoY1NVbGdwTXVNdm1DbnpmVW10cF9PdHZiSjI0ajgzdXZwUm5ha1BrMjhLSjZZQ2RZRFpGSm90QTRtRDh1cDlVRWhzQWhUQ0wteWJCY1labHFRVjF0RERKcVhJZGd2ZnlvM1FyWjV5NFZQUkNHRjdPTjA4eWNmV1Q5M2ZkR3dUZWZNLXRoTjg2bFFxZVFUUkc4LTBMODl2eVZn?oc=5",
       "summary": "Amad could sign for Premier League rivals as Man United plan January sales.",
-      "date": "2026-12-22"
-    },
-    {
-      "player": "Ivan Toney",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United are looking at England striker Ivan Toney as a forward target.",
       "date": "2026-12-22"
     }
   ]
