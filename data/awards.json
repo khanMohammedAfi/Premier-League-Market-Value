@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:52:13.129Z",
+  "updated": "2026-12-24T10:22:25.190Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -36,14 +36,6 @@
       "crest": "https://crests.football-data.org/58.png"
     },
     {
-      "team": "Brentford FC",
-      "played": 6,
-      "won": 3,
-      "points": 11,
-      "manager": null,
-      "crest": "https://crests.football-data.org/402.png"
-    },
-    {
       "team": "Hull City AFC",
       "played": 5,
       "won": 3,
@@ -58,6 +50,14 @@
       "points": 10,
       "manager": null,
       "crest": "https://crests.football-data.org/341.png"
+    },
+    {
+      "team": "Arsenal FC",
+      "played": 5,
+      "won": 2,
+      "points": 9,
+      "manager": null,
+      "crest": "https://crests.football-data.org/57.png"
     }
   ]
 }
