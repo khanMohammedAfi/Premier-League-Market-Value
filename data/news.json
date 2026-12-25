@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T10:30:55.890Z",
+  "updated": "2026-12-25T16:51:36.627Z",
   "news": [
+    {
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25T12:02:24.000Z",
+      "source": "BBC Sport",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
+    },
+    {
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "link": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "date": "2026-12-25T12:00:52.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=700&quality=85&auto=format&fit=max&s=bec0cccccf9ac3c424e0a767845140c4"
+    },
+    {
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "link": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "date": "2026-12-25T11:00:51.000Z",
+      "source": "The Guardian",
+      "image": "https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=166d8fc29bea7e8a27a390e8d9fefbfe"
+    },
     {
       "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
       "link": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
@@ -84,27 +105,6 @@
       "date": "2026-12-24T13:56:24.000Z",
       "source": "BBC Sport",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "title": "Southampton have done enough talking - Scienza",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T13:49:45.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg"
-    },
-    {
-      "title": "Barry to remain with England as Ipswich move off",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T12:59:24.000Z",
-      "source": "BBC Sport",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg"
-    },
-    {
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "link": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "date": "2026-12-24T12:17:26.000Z",
-      "source": "The Guardian",
-      "image": "https://i.guim.co.uk/img/media/b472e0a9dcfdeca96c1257d5569466af850f8a8a/2025_907_3270_2616/master/3270.jpg?width=700&quality=85&auto=format&fit=max&s=2e43c51bbc5734a5b8400b479388972f"
     }
   ],
   "rumours": [
@@ -133,15 +133,6 @@
         "date": "2026-12-23T21:40:37.000Z",
         "source": "BBC Sport",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
-      }
-    ],
-    "Brennan Johnson": [
-      {
-        "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
-        "link": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
-        "date": "2026-12-22T10:00:50.000Z",
-        "source": "The Guardian",
-        "image": "https://i.guim.co.uk/img/media/11e34262d54119eb445042eab44b9004ba68af94/378_0_4373_3498/master/4373.jpg?width=700&quality=85&auto=format&fit=max&s=131e03adc32c16c71bdf797491e7d509"
       }
     ],
     "Thierno Barry": [
@@ -194,6 +185,15 @@
         "date": "2026-12-23T15:34:40.000Z",
         "source": "BBC Sport",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d0a/live/191aa7b0-fee1-11f1-9964-5fae67907ab3.jpg"
+      }
+    ],
+    "Dominik Szoboszlai": [
+      {
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "link": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "date": "2026-12-25T12:00:52.000Z",
+        "source": "The Guardian",
+        "image": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=700&quality=85&auto=format&fit=max&s=bec0cccccf9ac3c424e0a767845140c4"
       }
     ],
     "Cody Gakpo": [
