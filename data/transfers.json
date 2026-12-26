@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "player": "Jean-Philippe Mateta",
+      "from": "Crystal Palace",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "The Mirror",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFvUWdQRFhQTkotVVlZY2lkZGxoZnlZa1RTdVpqZV9yeHpsd1lXTzdhc2R0MWx6NTUzeFhDcFdLOTBIU2RXTnk5Y0xIeW8xODZQNnZBUDN6aXpJQVljQXpWNmtFbTB2Q2gycks2YTJBR1V4eWxEN1Jla2xvZnJOYWdvakJGMG5BY25mTVRJNFdNRG5NQThqcXNDQ2VfVzZTNVdVOHlEONIBrAFBVV95cUxPNTJSRkItcEJnV2p6VHZVbVJFaUJQYzhLaXlCVklwTnFYSGNUMUtwVWwyQ1hsSGdBS2Y3cWxYdUR4TjZtUURGdlItbUsyTG1lTXE2ZWVXQllHWTFObjhMUTN1WDdfUXBlUzhoR0JqcEpiam4zeWN4RXo2UXdobFNKQU1KY1JNZkx4TXozZEx3MVdWS3Y0WGtkS2tOMXREWWpVRzZjMUxDbDNxVEhK?oc=5",
+      "summary": "Man Utd sign off on Mateta transfer in January window.",
+      "date": "2026-12-25"
+    },
+    {
+      "player": "Roberto Fernandez",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sports Mole",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGRiUkhHUThpZFNKU0JGQjE3cGtQNXo3NkRYSms4Ym0yZk9VWjhtOFQ4cFFCZ2pMZHlVMTRhTjdyZTlHeFRxQjlaRjZUOW1DRVdSdGhKNnN1cVNwd19EbmVQaVMwOXFOQnQ5d0FRemF6VFNObjVXSUtiZGh3eFJabm1wODRuTzdvUkNZNV9tSVhWTEpUZTB4U0JCTU1JLWxDYk5ValVPbl9UbmRMVzVWWm5LNnR3M2lteUh5SHhBQzR6VmJ1UDhkcVhBdGxEZFdrS1FnemNWNm42Z0dhRnhCMmJJZVA?oc=5",
+      "summary": "Roberto Fernandez says 'why not' to Premier League switch involving Man Utd.",
+      "date": "2026-12-25"
+    },
+    {
+      "player": "Núñez",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
+      "summary": "Man Utd keen on Núñez transfer in January window.",
+      "date": "2026-12-25"
+    },
     {
       "player": "Djeidi Gassama",
       "from": "Rangers",
@@ -22,7 +58,7 @@
       "stage": "agreed",
       "source": "Dave.Sport",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc25XTmVQUG1WZThBVzlmMmNrZW9wWHBFbjE5amVyd0dqektCNHMxMDhPcEN2Z1p1Nzlia3FvZVVFcXdZZy0tVWtBVk5CSkpPS0RQeWhpeWk5RUhVZlJ6UmJSNWxQVEJwNWc4VlR1N1VlUGpOUEpKNXRudU1ldzBSMlNESXJsVjNRR184?oc=5",
-      "summary": "Richarlison agrees permanent move from Tottenham to Trabzonspor.",
+      "summary": "Richarlison agrees permanent move to Trabzonspor from Tottenham.",
       "date": "2026-12-24"
     },
     {
@@ -47,6 +83,30 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
       "summary": "Manchester United are interested in Balogun.",
+      "date": "2026-12-24"
+    },
+    {
+      "player": "Folarin Balogun",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
+      "summary": "Man Utd interested in Folarin Balogun in January transfer window.",
+      "date": "2026-12-24"
+    },
+    {
+      "player": "Curtis Jones",
+      "from": "Inter",
+      "photo": null,
+      "to": "Aston Villa",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41T05iTk1XeEFMNGswaDFqOVhIcnF4emttOXJ4cHVBc0Q5TlZSVXBXMk5MeHZ2dmtrcW1mWW9sZDBrYlRGUUpJSUo2NUFEWS1tUFVqU1ZTNExKc2MxZ1h4SU1QaTY0aUZqNlh6YnNIX19jRlFCbWl2TQ?oc=5",
+      "summary": "Aston Villa keen on Inter’s Curtis Jones as Tielemans replacement.",
       "date": "2026-12-24"
     },
     {
@@ -84,66 +144,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
       "summary": "Crystal Palace interested in signing Michael Keane, but Everton not prepared to sell.",
       "date": "2026-12-23"
-    },
-    {
-      "player": "Darwin Nunez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Football Insider",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlZMMDQzSHBId01TWXc2T2FrV2FnTC1tdXpSQ3VzZy1PSmZRemhQUFdHOWprdllaTk9ETloydnZWd1poTGlOYXJTZnlJd254M3IzbkhCSzlIUmJwWkRxajN0Q01COTBTa1pHNlJXSjZ0a192TjFNMWd3OFlZUVpfVGFLMmVsV1FZVl8yTDFTUEYxS2lUNUtiX0FySmtxUjQ5VTR6SzlIcjN6cm1SMEV6RzVlQ3NUR1k?oc=5",
-      "summary": "Sources say Manchester United target Darwin Nunez for signing.",
-      "date": "2026-12-23"
-    },
-    {
-      "player": "Ivan Toney",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUjRISS0zOGlXT1FjTndOZ0dCMlkwSl9jN3VHNVV0YUxUZ1BjR3hVOE5zaWJrTG02XzlYa2R0aU5CLS1DdXhvcDE1RFNDS1BCQmt5UWF4ekMwa1BxRElaaW03clNFQnZJb2c2VGdCbU1fcm5Zem9fMFhSbnJrY1l4azYzYVdhNmdKNFQ3aFppV3RMUDRXN2FjZXVzNFFhQU1aUU9OZUktZlVZbGo5MGJyRXkxQVVpSjVXR3AtYTFtdVBMSkFvUWNWLU5FSllac1lhXzhUSGVVaGI1OG9ZOE1idV9sdkdjeDBXeXNz?oc=5",
-      "summary": "Manchester United consider January move for striker Ivan Toney among other targets.",
-      "date": "2026-12-23"
-    },
-    {
-      "player": "Sam Kerr",
-      "from": "Gotham FC",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half year deal, six months after she left.",
-      "date": "2026-12-22"
-    },
-    {
-      "player": "Lauren Davidson",
-      "from": "SK Brann",
-      "photo": null,
-      "to": "Tottenham",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-      "date": "2026-12-22"
-    },
-    {
-      "player": "Amad Diallo",
-      "from": "Man United",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p493250.png",
-      "to": "Premier League rival",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sports Mole",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXp5SmZsck4tbkI0WE5KT05CdG8zOTBIUTk3d2VNQjVkM2dCWlZNNU90cTdzMVg1Y05VVkM0VlEtMmh6RWVxaW9sV19ETTRGazZ5QXlDZEIxaFhyOVFrNHZFWkZVQVZsM25jUGRTZW4ybWM4NE5wRGhTR215RzJNelJ5MVhtbU1yQWVzdFdma3hSWXZOdWsyaG02UERJczV5N0JyenVWcnpiTVo2REZqZ09YeFZPOW9qMG56V1BnX0VCamhZM2pJZ2prRWFiS2FiNzdZS3BuX3lGZEk?oc=5",
-      "summary": "Amad Diallo might move to a Premier League rival, potentially a shock January transfer.",
-      "date": "2026-12-22"
     }
   ]
 }

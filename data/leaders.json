@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T16:51:36.307Z",
+  "updated": "2026-12-26T09:57:50.093Z",
   "week": {
-    "since": "2026-12-18",
+    "since": "2026-12-19",
     "leaders": [
       {
         "name": "Erling Haaland",
@@ -11,11 +11,6 @@
       {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United",
-        "goals": 2
-      },
-      {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
         "goals": 2
       },
       {
@@ -51,6 +46,11 @@
       {
         "name": "Pascal Groß",
         "team": "Brighton Hove",
+        "goals": 1
+      },
+      {
+        "name": "Liam Delap",
+        "team": "Nottingham",
         "goals": 1
       }
     ]

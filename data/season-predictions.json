@@ -2,81 +2,81 @@
   {
     "id": 57,
     "club": "Arsenal FC",
-    "title": 56.2,
-    "championsLeague": 97.6,
-    "europe": 99.5,
+    "title": 55.5,
+    "championsLeague": 97.3,
+    "europe": 99.7,
     "relegation": 0
   },
   {
     "id": 397,
     "club": "Brighton & Hove Albion FC",
-    "title": 34,
-    "championsLeague": 94.9,
-    "europe": 99.2,
+    "title": 34.6,
+    "championsLeague": 95.4,
+    "europe": 99.4,
     "relegation": 0
   },
   {
     "id": 65,
     "club": "Manchester City FC",
-    "title": 5.1,
-    "championsLeague": 63.4,
-    "europe": 87.3,
+    "title": 5.4,
+    "championsLeague": 63,
+    "europe": 86.3,
+    "relegation": 0
+  },
+  {
+    "id": 341,
+    "club": "Leeds United FC",
+    "title": 1.6,
+    "championsLeague": 38.2,
+    "europe": 69.9,
     "relegation": 0
   },
   {
     "id": 402,
     "club": "Brentford FC",
     "title": 1.6,
-    "championsLeague": 41.7,
-    "europe": 72.7,
-    "relegation": 0
-  },
-  {
-    "id": 341,
-    "club": "Leeds United FC",
-    "title": 1.4,
-    "championsLeague": 37.4,
-    "europe": 69.9,
+    "championsLeague": 40.6,
+    "europe": 73,
     "relegation": 0
   },
   {
     "id": 64,
     "club": "Liverpool FC",
-    "title": 1.2,
+    "title": 1.1,
     "championsLeague": 33.9,
-    "europe": 66.4,
+    "europe": 66.2,
     "relegation": 0
   },
   {
     "id": 58,
     "club": "Aston Villa FC",
-    "title": 0.2,
-    "championsLeague": 10.4,
-    "europe": 30.9,
-    "relegation": 0
-  },
-  {
-    "id": 322,
-    "club": "Hull City AFC",
-    "title": 0.2,
-    "championsLeague": 9.1,
-    "europe": 27.8,
+    "title": 0.1,
+    "championsLeague": 10.2,
+    "europe": 31.6,
     "relegation": 0
   },
   {
     "id": 67,
     "club": "Newcastle United FC",
     "title": 0.1,
-    "championsLeague": 7,
-    "europe": 24.3,
+    "championsLeague": 7.7,
+    "europe": 24.5,
+    "relegation": 0
+  },
+  {
+    "id": 322,
+    "club": "Hull City AFC",
+    "title": 0.1,
+    "championsLeague": 8.9,
+    "europe": 27.6,
     "relegation": 0
   },
   {
     "id": 61,
     "club": "Chelsea FC",
     "title": 0,
-    "championsLeague": 2.6,
-    "europe": 11.6,
+    "championsLeague": 3,
+    "europe": 12.1,
     "relegation": 0.1
   },
   {
@@ -85,7 +85,7 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0.3,
-    "relegation": 3.2
+    "relegation": 3.3
   },
   {
     "id": 63,
@@ -93,7 +93,7 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0,
-    "relegation": 28.8
+    "relegation": 28.7
   },
   {
     "id": 66,
@@ -101,7 +101,7 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0,
-    "relegation": 56.7
+    "relegation": 55.9
   },
   {
     "id": 71,
@@ -109,13 +109,13 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0,
-    "relegation": 30
+    "relegation": 30.3
   },
   {
     "id": 73,
     "club": "Tottenham Hotspur FC",
     "title": 0,
-    "championsLeague": 0.3,
+    "championsLeague": 0.2,
     "europe": 1.8,
     "relegation": 0.4
   },
@@ -125,15 +125,15 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0,
-    "relegation": 70.8
+    "relegation": 70.4
   },
   {
     "id": 351,
     "club": "Nottingham Forest FC",
     "title": 0,
-    "championsLeague": 0.1,
-    "europe": 0.5,
-    "relegation": 2.3
+    "championsLeague": 0,
+    "europe": 0.4,
+    "relegation": 2.2
   },
   {
     "id": 354,
@@ -141,15 +141,15 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0,
-    "relegation": 62.2
+    "relegation": 61.8
   },
   {
     "id": 1044,
     "club": "AFC Bournemouth",
     "title": 0,
-    "championsLeague": 1.6,
-    "europe": 7.8,
-    "relegation": 0.1
+    "championsLeague": 1.4,
+    "europe": 7.4,
+    "relegation": 0
   },
   {
     "id": 1076,
@@ -157,6 +157,6 @@
     "title": 0,
     "championsLeague": 0,
     "europe": 0,
-    "relegation": 45.6
+    "relegation": 46.9
   }
 ]
