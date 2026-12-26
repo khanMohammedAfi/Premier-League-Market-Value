@@ -2,6 +2,18 @@
   "updated": "2026-12-26",
   "items": [
     {
+      "player": "Trent Alexander-Arnold",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Bayern Munich",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trent Alexander-Arnold linked with move to Bayern Munich from Liverpool.",
+      "date": "2026-12-26"
+    },
+    {
       "player": "Jean-Philippe Mateta",
       "from": "Crystal Palace",
       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
@@ -38,6 +50,42 @@
       "date": "2026-12-25"
     },
     {
+      "player": "Núñez",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
+      "summary": "Manchester United keen on Núñez ahead of January window.",
+      "date": "2026-12-25"
+    },
+    {
+      "player": "Roberto Fernandez",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sports Mole",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGRiUkhHUThpZFNKU0JGQjE3cGtQNXo3NkRYSms4Ym0yZk9VWjhtOFQ4cFFCZ2pMZHlVMTRhTjdyZTlHeFRxQjlaRjZUOW1DRVdSdGhKNnN1cVNwd19EbmVQaVMwOXFOQnQ5d0FRemF6VFNObjVXSUtiZGh3eFJabm1wODRuTzdvUkNZNV9tSVhWTEpUZTB4U0JCTU1JLWxDYk5ValVPbl9UbmRMVzVWWm5LNnR3M2lteUh5SHhBQzR6VmJ1UDhkcVhBdGxEZFdrS1FnemNWNm42Z0dhRnhCMmJJZVA?oc=5",
+      "summary": "Roberto Fernandez says 'why not' to Premier League switch, linked with Manchester United.",
+      "date": "2026-12-25"
+    },
+    {
+      "player": "Jean-Philippe Mateta",
+      "from": "Crystal Palace",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5",
+      "summary": "Jean-Philippe Mateta very open to joining Manchester United.",
+      "date": "2026-12-25"
+    },
+    {
       "player": "Djeidi Gassama",
       "from": "Rangers",
       "photo": null,
@@ -59,18 +107,6 @@
       "source": "Dave.Sport",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc25XTmVQUG1WZThBVzlmMmNrZW9wWHBFbjE5amVyd0dqektCNHMxMDhPcEN2Z1p1Nzlia3FvZVVFcXdZZy0tVWtBVk5CSkpPS0RQeWhpeWk5RUhVZlJ6UmJSNWxQVEJwNWc4VlR1N1VlUGpOUEpKNXRudU1ldzBSMlNESXJsVjNRR184?oc=5",
       "summary": "Richarlison agrees permanent move to Trabzonspor from Tottenham.",
-      "date": "2026-12-24"
-    },
-    {
-      "player": "Núñez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
-      "summary": "Manchester United keen on Núñez for transfer window.",
       "date": "2026-12-24"
     },
     {
@@ -108,42 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41T05iTk1XeEFMNGswaDFqOVhIcnF4emttOXJ4cHVBc0Q5TlZSVXBXMk5MeHZ2dmtrcW1mWW9sZDBrYlRGUUpJSUo2NUFEWS1tUFVqU1ZTNExKc2MxZ1h4SU1QaTY0aUZqNlh6YnNIX19jRlFCbWl2TQ?oc=5",
       "summary": "Aston Villa keen on Inter’s Curtis Jones as Tielemans replacement.",
       "date": "2026-12-24"
-    },
-    {
-      "player": "Amad",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Sunderland",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
-      "summary": "Sunderland want to sign Amad in the January transfer window.",
-      "date": "2026-12-23"
-    },
-    {
-      "player": "Balogun",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
-      "summary": "Man Utd are interested in Balogun for a transfer.",
-      "date": "2026-12-23"
-    },
-    {
-      "player": "Michael Keane",
-      "from": "Everton",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p106611.png",
-      "to": "Crystal Palace",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-      "summary": "Crystal Palace interested in signing Michael Keane, but Everton not prepared to sell.",
-      "date": "2026-12-23"
     }
   ]
 }

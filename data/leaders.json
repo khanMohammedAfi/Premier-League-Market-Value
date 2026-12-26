@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:57:50.093Z",
+  "updated": "2026-12-26T15:53:57.583Z",
   "week": {
     "since": "2026-12-19",
     "leaders": [
@@ -24,6 +24,11 @@
         "goals": 2
       },
       {
+        "name": "James Maddison",
+        "team": "Tottenham",
+        "goals": 2
+      },
+      {
         "name": "Diego Gómez",
         "team": "Brighton Hove",
         "goals": 2
@@ -39,18 +44,13 @@
         "goals": 2
       },
       {
+        "name": "Nicolas Jackson",
+        "team": "Aston Villa",
+        "goals": 1
+      },
+      {
         "name": "Kai Havertz",
         "team": "Arsenal",
-        "goals": 1
-      },
-      {
-        "name": "Pascal Groß",
-        "team": "Brighton Hove",
-        "goals": 1
-      },
-      {
-        "name": "Liam Delap",
-        "team": "Nottingham",
         "goals": 1
       }
     ]
@@ -74,6 +74,11 @@
         "goals": 5
       },
       {
+        "name": "Nicolas Jackson",
+        "team": "Aston Villa",
+        "goals": 4
+      },
+      {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United",
         "goals": 4
@@ -82,11 +87,6 @@
         "name": "Harvey Barnes",
         "team": "Newcastle",
         "goals": 4
-      },
-      {
-        "name": "Nicolas Jackson",
-        "team": "Aston Villa",
-        "goals": 3
       },
       {
         "name": "Bruno Fernandes",

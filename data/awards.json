@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:57:51.715Z",
+  "updated": "2026-12-26T15:53:59.064Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -20,20 +20,20 @@
   ],
   "managerNominees": [
     {
+      "team": "Aston Villa FC",
+      "played": 6,
+      "won": 4,
+      "points": 14,
+      "manager": null,
+      "crest": "https://crests.football-data.org/58.png"
+    },
+    {
       "team": "Newcastle United FC",
       "played": 5,
       "won": 4,
       "points": 12,
       "manager": null,
       "crest": "https://crests.football-data.org/67.png"
-    },
-    {
-      "team": "Aston Villa FC",
-      "played": 5,
-      "won": 3,
-      "points": 11,
-      "manager": null,
-      "crest": "https://crests.football-data.org/58.png"
     },
     {
       "team": "Hull City AFC",
@@ -45,7 +45,7 @@
     },
     {
       "team": "Leeds United FC",
-      "played": 5,
+      "played": 6,
       "won": 3,
       "points": 10,
       "manager": null,
