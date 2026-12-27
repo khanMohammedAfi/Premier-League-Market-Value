@@ -1,42 +1,49 @@
 {
-  "updated": "2026-12-27T10:16:48.571Z",
-  "lastChange": "2026-12-27T10:16:46.291Z",
-  "summary": "Manchester City moved up to 2nd place after beating Newcastle 2-1 away. Brighton & Hove Albion dropped to 3rd after winning 4-0 away at Fulham. Hull City moved up to 8th after a 1-1 draw with Liverpool at home. Newcastle dropped to 9th following the loss to Manchester City. Erling Haaland scored one goal, bringing his total to 16.",
+  "updated": "2026-12-27T16:38:18.325Z",
+  "lastChange": "2026-12-27T16:38:15.973Z",
+  "summary": "Chelsea climbed two places to 8th after beating Coventry City 3-1 away. Hull City dropped one spot to 9th following a 1-1 home draw with Liverpool, while Newcastle fell to 10th after losing 1-2 at home to Man City. Man United rose to 19th, with Crystal Palace moving down to 20th.",
   "items": [
-    "Man City moved from 3 to 2 (Beat Newcastle 2-1 away)",
-    "Brighton Hove moved from 2 to 3 (Beat Fulham 4-0 away)",
-    "Hull City moved from 9 to 8 (Drew 1-1 with Liverpool at home)",
-    "Newcastle moved from 8 to 9 (Lost 1-2 to Man City at home)",
-    "Erling Haaland scored 1 more (now 16)"
+    "Chelsea moved from 10 to 8 (Beat Coventry City 3-1 away)",
+    "Hull City moved from 8 to 9 (Drew 1-1 with Liverpool at home)",
+    "Newcastle moved from 9 to 10 (Lost 1-2 to Man City at home)",
+    "Man United moved from 20 to 19",
+    "Crystal Palace moved from 19 to 20"
   ],
   "moves": [
     {
-      "club": "Man City",
-      "crest": "https://crests.football-data.org/65.png",
-      "from": 3,
-      "to": 2,
-      "reason": "Beat Newcastle 2-1 away"
-    },
-    {
-      "club": "Brighton Hove",
-      "crest": "https://crests.football-data.org/397.png",
-      "from": 2,
-      "to": 3,
-      "reason": "Beat Fulham 4-0 away"
+      "club": "Chelsea",
+      "crest": "https://crests.football-data.org/61.png",
+      "from": 10,
+      "to": 8,
+      "reason": "Beat Coventry City 3-1 away"
     },
     {
       "club": "Hull City",
       "crest": "https://crests.football-data.org/322.png",
-      "from": 9,
-      "to": 8,
+      "from": 8,
+      "to": 9,
       "reason": "Drew 1-1 with Liverpool at home"
     },
     {
       "club": "Newcastle",
       "crest": "https://crests.football-data.org/67.png",
-      "from": 8,
-      "to": 9,
+      "from": 9,
+      "to": 10,
       "reason": "Lost 1-2 to Man City at home"
+    },
+    {
+      "club": "Man United",
+      "crest": "https://crests.football-data.org/66.png",
+      "from": 20,
+      "to": 19,
+      "reason": null
+    },
+    {
+      "club": "Crystal Palace",
+      "crest": "https://crests.football-data.org/354.png",
+      "from": 19,
+      "to": 20,
+      "reason": null
     }
   ],
   "players": {

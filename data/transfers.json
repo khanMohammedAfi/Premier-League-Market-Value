@@ -2,6 +2,18 @@
   "updated": "2026-12-27",
   "items": [
     {
+      "player": "Marcus Rashford",
+      "from": "Man United",
+      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p176297.png",
+      "to": "Bayern Munich",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Forza Football",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUw2SkJYVmRaQ1dkRTduWlAyTlNIQzhfR1cwMGtZNWZyMHF5TUN3TUxSc2Vkc2VXalVqT0ZaVFNURXRsM1VCaTgxbm5qZHdRY3dyTW9lRDBMWF9Nd21jazhCek45UDM3ZFNTQk82dGdaR0YtSG5YQ2pRZkR4a2pVOENhaV9ZeVRlYTE0VlFtTXRVOE1yUzdYczlVOTFUd01GdXNiOHI3cVhrbllaVkNJb2ZKY09wZGFZUHVGT1VxZVc?oc=5",
+      "summary": "Bayern eye a January move for Marcus Rashford from Manchester United.",
+      "date": "2026-12-27"
+    },
+    {
       "player": "Trent Alexander-Arnold",
       "from": "Unknown club",
       "photo": null,
@@ -94,7 +106,7 @@
       "stage": "agreed",
       "source": "The Mirror",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFvUWdQRFhQTkotVVlZY2lkZGxoZnlZa1RTdVpqZV9yeHpsd1lXTzdhc2R0MWx6NTUzeFhDcFdLOTBIU2RXTnk5Y0xIeW8xODZQNnZBUDN6aXpJQVljQXpWNmtFbTB2Q2gycks2YTJBR1V4eWxEN1Jla2xvZnJOYWdvakJGMG5BY25mTVRJNFdNRG5NQThqcXNDQ2VfVzZTNVdVOHlEONIBrAFBVV95cUxPNTJSRkItcEJnV2p6VHZVbVJFaUJQYzhLaXlCVklwTnFYSGNUMUtwVWwyQ1hsSGdBS2Y3cWxYdUR4TjZtUURGdlItbUsyTG1lTXE2ZWVXQllHWTFObjhMUTN1WDdfUXBlUzhoR0JqcEpiam4zeWN4RXo2UXdobFNKQU1KY1JNZkx4TXozZEx3MVdWS3Y0WGtkS2tOMXREWWpVRzZjMUxDbDNxVEhK?oc=5",
-      "summary": "Manchester United agree to sign Jean-Philippe Mateta in January transfer window.",
+      "summary": "Man Utd have signed off on a transfer for Mateta in January window.",
       "date": "2026-12-25"
     },
     {
@@ -131,18 +143,6 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
       "summary": "Manchester United are interested in Balogun.",
-      "date": "2026-12-24"
-    },
-    {
-      "player": "Folarin Balogun",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
-      "summary": "Man Utd interested in Folarin Balogun in January transfer window.",
       "date": "2026-12-24"
     }
   ]

@@ -85,6 +85,18 @@
   },
   {
     "position": 8,
+    "club": "Chelsea",
+    "crest": "https://crests.football-data.org/61.png",
+    "id": 61,
+    "played": 17,
+    "won": 8,
+    "drawn": 2,
+    "lost": 7,
+    "gd": 3,
+    "points": 26
+  },
+  {
+    "position": 9,
     "club": "Hull City",
     "crest": "https://crests.football-data.org/322.png",
     "id": 322,
@@ -96,7 +108,7 @@
     "points": 25
   },
   {
-    "position": 9,
+    "position": 10,
     "club": "Newcastle",
     "crest": "https://crests.football-data.org/67.png",
     "id": 67,
@@ -106,18 +118,6 @@
     "lost": 6,
     "gd": 3,
     "points": 25
-  },
-  {
-    "position": 10,
-    "club": "Chelsea",
-    "crest": "https://crests.football-data.org/61.png",
-    "id": 61,
-    "played": 16,
-    "won": 7,
-    "drawn": 2,
-    "lost": 7,
-    "gd": 1,
-    "points": 23
   },
   {
     "position": 11,
@@ -148,12 +148,12 @@
     "club": "Nottingham",
     "crest": "https://crests.football-data.org/351.png",
     "id": 351,
-    "played": 16,
+    "played": 17,
     "won": 4,
-    "drawn": 6,
+    "drawn": 7,
     "lost": 6,
     "gd": -4,
-    "points": 18
+    "points": 19
   },
   {
     "position": 14,
@@ -184,11 +184,11 @@
     "club": "Coventry City",
     "crest": "https://crests.football-data.org/1076.png",
     "id": 1076,
-    "played": 16,
+    "played": 17,
     "won": 5,
     "drawn": 1,
-    "lost": 10,
-    "gd": -17,
+    "lost": 11,
+    "gd": -19,
     "points": 16
   },
   {
@@ -217,6 +217,18 @@
   },
   {
     "position": 19,
+    "club": "Man United",
+    "crest": "https://crests.football-data.org/66.png",
+    "id": 66,
+    "played": 17,
+    "won": 2,
+    "drawn": 6,
+    "lost": 9,
+    "gd": -14,
+    "points": 12
+  },
+  {
+    "position": 20,
     "club": "Crystal Palace",
     "crest": "https://crests.football-data.org/354.png",
     "id": 354,
@@ -226,17 +238,5 @@
     "lost": 10,
     "gd": -16,
     "points": 12
-  },
-  {
-    "position": 20,
-    "club": "Man United",
-    "crest": "https://crests.football-data.org/66.png",
-    "id": 66,
-    "played": 16,
-    "won": 2,
-    "drawn": 5,
-    "lost": 9,
-    "gd": -14,
-    "points": 11
   }
 ]

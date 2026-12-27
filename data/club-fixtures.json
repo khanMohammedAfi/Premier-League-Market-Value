@@ -2172,7 +2172,7 @@
   },
   {
     "date": "2026-12-27T14:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeId": 1076,
     "home": "Coventry City",
@@ -2180,12 +2180,12 @@
     "awayId": 61,
     "away": "Chelsea",
     "awayCrest": "https://crests.football-data.org/61.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 3
   },
   {
     "date": "2026-12-27T16:30:00Z",
-    "status": "TIMED",
+    "status": "IN_PLAY",
     "matchday": 17,
     "homeId": 66,
     "home": "Man United",
@@ -2193,8 +2193,8 @@
     "awayId": 351,
     "away": "Nottingham",
     "awayCrest": "https://crests.football-data.org/351.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-27T19:00:00Z",
