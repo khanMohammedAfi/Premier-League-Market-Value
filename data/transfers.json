@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "player": "Trent Alexander-Arnold",
@@ -11,6 +11,18 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
       "summary": "Trent Alexander-Arnold linked with move to Bayern Munich from Liverpool.",
+      "date": "2026-12-26"
+    },
+    {
+      "player": "Roberto Fernandez",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Premier League club",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IVFQzNVFJZnM4MG5YYXRLUGctSlhGTE5tU0tYd25Sa1lwNGpWVkhhTEpjMlhuWEROT2lpcjBRbloxTlJNdjIteXA1cmRRby1kM3B0d1QzSk1OS2pVTTl1SWFOZnVSYWFKakZLZU41RnJVZw?oc=5",
+      "summary": "Roberto Fernandez open to Premier League move after scoring 10 goals.",
       "date": "2026-12-26"
     },
     {
@@ -79,10 +91,10 @@
       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
       "to": "Manchester United",
       "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbFpLc1ZyOEZqZGJsQjF4RjdqaUF6UUl5b2w5Zkh5SHdtVERjRFpib3dsY1NLNHdLajh5UHVacEgwcjhqWUctbnM1N0FvZ2lMc2VzQkNmT0pKSDRnS25mYkROU1EzaWZXM0dmZU5jc2VFZGZINVdvbkNjazlBWVk1cXFRVGRNSFpVSGFpeUJVZXZiLUc2NVoyRzBTMkN6WXJPb0JXN0xtZXBFZzdMMXF0S3pkTzFsbUkwakVjSmlxXzBLTVBGSFBpOVlQdEtoRDgtbk1ZanRXR0lEUDV4RmNsNVQ2R0xjUmI1MXJwYnRhSkI0ZVREX3JteHJhdVczaU54S2VLTXZSQnhZM01oRlpuTFFPcEZxb3BBVVJkeUV0TEgwb2NkX3JOVktETXNCdw?oc=5",
-      "summary": "Jean-Philippe Mateta very open to joining Manchester United.",
+      "stage": "agreed",
+      "source": "The Mirror",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFvUWdQRFhQTkotVVlZY2lkZGxoZnlZa1RTdVpqZV9yeHpsd1lXTzdhc2R0MWx6NTUzeFhDcFdLOTBIU2RXTnk5Y0xIeW8xODZQNnZBUDN6aXpJQVljQXpWNmtFbTB2Q2gycks2YTJBR1V4eWxEN1Jla2xvZnJOYWdvakJGMG5BY25mTVRJNFdNRG5NQThqcXNDQ2VfVzZTNVdVOHlEONIBrAFBVV95cUxPNTJSRkItcEJnV2p6VHZVbVJFaUJQYzhLaXlCVklwTnFYSGNUMUtwVWwyQ1hsSGdBS2Y3cWxYdUR4TjZtUURGdlItbUsyTG1lTXE2ZWVXQllHWTFObjhMUTN1WDdfUXBlUzhoR0JqcEpiam4zeWN4RXo2UXdobFNKQU1KY1JNZkx4TXozZEx3MVdWS3Y0WGtkS2tOMXREWWpVRzZjMUxDbDNxVEhK?oc=5",
+      "summary": "Manchester United agree to sign Jean-Philippe Mateta in January transfer window.",
       "date": "2026-12-25"
     },
     {
@@ -131,18 +143,6 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQjFGMTdqM3RvcWQtOHhGVW5yTWJOY1VGZ2NjeHBRdGhkckZGOWtOZTFBVkE4Nm9nZGloWlR6dVphX2dwZkdHOUpxcUZ4dmtIekw0WklTVEhraFBNdUFPT0RaTmJFM29wLUhKOE1LWTBYOWtMZnIwYWJvTWN4T3lPcmcxVUducWRxYnZFLVBMVHh0VFVldXQxaDVlajJQb2pRbkIzRTROc1pjVVZTbTllVUlubUNsWGRzTlBfUjdBZWtrbUdHbUk2b0FB?oc=5",
       "summary": "Man Utd interested in Folarin Balogun in January transfer window.",
-      "date": "2026-12-24"
-    },
-    {
-      "player": "Curtis Jones",
-      "from": "Inter",
-      "photo": null,
-      "to": "Aston Villa",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Dave.Sport",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41T05iTk1XeEFMNGswaDFqOVhIcnF4emttOXJ4cHVBc0Q5TlZSVXBXMk5MeHZ2dmtrcW1mWW9sZDBrYlRGUUpJSUo2NUFEWS1tUFVqU1ZTNExKc2MxZ1h4SU1QaTY0aUZqNlh6YnNIX19jRlFCbWl2TQ?oc=5",
-      "summary": "Aston Villa keen on Inter’s Curtis Jones as Tielemans replacement.",
       "date": "2026-12-24"
     }
   ]

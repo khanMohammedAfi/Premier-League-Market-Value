@@ -13,6 +13,18 @@
   },
   {
     "position": 2,
+    "club": "Man City",
+    "crest": "https://crests.football-data.org/65.png",
+    "id": 65,
+    "played": 17,
+    "won": 10,
+    "drawn": 4,
+    "lost": 3,
+    "gd": 12,
+    "points": 34
+  },
+  {
+    "position": 3,
     "club": "Brighton Hove",
     "crest": "https://crests.football-data.org/397.png",
     "id": 397,
@@ -20,32 +32,20 @@
     "won": 10,
     "drawn": 3,
     "lost": 4,
-    "gd": 22,
+    "gd": 25,
     "points": 33
-  },
-  {
-    "position": 3,
-    "club": "Man City",
-    "crest": "https://crests.football-data.org/65.png",
-    "id": 65,
-    "played": 16,
-    "won": 9,
-    "drawn": 4,
-    "lost": 3,
-    "gd": 11,
-    "points": 31
   },
   {
     "position": 4,
     "club": "Liverpool",
     "crest": "https://crests.football-data.org/64.png",
     "id": 64,
-    "played": 16,
+    "played": 17,
     "won": 8,
-    "drawn": 5,
+    "drawn": 6,
     "lost": 3,
     "gd": 7,
-    "points": 29
+    "points": 30
   },
   {
     "position": 5,
@@ -85,27 +85,27 @@
   },
   {
     "position": 8,
-    "club": "Newcastle",
-    "crest": "https://crests.football-data.org/67.png",
-    "id": 67,
-    "played": 16,
-    "won": 7,
-    "drawn": 4,
-    "lost": 5,
-    "gd": 4,
+    "club": "Hull City",
+    "crest": "https://crests.football-data.org/322.png",
+    "id": 322,
+    "played": 17,
+    "won": 6,
+    "drawn": 7,
+    "lost": 4,
+    "gd": 6,
     "points": 25
   },
   {
     "position": 9,
-    "club": "Hull City",
-    "crest": "https://crests.football-data.org/322.png",
-    "id": 322,
-    "played": 16,
-    "won": 6,
-    "drawn": 6,
-    "lost": 4,
-    "gd": 6,
-    "points": 24
+    "club": "Newcastle",
+    "crest": "https://crests.football-data.org/67.png",
+    "id": 67,
+    "played": 17,
+    "won": 7,
+    "drawn": 4,
+    "lost": 6,
+    "gd": 3,
+    "points": 25
   },
   {
     "position": 10,
@@ -164,7 +164,7 @@
     "won": 4,
     "drawn": 6,
     "lost": 7,
-    "gd": -6,
+    "gd": -7,
     "points": 18
   },
   {
@@ -176,7 +176,7 @@
     "won": 4,
     "drawn": 5,
     "lost": 8,
-    "gd": -10,
+    "gd": -9,
     "points": 17
   },
   {
@@ -200,7 +200,7 @@
     "won": 2,
     "drawn": 7,
     "lost": 8,
-    "gd": -9,
+    "gd": -12,
     "points": 13
   },
   {

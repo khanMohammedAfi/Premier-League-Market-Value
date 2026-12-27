@@ -1,18 +1,8 @@
 {
-  "updated": "2026-12-26T15:53:57.583Z",
+  "updated": "2026-12-27T10:16:27.927Z",
   "week": {
-    "since": "2026-12-19",
+    "since": "2026-12-20",
     "leaders": [
-      {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 2
-      },
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United",
-        "goals": 2
-      },
       {
         "name": "Alysson",
         "team": "Aston Villa",
@@ -24,24 +14,14 @@
         "goals": 2
       },
       {
-        "name": "James Maddison",
-        "team": "Tottenham",
-        "goals": 2
-      },
-      {
-        "name": "Diego Gómez",
+        "name": "Jack Hinshelwood",
         "team": "Brighton Hove",
         "goals": 2
       },
       {
-        "name": "Cody Gakpo",
-        "team": "Liverpool",
-        "goals": 2
-      },
-      {
-        "name": "Darío Osorio",
-        "team": "Crystal Palace",
-        "goals": 2
+        "name": "Erling Haaland",
+        "team": "Man City",
+        "goals": 1
       },
       {
         "name": "Nicolas Jackson",
@@ -52,6 +32,26 @@
         "name": "Kai Havertz",
         "team": "Arsenal",
         "goals": 1
+      },
+      {
+        "name": "Pascal Groß",
+        "team": "Brighton Hove",
+        "goals": 1
+      },
+      {
+        "name": "Charalampos Kostoulas",
+        "team": "Brighton Hove",
+        "goals": 1
+      },
+      {
+        "name": "James Maddison",
+        "team": "Tottenham",
+        "goals": 1
+      },
+      {
+        "name": "Yasin Ayari",
+        "team": "Brighton Hove",
+        "goals": 1
       }
     ]
   },
@@ -61,7 +61,7 @@
       {
         "name": "Erling Haaland",
         "team": "Man City",
-        "goals": 5
+        "goals": 6
       },
       {
         "name": "Alysson",
