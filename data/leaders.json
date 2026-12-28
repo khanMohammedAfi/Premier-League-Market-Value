@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T16:37:57.878Z",
+  "updated": "2026-12-28T11:28:41.361Z",
   "week": {
-    "since": "2026-12-20",
+    "since": "2026-12-21",
     "leaders": [
       {
         "name": "João Pedro",
@@ -11,11 +11,6 @@
       {
         "name": "Alysson",
         "team": "Aston Villa",
-        "goals": 2
-      },
-      {
-        "name": "Bruno Fernandes",
-        "team": "Man United",
         "goals": 2
       },
       {
@@ -39,11 +34,6 @@
         "goals": 1
       },
       {
-        "name": "Pascal Groß",
-        "team": "Brighton Hove",
-        "goals": 1
-      },
-      {
         "name": "Charalampos Kostoulas",
         "team": "Brighton Hove",
         "goals": 1
@@ -51,6 +41,16 @@
       {
         "name": "James Maddison",
         "team": "Tottenham",
+        "goals": 1
+      },
+      {
+        "name": "Yasin Ayari",
+        "team": "Brighton Hove",
+        "goals": 1
+      },
+      {
+        "name": "Nilson Angulo",
+        "team": "Sunderland",
         "goals": 1
       }
     ]
@@ -94,6 +94,11 @@
         "goals": 3
       },
       {
+        "name": "Kai Havertz",
+        "team": "Arsenal",
+        "goals": 3
+      },
+      {
         "name": "Bruno Fernandes",
         "team": "Man United",
         "goals": 3
@@ -102,11 +107,6 @@
         "name": "Matias Fernandez-Pardo",
         "team": "Newcastle",
         "goals": 3
-      },
-      {
-        "name": "Oliver McBurnie",
-        "team": "Hull City",
-        "goals": 2
       }
     ]
   }

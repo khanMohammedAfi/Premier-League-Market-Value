@@ -4,12 +4,12 @@
     "club": "Arsenal",
     "crest": "https://crests.football-data.org/57.png",
     "id": 57,
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 1,
     "gd": 14,
-    "points": 37
+    "points": 38
   },
   {
     "position": 2,
@@ -150,10 +150,10 @@
     "id": 351,
     "played": 17,
     "won": 4,
-    "drawn": 7,
-    "lost": 6,
-    "gd": -4,
-    "points": 19
+    "drawn": 6,
+    "lost": 7,
+    "gd": -6,
+    "points": 18
   },
   {
     "position": 14,
@@ -193,6 +193,18 @@
   },
   {
     "position": 17,
+    "club": "Man United",
+    "crest": "https://crests.football-data.org/66.png",
+    "id": 66,
+    "played": 17,
+    "won": 3,
+    "drawn": 5,
+    "lost": 9,
+    "gd": -12,
+    "points": 14
+  },
+  {
+    "position": 18,
     "club": "Fulham",
     "crest": "https://crests.football-data.org/63.png",
     "id": 63,
@@ -204,7 +216,19 @@
     "points": 13
   },
   {
-    "position": 18,
+    "position": 19,
+    "club": "Crystal Palace",
+    "crest": "https://crests.football-data.org/354.png",
+    "id": 354,
+    "played": 17,
+    "won": 3,
+    "drawn": 4,
+    "lost": 10,
+    "gd": -16,
+    "points": 13
+  },
+  {
+    "position": 20,
     "club": "Ipswich Town",
     "crest": "https://crests.football-data.org/349.png",
     "id": 349,
@@ -214,29 +238,5 @@
     "lost": 10,
     "gd": -17,
     "points": 13
-  },
-  {
-    "position": 19,
-    "club": "Man United",
-    "crest": "https://crests.football-data.org/66.png",
-    "id": 66,
-    "played": 17,
-    "won": 2,
-    "drawn": 6,
-    "lost": 9,
-    "gd": -14,
-    "points": 12
-  },
-  {
-    "position": 20,
-    "club": "Crystal Palace",
-    "crest": "https://crests.football-data.org/354.png",
-    "id": 354,
-    "played": 16,
-    "won": 3,
-    "drawn": 3,
-    "lost": 10,
-    "gd": -16,
-    "points": 12
   }
 ]

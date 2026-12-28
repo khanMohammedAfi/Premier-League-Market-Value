@@ -2185,7 +2185,7 @@
   },
   {
     "date": "2026-12-27T16:30:00Z",
-    "status": "IN_PLAY",
+    "status": "FINISHED",
     "matchday": 17,
     "homeId": 66,
     "home": "Man United",
@@ -2193,12 +2193,12 @@
     "awayId": 351,
     "away": "Nottingham",
     "awayCrest": "https://crests.football-data.org/351.png",
-    "homeGoals": 0,
+    "homeGoals": 2,
     "awayGoals": 0
   },
   {
     "date": "2026-12-27T19:00:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 17,
     "homeId": 354,
     "home": "Crystal Palace",
@@ -2206,8 +2206,8 @@
     "awayId": 57,
     "away": "Arsenal",
     "awayCrest": "https://crests.football-data.org/57.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-29T19:30:00Z",

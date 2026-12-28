@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-27T19:00:00Z",
-    "matchday": 17,
-    "home": "Crystal Palace",
-    "homeCrest": "https://crests.football-data.org/354.png",
-    "away": "Arsenal",
-    "awayCrest": "https://crests.football-data.org/57.png"
-  },
-  {
     "date": "2026-12-29T19:30:00Z",
     "matchday": 18,
     "home": "Hull City",
@@ -78,5 +70,13 @@
     "homeCrest": "https://crests.football-data.org/58.png",
     "away": "Liverpool",
     "awayCrest": "https://crests.football-data.org/64.png"
+  },
+  {
+    "date": "2026-12-30T20:15:00Z",
+    "matchday": 18,
+    "home": "Ipswich Town",
+    "homeCrest": "https://crests.football-data.org/349.png",
+    "away": "Chelsea",
+    "awayCrest": "https://crests.football-data.org/61.png"
   }
 ]

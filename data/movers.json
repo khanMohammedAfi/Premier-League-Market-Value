@@ -1,49 +1,41 @@
 {
-  "updated": "2026-12-27T16:38:18.325Z",
-  "lastChange": "2026-12-27T16:38:15.973Z",
-  "summary": "Chelsea climbed two places to 8th after beating Coventry City 3-1 away. Hull City dropped one spot to 9th following a 1-1 home draw with Liverpool, while Newcastle fell to 10th after losing 1-2 at home to Man City. Man United rose to 19th, with Crystal Palace moving down to 20th.",
+  "updated": "2026-12-28T11:29:23.466Z",
+  "lastChange": "2026-12-28T11:29:20.821Z",
+  "summary": "Manchester United climbed from 19th to 17th after a 2-0 home win against Nottingham. Fulham dropped from 17th to 18th following a 0-4 home defeat to Brighton Hove. Crystal Palace moved up from 20th to 19th with a 1-1 home draw against Arsenal. Ipswich Town slipped from 18th to 20th after a 0-0 home draw with Brentford.",
   "items": [
-    "Chelsea moved from 10 to 8 (Beat Coventry City 3-1 away)",
-    "Hull City moved from 8 to 9 (Drew 1-1 with Liverpool at home)",
-    "Newcastle moved from 9 to 10 (Lost 1-2 to Man City at home)",
-    "Man United moved from 20 to 19",
-    "Crystal Palace moved from 19 to 20"
+    "Man United moved from 19 to 17 (Beat Nottingham 2-0 at home)",
+    "Fulham moved from 17 to 18 (Lost 0-4 to Brighton Hove at home)",
+    "Crystal Palace moved from 20 to 19 (Drew 1-1 with Arsenal at home)",
+    "Ipswich Town moved from 18 to 20 (Drew 0-0 with Brentford at home)"
   ],
   "moves": [
     {
-      "club": "Chelsea",
-      "crest": "https://crests.football-data.org/61.png",
-      "from": 10,
-      "to": 8,
-      "reason": "Beat Coventry City 3-1 away"
-    },
-    {
-      "club": "Hull City",
-      "crest": "https://crests.football-data.org/322.png",
-      "from": 8,
-      "to": 9,
-      "reason": "Drew 1-1 with Liverpool at home"
-    },
-    {
-      "club": "Newcastle",
-      "crest": "https://crests.football-data.org/67.png",
-      "from": 9,
-      "to": 10,
-      "reason": "Lost 1-2 to Man City at home"
-    },
-    {
       "club": "Man United",
       "crest": "https://crests.football-data.org/66.png",
-      "from": 20,
-      "to": 19,
-      "reason": null
+      "from": 19,
+      "to": 17,
+      "reason": "Beat Nottingham 2-0 at home"
+    },
+    {
+      "club": "Fulham",
+      "crest": "https://crests.football-data.org/63.png",
+      "from": 17,
+      "to": 18,
+      "reason": "Lost 0-4 to Brighton Hove at home"
     },
     {
       "club": "Crystal Palace",
       "crest": "https://crests.football-data.org/354.png",
-      "from": 19,
+      "from": 20,
+      "to": 19,
+      "reason": "Drew 1-1 with Arsenal at home"
+    },
+    {
+      "club": "Ipswich Town",
+      "crest": "https://crests.football-data.org/349.png",
+      "from": 18,
       "to": 20,
-      "reason": null
+      "reason": "Drew 0-0 with Brentford at home"
     }
   ],
   "players": {
