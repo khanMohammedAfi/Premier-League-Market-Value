@@ -2,6 +2,30 @@
   "updated": "2026-12-28",
   "items": [
     {
+      "player": "Alvaro Carreras",
+      "from": "Real Madrid",
+      "photo": null,
+      "to": "Chelsea",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea and Liverpool are interested in Real Madrid left-back Alvaro Carreras.",
+      "date": "2026-12-28"
+    },
+    {
+      "player": "Alvaro Carreras",
+      "from": "Real Madrid",
+      "photo": null,
+      "to": "Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea and Liverpool are interested in Real Madrid left-back Alvaro Carreras.",
+      "date": "2026-12-28"
+    },
+    {
       "player": "Marcus Rashford",
       "from": "Man United",
       "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p176297.png",
@@ -22,7 +46,7 @@
       "stage": "agreed",
       "source": "Premier League",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTlplY2RkWWlzRll3UUd5Q09SYURRQlpMRTRndWNoUDNteWR2NGNwNDJnd25fRG4zY1NpTFRaUTdDdFZ5QkVDZDFhMUd5MVVyaGpHcXhsUVEtOTgxdFJPa2pPdXY0RzJ5aDBQcl9OQVlWUkdvc2tqRHRQX21RYXFkYjg5UzZaTjhxWE0wYWt5VTRXaWpTLUxwU3dEWHg?oc=5",
-      "summary": "Araujo joins CF Monterrey on loan from Bournemouth.",
+      "summary": "Araujo has joined CF Monterrey on loan from Bournemouth.",
       "date": "2026-12-27"
     },
     {
@@ -120,30 +144,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFvUWdQRFhQTkotVVlZY2lkZGxoZnlZa1RTdVpqZV9yeHpsd1lXTzdhc2R0MWx6NTUzeFhDcFdLOTBIU2RXTnk5Y0xIeW8xODZQNnZBUDN6aXpJQVljQXpWNmtFbTB2Q2gycks2YTJBR1V4eWxEN1Jla2xvZnJOYWdvakJGMG5BY25mTVRJNFdNRG5NQThqcXNDQ2VfVzZTNVdVOHlEONIBrAFBVV95cUxPNTJSRkItcEJnV2p6VHZVbVJFaUJQYzhLaXlCVklwTnFYSGNUMUtwVWwyQ1hsSGdBS2Y3cWxYdUR4TjZtUURGdlItbUsyTG1lTXE2ZWVXQllHWTFObjhMUTN1WDdfUXBlUzhoR0JqcEpiam4zeWN4RXo2UXdobFNKQU1KY1JNZkx4TXozZEx3MVdWS3Y0WGtkS2tOMXREWWpVRzZjMUxDbDNxVEhK?oc=5",
       "summary": "Man Utd have signed off on a transfer for Mateta in January window.",
       "date": "2026-12-25"
-    },
-    {
-      "player": "Djeidi Gassama",
-      "from": "Rangers",
-      "photo": null,
-      "to": "Rangers",
-      "type": "contract",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djeidi Gassama extends his contract with Rangers until summer 2030.",
-      "date": "2026-12-24"
-    },
-    {
-      "player": "Richarlison",
-      "from": "Tottenham",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p212319.png",
-      "to": "Trabzonspor",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "Dave.Sport",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc25XTmVQUG1WZThBVzlmMmNrZW9wWHBFbjE5amVyd0dqektCNHMxMDhPcEN2Z1p1Nzlia3FvZVVFcXdZZy0tVWtBVk5CSkpPS0RQeWhpeWk5RUhVZlJ6UmJSNWxQVEJwNWc4VlR1N1VlUGpOUEpKNXRudU1ldzBSMlNESXJsVjNRR184?oc=5",
-      "summary": "Richarlison agrees permanent move to Trabzonspor from Tottenham.",
-      "date": "2026-12-24"
     }
   ]
 }

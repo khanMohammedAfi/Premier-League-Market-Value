@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:28:43.017Z",
+  "updated": "2026-12-28T20:19:47.755Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -21,9 +21,9 @@
   "managerNominees": [
     {
       "team": "Aston Villa FC",
-      "played": 6,
+      "played": 5,
       "won": 4,
-      "points": 14,
+      "points": 13,
       "manager": null,
       "crest": "https://crests.football-data.org/58.png"
     },
