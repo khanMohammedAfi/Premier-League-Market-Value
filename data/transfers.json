@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "player": "Alfie Dorrington",
+      "from": "Tottenham Hotspur",
+      "photo": null,
+      "to": "Hibernian",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+      "summary": "Hibernian interested in Tottenham centre-back Alfie Dorrington, reportedly poised to leave Tottenham.",
+      "date": "2026-12-29"
+    },
     {
       "player": "Alvaro Carreras",
       "from": "Real Madrid",
@@ -23,6 +35,18 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
       "summary": "Chelsea and Liverpool are interested in Real Madrid left-back Alvaro Carreras.",
+      "date": "2026-12-28"
+    },
+    {
+      "player": "Alvaro Carreras",
+      "from": "Real Madrid",
+      "photo": null,
+      "to": "Chelsea or Liverpool",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras.",
       "date": "2026-12-28"
     },
     {
@@ -119,30 +143,6 @@
       "source": "Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
       "summary": "Manchester United keen on Núñez ahead of January window.",
-      "date": "2026-12-25"
-    },
-    {
-      "player": "Roberto Fernandez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sports Mole",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGRiUkhHUThpZFNKU0JGQjE3cGtQNXo3NkRYSms4Ym0yZk9VWjhtOFQ4cFFCZ2pMZHlVMTRhTjdyZTlHeFRxQjlaRjZUOW1DRVdSdGhKNnN1cVNwd19EbmVQaVMwOXFOQnQ5d0FRemF6VFNObjVXSUtiZGh3eFJabm1wODRuTzdvUkNZNV9tSVhWTEpUZTB4U0JCTU1JLWxDYk5ValVPbl9UbmRMVzVWWm5LNnR3M2lteUh5SHhBQzR6VmJ1UDhkcVhBdGxEZFdrS1FnemNWNm42Z0dhRnhCMmJJZVA?oc=5",
-      "summary": "Roberto Fernandez says 'why not' to Premier League switch, linked with Manchester United.",
-      "date": "2026-12-25"
-    },
-    {
-      "player": "Jean-Philippe Mateta",
-      "from": "Crystal Palace",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "The Mirror",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFvUWdQRFhQTkotVVlZY2lkZGxoZnlZa1RTdVpqZV9yeHpsd1lXTzdhc2R0MWx6NTUzeFhDcFdLOTBIU2RXTnk5Y0xIeW8xODZQNnZBUDN6aXpJQVljQXpWNmtFbTB2Q2gycks2YTJBR1V4eWxEN1Jla2xvZnJOYWdvakJGMG5BY25mTVRJNFdNRG5NQThqcXNDQ2VfVzZTNVdVOHlEONIBrAFBVV95cUxPNTJSRkItcEJnV2p6VHZVbVJFaUJQYzhLaXlCVklwTnFYSGNUMUtwVWwyQ1hsSGdBS2Y3cWxYdUR4TjZtUURGdlItbUsyTG1lTXE2ZWVXQllHWTFObjhMUTN1WDdfUXBlUzhoR0JqcEpiam4zeWN4RXo2UXdobFNKQU1KY1JNZkx4TXozZEx3MVdWS3Y0WGtkS2tOMXREWWpVRzZjMUxDbDNxVEhK?oc=5",
-      "summary": "Man Utd have signed off on a transfer for Mateta in January window.",
       "date": "2026-12-25"
     }
   ]
