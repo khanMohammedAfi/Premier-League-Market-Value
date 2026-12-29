@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:57:51.707Z",
+  "updated": "2026-12-29T17:32:03.899Z",
   "model": {
     "type": "ridge regression on log(market value)",
     "inputs": "age, position, goals per 90, assists per 90, minutes played, club strength",
