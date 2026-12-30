@@ -2211,7 +2211,7 @@
   },
   {
     "date": "2026-12-29T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 18,
     "homeId": 322,
     "home": "Hull City",
@@ -2219,12 +2219,12 @@
     "awayId": 341,
     "away": "Leeds United",
     "awayCrest": "https://crests.football-data.org/341.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 5
   },
   {
     "date": "2026-12-29T19:30:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 18,
     "homeId": 73,
     "home": "Tottenham",
@@ -2232,12 +2232,12 @@
     "awayId": 397,
     "away": "Brighton Hove",
     "awayCrest": "https://crests.football-data.org/397.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 1,
+    "awayGoals": 1
   },
   {
     "date": "2026-12-29T20:15:00Z",
-    "status": "TIMED",
+    "status": "FINISHED",
     "matchday": 18,
     "homeId": 62,
     "home": "Everton",
@@ -2245,8 +2245,8 @@
     "awayId": 65,
     "away": "Man City",
     "awayCrest": "https://crests.football-data.org/65.png",
-    "homeGoals": null,
-    "awayGoals": null
+    "homeGoals": 0,
+    "awayGoals": 0
   },
   {
     "date": "2026-12-30T19:30:00Z",

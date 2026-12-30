@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:31:56.294Z",
+  "updated": "2026-12-30T10:44:36.977Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -8,13 +8,13 @@
       "goals": 6
     },
     {
-      "name": "Alysson",
-      "team": "Aston Villa",
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
       "goals": 5
     },
     {
-      "name": "Jean-Philippe Mateta",
-      "team": "Crystal Palace",
+      "name": "Alysson",
+      "team": "Aston Villa",
       "goals": 5
     }
   ],
@@ -29,17 +29,17 @@
     },
     {
       "team": "Manchester City FC",
-      "played": 5,
+      "played": 6,
       "won": 3,
-      "points": 11,
+      "points": 12,
       "manager": null,
       "crest": "https://crests.football-data.org/65.png"
     },
     {
       "team": "Brighton & Hove Albion FC",
-      "played": 5,
+      "played": 6,
       "won": 3,
-      "points": 11,
+      "points": 12,
       "manager": null,
       "crest": "https://crests.football-data.org/397.png"
     },
@@ -52,12 +52,12 @@
       "crest": "https://crests.football-data.org/61.png"
     },
     {
-      "team": "Newcastle United FC",
-      "played": 5,
+      "team": "Leeds United FC",
+      "played": 6,
       "won": 3,
-      "points": 9,
+      "points": 10,
       "manager": null,
-      "crest": "https://crests.football-data.org/67.png"
+      "crest": "https://crests.football-data.org/341.png"
     }
   ]
 }

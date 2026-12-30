@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "player": "John Stones",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOc1JvUlV3N0RNZ2tNcWc4Uk1jZXJXN0Y5V1Q3UnhFbE1XVDJzVDZ5T1ZpS05reDZQaExqUi05cy1nZ21ydEpzektKeFJZYjJkeEJDM29LZi1qM1JkSnlkbXl6S3RvZWtwTVhjc3NFbllLa3NHbFN4Uk1OTEc2MGxNVWdySmF1V0dmck51VGZzamFqazFmOHJzNHF2d3lnREVJbUxCazNWNXhzVll0bW16RjJxUVVNT1h3NDFkLV9aOWJCWEJ4RDloWks2cWhtTU5oZVB2d2h2NFJQejQ5NVI1d0ZYbW1SeGlsOURIQmVvbF94bjh2T0QtR2w1SElhWFlyTHZlYzBmeEo5c3lFOHAzQw?oc=5",
+      "summary": "Man Utd and Everton interested in bringing John Stones back to England.",
+      "date": "2026-12-30"
+    },
     {
       "player": "Alfie Dorrington",
       "from": "Tottenham Hotspur",
@@ -11,6 +23,54 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
       "summary": "Hibernian linked with Tottenham centre-back Alfie Dorrington, who is poised to leave Tottenham.",
+      "date": "2026-12-29"
+    },
+    {
+      "player": "Stefano Marino",
+      "from": "Paderborn",
+      "photo": null,
+      "to": "Everton",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Dave.Sport",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yWEotMVE4VFJDQ3p6cm9DWjY4SnRkR09fdGJPTTZydjd4aS1EMU5tZ1JXLVEzYjVEYUg2VVpyTk5YbDdvTUtIczZOM0VBQlZEOXhlLUU2UUNNVVVuZk1KSmxwTWx1UQ?oc=5",
+      "summary": "Everton lead Premier League interest in Paderborn striker Stefano Marino.",
+      "date": "2026-12-29"
+    },
+    {
+      "player": "Watkins",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlhiS25zQnpWOU50S2t4eU52V0Fqd0FZaHJUSG9SRFljSnMxendlN3JvVUljMi1QNVNHckJ4VUR1NHRudms5YXl1blRTelRVR0Z0N1F4TlBUaEt1NkVlTmFZMDNHY3dSQld3VHRFenVDZk80WnpYRFdBWkJPRHQ1YVFiaWNNRkZZeGVQQXZVQk5KVnpLWWZWWXU4VHNBTWNUX2VubzhPY0dSTmo5MDFUNGZTcmw1Wmczdmc4NzYxZmh1OHhRaldETVJ2ZGFqdEU?oc=5",
+      "summary": "Man Utd want Watkins.",
+      "date": "2026-12-29"
+    },
+    {
+      "player": "Cherki",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man City",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "TNT Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPM3cyZmFQc1V5OVRMYVVFc2RleXZadlZzaWh2YWhXTlE3MWZ6VEU0VlZkbEM3aWJnNTFnYXhxeEY3cXMxdjVSQzd3UGVIZV9qeWxQWXE5S3k3TGdYU2FjYUE5aTV4OHlaX3ZMbFdrN2FnM2NERTIzS0RNMGN4M2RDbDZhbmwtUWZNNnN4SGRJalEweUhtUk5ZWTVxTVBDZFdtbkdiUjVXczBSRVVRMnpyZnFaOWh2R0JKR3U4NHNRUEx2SGFISFlSNDJzMG5ySTgxZlhFcHRUMDhUaTFiUHFWWTFNSEdGLWZsTV9xcWs1QUxDRXFWOW1JMDFfM2k2Tm1iajNmVGhFOVJ1enlJVS1qRVZBWDU0bTB5bjJWSC1FcV9USnRuLVQyUWJR?oc=5",
+      "summary": "Cherki considering Man City future.",
+      "date": "2026-12-29"
+    },
+    {
+      "player": "Ibrahima Konate",
+      "from": "Liverpool",
+      "photo": null,
+      "to": "Real Madrid",
+      "type": "permanent",
+      "stage": "agreed",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ibrahima Konate aiming to become best centre-back at Real Madrid after Liverpool exit.",
       "date": "2026-12-29"
     },
     {
@@ -84,66 +144,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
       "summary": "Trent Alexander-Arnold linked with move to Bayern Munich from Liverpool.",
       "date": "2026-12-26"
-    },
-    {
-      "player": "Roberto Fernandez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Premier League club",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Dave.Sport",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IVFQzNVFJZnM4MG5YYXRLUGctSlhGTE5tU0tYd25Sa1lwNGpWVkhhTEpjMlhuWEROT2lpcjBRbloxTlJNdjIteXA1cmRRby1kM3B0d1QzSk1OS2pVTTl1SWFOZnVSYWFKakZLZU41RnJVZw?oc=5",
-      "summary": "Roberto Fernandez open to Premier League move after scoring 10 goals.",
-      "date": "2026-12-26"
-    },
-    {
-      "player": "Jean-Philippe Mateta",
-      "from": "Crystal Palace",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p231747.png",
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "The Mirror",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFvUWdQRFhQTkotVVlZY2lkZGxoZnlZa1RTdVpqZV9yeHpsd1lXTzdhc2R0MWx6NTUzeFhDcFdLOTBIU2RXTnk5Y0xIeW8xODZQNnZBUDN6aXpJQVljQXpWNmtFbTB2Q2gycks2YTJBR1V4eWxEN1Jla2xvZnJOYWdvakJGMG5BY25mTVRJNFdNRG5NQThqcXNDQ2VfVzZTNVdVOHlEONIBrAFBVV95cUxPNTJSRkItcEJnV2p6VHZVbVJFaUJQYzhLaXlCVklwTnFYSGNUMUtwVWwyQ1hsSGdBS2Y3cWxYdUR4TjZtUURGdlItbUsyTG1lTXE2ZWVXQllHWTFObjhMUTN1WDdfUXBlUzhoR0JqcEpiam4zeWN4RXo2UXdobFNKQU1KY1JNZkx4TXozZEx3MVdWS3Y0WGtkS2tOMXREWWpVRzZjMUxDbDNxVEhK?oc=5",
-      "summary": "Man Utd sign off on Mateta transfer in January window.",
-      "date": "2026-12-25"
-    },
-    {
-      "player": "Roberto Fernandez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sports Mole",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGRiUkhHUThpZFNKU0JGQjE3cGtQNXo3NkRYSms4Ym0yZk9VWjhtOFQ4cFFCZ2pMZHlVMTRhTjdyZTlHeFRxQjlaRjZUOW1DRVdSdGhKNnN1cVNwd19EbmVQaVMwOXFOQnQ5d0FRemF6VFNObjVXSUtiZGh3eFJabm1wODRuTzdvUkNZNV9tSVhWTEpUZTB4U0JCTU1JLWxDYk5ValVPbl9UbmRMVzVWWm5LNnR3M2lteUh5SHhBQzR6VmJ1UDhkcVhBdGxEZFdrS1FnemNWNm42Z0dhRnhCMmJJZVA?oc=5",
-      "summary": "Roberto Fernandez says 'why not' to Premier League switch involving Man Utd.",
-      "date": "2026-12-25"
-    },
-    {
-      "player": "Núñez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
-      "summary": "Man Utd keen on Núñez transfer in January window.",
-      "date": "2026-12-25"
-    },
-    {
-      "player": "Núñez",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdG9aSVFOQmt0RlBrNEZTczFyN2JlTnliaHQ5VkRDZHRTQ3dCZ19QRWVDS21yVTFTQ09FZkV5YzV6d2dsXzZsSkJPOGdzdjNLZnVBYUhYOTZjY3c5MURETUhnbHZXb0ppMzhHaGpSLTU5UEtSUDZtZkhWenMxNWNzaVJ4US1Ycm9rQUxJaGxsamozczVHcnpLSnU5REotQU1LaThKbjk0bGp6SW5xWC1IMzJzNl85R1ZmY2tnRmV0MlNFVVJHTWc?oc=5",
-      "summary": "Manchester United keen on Núñez ahead of January window.",
-      "date": "2026-12-25"
     }
   ]
 }
