@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:18:15.181Z",
+  "updated": "2026-12-31T10:53:41.571Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
   "playerNominees": [
     {
@@ -8,24 +8,40 @@
       "goals": 6
     },
     {
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
-      "goals": 5
+      "name": "Harvey Barnes",
+      "team": "Newcastle",
+      "goals": 6
     },
     {
-      "name": "Alysson",
-      "team": "Aston Villa",
+      "name": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
       "goals": 5
     }
   ],
   "managerNominees": [
     {
       "team": "Aston Villa FC",
-      "played": 5,
+      "played": 6,
       "won": 4,
       "points": 13,
       "manager": null,
       "crest": "https://crests.football-data.org/58.png"
+    },
+    {
+      "team": "Chelsea FC",
+      "played": 6,
+      "won": 4,
+      "points": 13,
+      "manager": null,
+      "crest": "https://crests.football-data.org/61.png"
+    },
+    {
+      "team": "Arsenal FC",
+      "played": 6,
+      "won": 3,
+      "points": 12,
+      "manager": null,
+      "crest": "https://crests.football-data.org/57.png"
     },
     {
       "team": "Manchester City FC",
@@ -42,22 +58,6 @@
       "points": 12,
       "manager": null,
       "crest": "https://crests.football-data.org/397.png"
-    },
-    {
-      "team": "Chelsea FC",
-      "played": 5,
-      "won": 3,
-      "points": 10,
-      "manager": null,
-      "crest": "https://crests.football-data.org/61.png"
-    },
-    {
-      "team": "Leeds United FC",
-      "played": 6,
-      "won": 3,
-      "points": 10,
-      "manager": null,
-      "crest": "https://crests.football-data.org/341.png"
     }
   ]
 }

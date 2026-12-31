@@ -1,12 +1,17 @@
 {
-  "updated": "2026-12-30T17:18:13.848Z",
+  "updated": "2026-12-31T10:53:39.974Z",
   "week": {
-    "since": "2026-12-23",
+    "since": "2026-12-24",
     "leaders": [
       {
         "name": "João Pedro",
         "team": "Chelsea",
-        "goals": 3
+        "goals": 4
+      },
+      {
+        "name": "Harvey Barnes",
+        "team": "Newcastle",
+        "goals": 2
       },
       {
         "name": "Charalampos Kostoulas",
@@ -24,6 +29,21 @@
         "goals": 2
       },
       {
+        "name": "Alexis Mac Allister",
+        "team": "Liverpool",
+        "goals": 2
+      },
+      {
+        "name": "Moisés Caicedo",
+        "team": "Chelsea",
+        "goals": 2
+      },
+      {
+        "name": "Marcus Rashford",
+        "team": "Man United",
+        "goals": 2
+      },
+      {
         "name": "Erling Haaland",
         "team": "Man City",
         "goals": 1
@@ -31,26 +51,6 @@
       {
         "name": "Dominic Calvert-Lewin",
         "team": "Leeds United",
-        "goals": 1
-      },
-      {
-        "name": "Nicolas Jackson",
-        "team": "Aston Villa",
-        "goals": 1
-      },
-      {
-        "name": "Kai Havertz",
-        "team": "Arsenal",
-        "goals": 1
-      },
-      {
-        "name": "James Maddison",
-        "team": "Tottenham",
-        "goals": 1
-      },
-      {
-        "name": "Yasin Ayari",
-        "team": "Brighton Hove",
         "goals": 1
       }
     ]
@@ -61,6 +61,11 @@
       {
         "name": "Erling Haaland",
         "team": "Man City",
+        "goals": 6
+      },
+      {
+        "name": "Harvey Barnes",
+        "team": "Newcastle",
         "goals": 6
       },
       {
@@ -84,14 +89,14 @@
         "goals": 4
       },
       {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
+        "name": "João Pedro",
+        "team": "Chelsea",
         "goals": 4
       },
       {
-        "name": "João Pedro",
-        "team": "Chelsea",
-        "goals": 3
+        "name": "Bruno Fernandes",
+        "team": "Man United",
+        "goals": 4
       },
       {
         "name": "Kai Havertz",
@@ -99,13 +104,8 @@
         "goals": 3
       },
       {
-        "name": "Bruno Fernandes",
-        "team": "Man United",
-        "goals": 3
-      },
-      {
-        "name": "Charalampos Kostoulas",
-        "team": "Brighton Hove",
+        "name": "Liam Delap",
+        "team": "Nottingham",
         "goals": 3
       }
     ]

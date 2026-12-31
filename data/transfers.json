@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "player": "John Stones",
@@ -23,6 +23,30 @@
       "source": "Metro.co.uk",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGlVNTBpS1hSZEJrb2gyNDlZWEZ5S1RzNG1qVXJWcUFzb0xQUUdjV25XUmhUR3JGQ242ZUhncDUwREtRMWN5bUdyb29aNmZLRUd2V0RKVjZ6N0FMVjdtbnlkdVpKTXFlMkxrVmxqTGxoSXp1R1g4U2FTMU55MXBCX3JrSmNhS1FZSFU5Ql8tTDc3Tm1JOUtwdGNEWWhhQWt5alpvdmZ0enZGT0w5b1JqQmN6Mk5reEt3ZlIyYdIBwgFBVV95cUxPV2lTUGtXbEVNWHluMmNCNVJ3eTdJX2FzbDBKTlBYMElMRG1NVlZSU1FXVmdPdTRFb3JWZTQ4MEdUSzFON1NoNHU0S2lyVno3UUctclRJODFZcEllMkg2MnNSdEZObjdHWnFCcmt3bTJzeWpoSERrSlRkWE9wTnhLTFlSYUJRS1ZhTkFJbVBtQTdfNk13S0xaTWF0ZldZUnBXdlo0OG1iQVFBVHRnMlo2Y3BsTHRMalo1WXNVd29tRmVsdw?oc=5",
       "summary": "RB Leipzig sets new conditions for Arsenal to sign Antonio Nusa in January transfer window.",
+      "date": "2026-12-30"
+    },
+    {
+      "player": "Igor Matanovic",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester United set to compete with Bayern Munich to sign striker Igor Matanovic.",
+      "date": "2026-12-30"
+    },
+    {
+      "player": "Tomori",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "talkSPORT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42NnNTTEtEZjBHaDhvS0c3YjBrTTc5b1g0TnNpak9sSTdnak93TjhLVVFMcFRydml6NXAxb3BmRzlvMFlKdVJfUlczdVFweDAxbHVZd3IteU1OYVdvRVhSOF9GVUl6dHBEWWpmbW13T25lU0NMVl9pdzZDRnFyZw?oc=5",
+      "summary": "Tomori is linked with a Premier League return amid Manchester United interest.",
       "date": "2026-12-30"
     },
     {
@@ -120,30 +144,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
       "summary": "Chelsea and Liverpool are eyeing Real Madrid left-back Alvaro Carreras.",
       "date": "2026-12-28"
-    },
-    {
-      "player": "Alvaro Carreras",
-      "from": "Real Madrid",
-      "photo": null,
-      "to": "Chelsea or Liverpool",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras.",
-      "date": "2026-12-28"
-    },
-    {
-      "player": "Marcus Rashford",
-      "from": "Man United",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p176297.png",
-      "to": "Bayern Munich",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Forza Football",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUw2SkJYVmRaQ1dkRTduWlAyTlNIQzhfR1cwMGtZNWZyMHF5TUN3TUxSc2Vkc2VXalVqT0ZaVFNURXRsM1VCaTgxbm5qZHdRY3dyTW9lRDBMWF9Nd21jazhCek45UDM3ZFNTQk82dGdaR0YtSG5YQ2pRZkR4a2pVOENhaV9ZeVRlYTE0VlFtTXRVOE1yUzdYczlVOTFUd01GdXNiOHI3cVhrbllaVkNJb2ZKY09wZGFZUHVGT1VxZVc?oc=5",
-      "summary": "Bayern eye a January move for Marcus Rashford from Manchester United.",
-      "date": "2026-12-27"
     }
   ]
 }
