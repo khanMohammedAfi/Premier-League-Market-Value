@@ -1199,11 +1199,11 @@
     "position": "-",
     "age": 18,
     "nationality": "England",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p630811.png",
     "goals": 0,
     "appearances": 1,
     "minutes": 79,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p630811.png"
+    "assists": 0
   },
   {
     "apiId": 3309,
@@ -3982,11 +3982,11 @@
     "position": "-",
     "age": 19,
     "nationality": "England",
+    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p578589.png",
     "goals": 0,
     "appearances": 0,
     "minutes": 0,
-    "assists": 0,
-    "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p578589.png"
+    "assists": 0
   },
   {
     "apiId": 7914,
