@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "player": "Matanović",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnVNZ2JoWjlsV1JwUnFmNlJMc3pGY0VoQXBfYXZkb3lHUm5lWXhZT0FnQktNbDNmcE5FQkpwREh5TFJxU0k0MnZlcC12V2lGdnJWUGRzcFExakgtV29VcmozVzEyeVBtelcteGhWRUEycWJENW1MNTZBaXVybjBFZk1GRzR5NUxmWGd5T0x2R2x3MnQ3TGRsdFhTRDAzOXI0U05xYWdzVXZ4MGpUMG84X3JzeFRYQjJHaEdMNC1NalJBMFd2VnVldnFqdWpJZw?oc=5",
+      "summary": "Manchester United fighting to sign Matanović in January transfer window.",
+      "date": "2027-01-01"
+    },
+    {
+      "player": "Thuram",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Tottenham Hotspur",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnVNZ2JoWjlsV1JwUnFmNlJMc3pGY0VoQXBfYXZkb3lHUm5lWXhZT0FnQktNbDNmcE5FQkpwREh5TFJxU0k0MnZlcC12V2lGdnJWUGRzcFExakgtV29VcmozVzEyeVBtelcteGhWRUEycWJENW1MNTZBaXVybjBFZk1GRzR5NUxmWGd5T0x2R2x3MnQ3TGRsdFhTRDAzOXI0U05xYWdzVXZ4MGpUMG84X3JzeFRYQjJHaEdMNC1NalJBMFd2VnVldnFqdWpJZw?oc=5",
+      "summary": "Tottenham Hotspur shown interest in signing Thuram.",
+      "date": "2027-01-01"
+    },
+    {
+      "player": "Quansah",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVURqZ21kZEM1aUdCNDZjV1lIZDl3TUxUT25uaG0yZ2twck95YXpISlo0TFhXNXlrYVlGOFVMdXNxRkx5dGZBcVRKc0d4WkpEZDhNYm5zSHpWRXRLZWg2V053LTNJNUYxQkJKNXJIZU9wNkFKLVhmeG5Bc0pLeEE0NmRPZXJGSFd1eU9lZGh2TmZOVHJaSGxRNXRTRThTTDVKSHdmN2QxbWlsVUxTRFNXVExodzI2SC1tUDlQUg?oc=5",
+      "summary": "Manchester United linked with potential move for Quansah.",
+      "date": "2027-01-01"
+    },
+    {
+      "player": "Stones",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVURqZ21kZEM1aUdCNDZjV1lIZDl3TUxUT25uaG0yZ2twck95YXpISlo0TFhXNXlrYVlGOFVMdXNxRkx5dGZBcVRKc0d4WkpEZDhNYm5zSHpWRXRLZWg2V053LTNJNUYxQkJKNXJIZU9wNkFKLVhmeG5Bc0pLeEE0NmRPZXJGSFd1eU9lZGh2TmZOVHJaSGxRNXRTRThTTDVKSHdmN2QxbWlsVUxTRFNXVExodzI2SC1tUDlQUg?oc=5",
+      "summary": "Manchester United linked with potential move for Stones.",
+      "date": "2027-01-01"
+    },
     {
       "player": "John Stones",
       "from": "Unknown club",
@@ -22,7 +70,7 @@
       "stage": "agreed",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
-      "summary": "Real Madrid agreed deal to sign 16-year-old JJ Gabriel from Manchester United.",
+      "summary": "JJ Gabriel transfer deal agreed between Real Madrid and Manchester United.",
       "date": "2026-12-31"
     },
     {
@@ -58,7 +106,31 @@
       "stage": "agreed",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Max Dowman signs first professional contract at Arsenal until 2029.",
+      "summary": "Arsenal youth player Max Dowman signed first professional contract until 2029.",
+      "date": "2026-12-31"
+    },
+    {
+      "player": "Roberto Fernández",
+      "from": "Espanyol",
+      "photo": null,
+      "to": "Everton",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHRCWTRBR1RxNmkydm1wR1V0RkJaU1FmdjA2TEtOOW1HXzFoY1VDalNSblFlOXhsc3ZtVVRqc2d1Q1NIZjNST3RmT1NTRTBlenRNemY0b3ZWYW9iSzlTeDdtX053dG1JVkdGTHhjcktiZXRHT3htR2I4cWlOZkZEcnlaYlZsVTdJMlo4YmFsNDNaSkFyaEhtZ2xUREc4RnZmOEllWlZKU2l5bUpZbG9lSWk4dw?oc=5",
+      "summary": "Everton triggered Roberto Fernández's buyout clause at Espanyol, starting talks.",
+      "date": "2026-12-31"
+    },
+    {
+      "player": "John Stones",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Sports Mole",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZk5TWWtweFc4MjRWR2s0V1NpRkVnMWxzckZRajRqaVVDdk9RV3l6TWtDSXR3dDR0Z1JfazZZQTBNc0xLMmFoWDFfQUF6YVUtX3ljWm44TTRGSUNlYW8tZDVzUDRyU1lBeXgxZUNwb2doQVFIbUVRNEtSa1NyTDlxSnhFUm9wUng4N2lnejFvOEY4VzkxTVlyWjBiaUVhbVhXZk96RE9vTzV2NUx5endkWHd2UkZzLUE5dklldUJJMUJHVUYza056T1hsYWczcDA?oc=5",
+      "summary": "Manchester United in competition with four Premier League clubs for John Stones.",
       "date": "2026-12-31"
     },
     {
@@ -71,78 +143,6 @@
       "source": "Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOc1JvUlV3N0RNZ2tNcWc4Uk1jZXJXN0Y5V1Q3UnhFbE1XVDJzVDZ5T1ZpS05reDZQaExqUi05cy1nZ21ydEpzektKeFJZYjJkeEJDM29LZi1qM1JkSnlkbXl6S3RvZWtwTVhjc3NFbllLa3NHbFN4Uk1OTEc2MGxNVWdySmF1V0dmck51VGZzamFqazFmOHJzNHF2d3lnREVJbUxCazNWNXhzVll0bW16RjJxUVVNT1h3NDFkLV9aOWJCWEJ4RDloWks2cWhtTU5oZVB2d2h2NFJQejQ5NVI1d0ZYbW1SeGlsOURIQmVvbF94bjh2T0QtR2w1SElhWFlyTHZlYzBmeEo5c3lFOHAzQw?oc=5",
       "summary": "Man Utd and Everton interested in bringing John Stones back to England amid doubts over Lisandro Martinez.",
-      "date": "2026-12-30"
-    },
-    {
-      "player": "Antonio Nusa",
-      "from": "RB Leipzig",
-      "photo": null,
-      "to": "Arsenal",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Metro.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGlVNTBpS1hSZEJrb2gyNDlZWEZ5S1RzNG1qVXJWcUFzb0xQUUdjV25XUmhUR3JGQ242ZUhncDUwREtRMWN5bUdyb29aNmZLRUd2V0RKVjZ6N0FMVjdtbnlkdVpKTXFlMkxrVmxqTGxoSXp1R1g4U2FTMU55MXBCX3JrSmNhS1FZSFU5Ql8tTDc3Tm1JOUtwdGNEWWhhQWt5alpvdmZ0enZGT0w5b1JqQmN6Mk5reEt3ZlIyYdIBwgFBVV95cUxPV2lTUGtXbEVNWHluMmNCNVJ3eTdJX2FzbDBKTlBYMElMRG1NVlZSU1FXVmdPdTRFb3JWZTQ4MEdUSzFON1NoNHU0S2lyVno3UUctclRJODFZcEllMkg2MnNSdEZObjdHWnFCcmt3bTJzeWpoSERrSlRkWE9wTnhLTFlSYUJRS1ZhTkFJbVBtQTdfNk13S0xaTWF0ZldZUnBXdlo0OG1iQVFBVHRnMlo2Y3BsTHRMalo1WXNVd29tRmVsdw?oc=5",
-      "summary": "RB Leipzig sets new conditions for Arsenal to sign Antonio Nusa in January transfer window.",
-      "date": "2026-12-30"
-    },
-    {
-      "player": "Igor Matanovic",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United set to compete with Bayern Munich to sign striker Igor Matanovic.",
-      "date": "2026-12-30"
-    },
-    {
-      "player": "Tomori",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "talkSPORT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42NnNTTEtEZjBHaDhvS0c3YjBrTTc5b1g0TnNpak9sSTdnak93TjhLVVFMcFRydml6NXAxb3BmRzlvMFlKdVJfUlczdVFweDAxbHVZd3IteU1OYVdvRVhSOF9GVUl6dHBEWWpmbW13T25lU0NMVl9pdzZDRnFyZw?oc=5",
-      "summary": "Tomori is linked with a Premier League return amid Manchester United interest.",
-      "date": "2026-12-30"
-    },
-    {
-      "player": "Dastan Satpayev",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Chelsea",
-      "type": "permanent",
-      "stage": "agreed",
-      "source": "Premier League",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbFNYUG9FMFFkTFp5bHZUd241ZXJyVTloTWJwS3FnNHg5Uzd6Z3VfUWxYTVI2TFBLQzFMRzJXV2JiMGZYeU9aaTAtdTJPUjRhbzlIYnZjWElEc0g0TXpJM2g5YWJDOE1DQkdCUkF2d2JSYUZfejJtb2VaWm1PWXcycVdRb2dDQzdWUFFpM1B6ZHRuWEVJWGZqUTZUSnlfVGpOcFFENE55Q3pvbnBMeFgtdmxVaG5ZeWJSY1pFWkhR?oc=5",
-      "summary": "Dastan Satpayev completes move to Chelsea and then goes out on loan.",
-      "date": "2026-12-30"
-    },
-    {
-      "player": "Igor Matanovic",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
-      "summary": "Man Utd set to compete with Bayern Munich for striker Igor Matanovic.",
-      "date": "2026-12-30"
-    },
-    {
-      "player": "Tomori",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "talkSPORT",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42NnNTTEtEZjBHaDhvS0c3YjBrTTc5b1g0TnNpak9sSTdnak93TjhLVVFMcFRydml6NXAxb3BmRzlvMFlKdVJfUlczdVFweDAxbHVZd3IteU1OYVdvRVhSOF9GVUl6dHBEWWpmbW13T25lU0NMVl9pdzZDRnFyZw?oc=5",
-      "summary": "Tomori linked with Premier League return amid Man United interest.",
       "date": "2026-12-30"
     }
   ]

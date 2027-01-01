@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-31T17:30:34.164Z",
+  "updated": "2027-01-01T11:03:34.293Z",
   "note": "Form-based picks from the last 30 days, not the official awards",
-  "playerNominees": [
-    {
-      "name": "Erling Haaland",
-      "team": "Man City",
-      "goals": 6
-    },
-    {
-      "name": "Harvey Barnes",
-      "team": "Newcastle",
-      "goals": 6
-    },
-    {
-      "name": "Dominic Calvert-Lewin",
-      "team": "Leeds United",
-      "goals": 5
-    }
-  ],
+  "playerNominees": [],
   "managerNominees": [
     {
       "team": "Aston Villa FC",

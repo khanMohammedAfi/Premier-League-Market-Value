@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T17:30:32.211Z",
+  "updated": "2027-01-01T11:03:32.900Z",
   "week": {
-    "since": "2026-12-24",
+    "since": "2026-12-25",
     "leaders": [
       {
         "name": "João Pedro",
@@ -56,58 +56,7 @@
     ]
   },
   "month": {
-    "since": "2026-11-30",
-    "leaders": [
-      {
-        "name": "Erling Haaland",
-        "team": "Man City",
-        "goals": 6
-      },
-      {
-        "name": "Harvey Barnes",
-        "team": "Newcastle",
-        "goals": 6
-      },
-      {
-        "name": "Dominic Calvert-Lewin",
-        "team": "Leeds United",
-        "goals": 5
-      },
-      {
-        "name": "Alysson",
-        "team": "Aston Villa",
-        "goals": 5
-      },
-      {
-        "name": "Jean-Philippe Mateta",
-        "team": "Crystal Palace",
-        "goals": 5
-      },
-      {
-        "name": "Nicolas Jackson",
-        "team": "Aston Villa",
-        "goals": 4
-      },
-      {
-        "name": "João Pedro",
-        "team": "Chelsea",
-        "goals": 4
-      },
-      {
-        "name": "Bruno Fernandes",
-        "team": "Man United",
-        "goals": 4
-      },
-      {
-        "name": "Kai Havertz",
-        "team": "Arsenal",
-        "goals": 3
-      },
-      {
-        "name": "Liam Delap",
-        "team": "Nottingham",
-        "goals": 3
-      }
-    ]
+    "since": "2026-12-31",
+    "leaders": []
   }
 }
