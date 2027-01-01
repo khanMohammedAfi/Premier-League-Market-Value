@@ -34,7 +34,7 @@
       "stage": "interest",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVURqZ21kZEM1aUdCNDZjV1lIZDl3TUxUT25uaG0yZ2twck95YXpISlo0TFhXNXlrYVlGOFVMdXNxRkx5dGZBcVRKc0d4WkpEZDhNYm5zSHpWRXRLZWg2V053LTNJNUYxQkJKNXJIZU9wNkFKLVhmeG5Bc0pLeEE0NmRPZXJGSFd1eU9lZGh2TmZOVHJaSGxRNXRTRThTTDVKSHdmN2QxbWlsVUxTRFNXVExodzI2SC1tUDlQUg?oc=5",
-      "summary": "Manchester United linked with potential move for Quansah.",
+      "summary": "Manchester United linked with a move for Quansah.",
       "date": "2027-01-01"
     },
     {
@@ -46,7 +46,43 @@
       "stage": "interest",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVURqZ21kZEM1aUdCNDZjV1lIZDl3TUxUT25uaG0yZ2twck95YXpISlo0TFhXNXlrYVlGOFVMdXNxRkx5dGZBcVRKc0d4WkpEZDhNYm5zSHpWRXRLZWg2V053LTNJNUYxQkJKNXJIZU9wNkFKLVhmeG5Bc0pLeEE0NmRPZXJGSFd1eU9lZGh2TmZOVHJaSGxRNXRTRThTTDVKSHdmN2QxbWlsVUxTRFNXVExodzI2SC1tUDlQUg?oc=5",
-      "summary": "Manchester United linked with potential move for Stones.",
+      "summary": "Manchester United linked with a move for John Stones.",
+      "date": "2027-01-01"
+    },
+    {
+      "player": "Matanović",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Man Utd",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnVNZ2JoWjlsV1JwUnFmNlJMc3pGY0VoQXBfYXZkb3lHUm5lWXhZT0FnQktNbDNmcE5FQkpwREh5TFJxU0k0MnZlcC12V2lGdnJWUGRzcFExakgtV29VcmozVzEyeVBtelcteGhWRUEycWJENW1MNTZBaXVybjBFZk1GRzR5NUxmWGd5T0x2R2x3MnQ3TGRsdFhTRDAzOXI0U05xYWdzVXZ4MGpUMG84X3JzeFRYQjJHaEdMNC1NalJBMFd2VnVldnFqdWpJZw?oc=5",
+      "summary": "Manchester United fighting for Matanović in January transfer window.",
+      "date": "2027-01-01"
+    },
+    {
+      "player": "Harvey Elliott",
+      "from": "Liverpool",
+      "photo": null,
+      "to": "Premier League club",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "This Is Anfield",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczN6a1BGMVI3dWZHQS1YeUl4SUp5OE0ySFg2NElBLUxuLWFFVnlfYmx4eExwQW5XU2FHYkZjV1Ewd2NpVHY0WFpfQ2lFcjVmODRIYmI0X1VMTXpJRVEyLVdaVklPTWpLVHF0bVFnZ0FLSFZHUElpMldYZm0xNUUtMFFxbW83RUFZQy0yWFVWdkxpZjZVMHFsOG9n?oc=5",
+      "summary": "Harvey Elliott discussing loan termination to join another Premier League club.",
+      "date": "2027-01-01"
+    },
+    {
+      "player": "Thuram",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Spurs",
+      "type": "permanent",
+      "stage": "interest",
+      "source": "Transfermarkt",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnVNZ2JoWjlsV1JwUnFmNlJMc3pGY0VoQXBfYXZkb3lHUm5lWXhZT0FnQktNbDNmcE5FQkpwREh5TFJxU0k0MnZlcC12V2lGdnJWUGRzcFExakgtV29VcmozVzEyeVBtelcteGhWRUEycWJENW1MNTZBaXVybjBFZk1GRzR5NUxmWGd5T0x2R2x3MnQ3TGRsdFhTRDAzOXI0U05xYWdzVXZ4MGpUMG84X3JzeFRYQjJHaEdMNC1NalJBMFd2VnVldnFqdWpJZw?oc=5",
+      "summary": "Tottenham Hotspur eyeing a transfer for Thuram.",
       "date": "2027-01-01"
     },
     {
@@ -58,7 +94,7 @@
       "stage": "interest",
       "source": "Sports Mole",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZk5TWWtweFc4MjRWR2s0V1NpRkVnMWxzckZRajRqaVVDdk9RV3l6TWtDSXR3dDR0Z1JfazZZQTBNc0xLMmFoWDFfQUF6YVUtX3ljWm44TTRGSUNlYW8tZDVzUDRyU1lBeXgxZUNwb2doQVFIbUVRNEtSa1NyTDlxSnhFUm9wUng4N2lnejFvOEY4VzkxTVlyWjBiaUVhbVhXZk96RE9vTzV2NUx5endkWHd2UkZzLUE5dklldUJJMUJHVUYza056T1hsYWczcDA?oc=5",
-      "summary": "Man United and four other Premier League clubs interested in John Stones.",
+      "summary": "Manchester United competing with four Premier League clubs for John Stones.",
       "date": "2026-12-31"
     },
     {
@@ -71,18 +107,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
       "summary": "JJ Gabriel transfer deal agreed between Real Madrid and Manchester United.",
-      "date": "2026-12-31"
-    },
-    {
-      "player": "Matanović",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnVNZ2JoWjlsV1JwUnFmNlJMc3pGY0VoQXBfYXZkb3lHUm5lWXhZT0FnQktNbDNmcE5FQkpwREh5TFJxU0k0MnZlcC12V2lGdnJWUGRzcFExakgtV29VcmozVzEyeVBtelcteGhWRUEycWJENW1MNTZBaXVybjBFZk1GRzR5NUxmWGd5T0x2R2x3MnQ3TGRsdFhTRDAzOXI0U05xYWdzVXZ4MGpUMG84X3JzeFRYQjJHaEdMNC1NalJBMFd2VnVldnFqdWpJZw?oc=5",
-      "summary": "Man Utd competing to sign Matanović.",
       "date": "2026-12-31"
     },
     {
@@ -117,33 +141,9 @@
       "type": "permanent",
       "stage": "talks",
       "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHRCWTRBR1RxNmkydm1wR1V0RkJaU1FmdjA2TEtOOW1HXzFoY1VDalNSblFlOXhsc3ZtVVRqc2d1Q1NIZjNST3RmT1NTRTBlenRNemY0b3ZWYW9iSzlTeDdtX053dG1JVkdGTHhjcktiZXRHT3htR2I4cWlOZkZEcnlaYlZsVTdJMlo4YmFsNDNaSkFyaEhtZ2xUREc4RnZmOEllWlZKU2l5bUpZbG9lSWk4dw?oc=5",
-      "summary": "Everton triggered Roberto Fernández's buyout clause at Espanyol, starting talks.",
+      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "summary": "Everton bid to trigger buyout clause and talk to Espanyol striker Roberto Fernández.",
       "date": "2026-12-31"
-    },
-    {
-      "player": "John Stones",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Manchester United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sports Mole",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZk5TWWtweFc4MjRWR2s0V1NpRkVnMWxzckZRajRqaVVDdk9RV3l6TWtDSXR3dDR0Z1JfazZZQTBNc0xLMmFoWDFfQUF6YVUtX3ljWm44TTRGSUNlYW8tZDVzUDRyU1lBeXgxZUNwb2doQVFIbUVRNEtSa1NyTDlxSnhFUm9wUng4N2lnejFvOEY4VzkxTVlyWjBiaUVhbVhXZk96RE9vTzV2NUx5endkWHd2UkZzLUE5dklldUJJMUJHVUYza056T1hsYWczcDA?oc=5",
-      "summary": "Manchester United in competition with four Premier League clubs for John Stones.",
-      "date": "2026-12-31"
-    },
-    {
-      "player": "John Stones",
-      "from": "Unknown club",
-      "photo": null,
-      "to": "Man Utd",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOc1JvUlV3N0RNZ2tNcWc4Uk1jZXJXN0Y5V1Q3UnhFbE1XVDJzVDZ5T1ZpS05reDZQaExqUi05cy1nZ21ydEpzektKeFJZYjJkeEJDM29LZi1qM1JkSnlkbXl6S3RvZWtwTVhjc3NFbllLa3NHbFN4Uk1OTEc2MGxNVWdySmF1V0dmck51VGZzamFqazFmOHJzNHF2d3lnREVJbUxCazNWNXhzVll0bW16RjJxUVVNT1h3NDFkLV9aOWJCWEJ4RDloWks2cWhtTU5oZVB2d2h2NFJQejQ5NVI1d0ZYbW1SeGlsOURIQmVvbF94bjh2T0QtR2w1SElhWFlyTHZlYzBmeEo5c3lFOHAzQw?oc=5",
-      "summary": "Man Utd and Everton interested in bringing John Stones back to England amid doubts over Lisandro Martinez.",
-      "date": "2026-12-30"
     }
   ]
 }
