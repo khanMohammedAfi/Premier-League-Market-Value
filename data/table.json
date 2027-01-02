@@ -37,6 +37,18 @@
   },
   {
     "position": 4,
+    "club": "Leeds United",
+    "crest": "https://crests.football-data.org/341.png",
+    "id": 341,
+    "played": 19,
+    "won": 9,
+    "drawn": 6,
+    "lost": 4,
+    "gd": 15,
+    "points": 33
+  },
+  {
+    "position": 5,
     "club": "Liverpool",
     "crest": "https://crests.football-data.org/64.png",
     "id": 64,
@@ -46,18 +58,6 @@
     "lost": 3,
     "gd": 10,
     "points": 33
-  },
-  {
-    "position": 5,
-    "club": "Leeds United",
-    "crest": "https://crests.football-data.org/341.png",
-    "id": 341,
-    "played": 18,
-    "won": 8,
-    "drawn": 6,
-    "lost": 4,
-    "gd": 13,
-    "points": 30
   },
   {
     "position": 6,
@@ -160,11 +160,11 @@
     "club": "Everton",
     "crest": "https://crests.football-data.org/62.png",
     "id": 62,
-    "played": 18,
+    "played": 19,
     "won": 4,
     "drawn": 7,
-    "lost": 7,
-    "gd": -7,
+    "lost": 8,
+    "gd": -9,
     "points": 19
   },
   {

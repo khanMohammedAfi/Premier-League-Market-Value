@@ -1,6 +1,30 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "player": "Mohamed Sylla",
+      "from": "Paris FC",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZU9ROXJlQklHRlIyNlEwZ0VHNncwc3Zsa0lWWjQyNWFzZ2pxLWZpLWMzLUhCX0pLenlqem4yYlpVZkR5SEZhSmxUaUVrWF8zbWNfRHBjMjhtQlF5MW9tWDZna0tHU19kSjJuRWI1dVpzTHlVYV9xZUtmeElZcUtLaFRheEpmOGlUeXJuNmpVZWRBeVF1SnB2T2p4Y2Z6WDhHSWE5VFZ1S0Vwdi04SWtVWlVRN2RxTXY5OFZRcm56eXhfT3JpTWUzZjNkOGp5UE9Rby03SzdvTnVmbXZJaTlrbzFB?oc=5",
+      "summary": "Manchester United in talks with Paris FC to sign defender Mohamed Sylla.",
+      "date": "2027-01-02"
+    },
+    {
+      "player": "Obi",
+      "from": "Unknown club",
+      "photo": null,
+      "to": "Manchester United",
+      "type": "loan",
+      "stage": "agreed",
+      "source": "Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkxqYmJqNklEUm1KMjBZWlRDcGdJcGVQLU9JWGR4VUpEQkdLa1BoQXlCb3hKM19hVy01TjR6ZHViazFfS3Y2MkZtVVpPSW9vWWlVZkFwMDNsMF9XTnRNYlFYelBodDZQS2M5ODMtNGh1R3JfMjI4VmdYUFV2YVdPeXhIWHBPOElnUzBN?oc=5",
+      "summary": "Manchester United recall Obi from loan spell.",
+      "date": "2027-01-02"
+    },
     {
       "player": "Matanović",
       "from": "Unknown club",
@@ -86,6 +110,18 @@
       "date": "2027-01-01"
     },
     {
+      "player": "Harvey Elliott",
+      "from": "Liverpool",
+      "photo": null,
+      "to": "Hull City",
+      "type": "permanent",
+      "stage": "talks",
+      "source": "Hull Live",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaC1CakIyajBsYzRRX1EtTGFvVS0tSERqOWlBN0p4dXdlenBnOGRrcUZiODJvY1hwV0hEU3RaOGhtSk5yUWVLRXBZUzItd05Fam9oOEdFQ1h3cGVKLVRIc09fVXNRYlVBOXIzZm5ZcnNNVjJtVkx3WV9KVnhqVHZ2ajByMmZ0M1JMcUJ4Z1BfTzNBdVhtNmF6UUM3Rm5WQmRQ?oc=5",
+      "summary": "Hull City launches transfer bid for Liverpool forward Harvey Elliott as talks underway.",
+      "date": "2027-01-01"
+    },
+    {
       "player": "John Stones",
       "from": "Unknown club",
       "photo": null,
@@ -107,42 +143,6 @@
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
       "summary": "JJ Gabriel transfer deal agreed between Real Madrid and Manchester United.",
-      "date": "2026-12-31"
-    },
-    {
-      "player": "Noussair Mazraoui",
-      "from": "Man United",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p230001.png",
-      "to": "Man United",
-      "type": "permanent",
-      "stage": "interest",
-      "source": "Sports Mole",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSi1MaUJZajBKb2E1OU5VV1F4aWNkQV9sSzc1VmcteFQ5YW9kSWczcXdyeHlPWkVvSFkxc19TZGhIdGE5NmVRcWdTZ0dqcWxpTGx3Yk55VWUxbTBkVUJWOVFld001R0UzVzJUSmlhbmRGczRQdWRHRFE4ZU9TNk1zVVBqbXNsVWF5Wjh1UDZxenpwdU9DUkRuODNOVkt6WnYtU3VvTEhjcWc2RVJUNDhLT0V0bUsyUmYzV3czdGxmXzY3YnBQT3plb1Z1ejhNelhsY0Vpb3Qwd1dPRUpHS3JDbEVxM1lYek4yR3pIN1JJRmRVZDQ?oc=5",
-      "summary": "Man United defender Noussair Mazraoui prefers transfer despite rejecting Turkish Super League offers.",
-      "date": "2026-12-31"
-    },
-    {
-      "player": "Max Dowman",
-      "from": "Arsenal",
-      "photo": "https://resources.premierleague.com/premierleague/photos/players/110x140/p616077.png",
-      "to": "Arsenal",
-      "type": "contract",
-      "stage": "agreed",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Arsenal youth player Max Dowman signed first professional contract until 2029.",
-      "date": "2026-12-31"
-    },
-    {
-      "player": "Roberto Fernández",
-      "from": "Espanyol",
-      "photo": null,
-      "to": "Everton",
-      "type": "permanent",
-      "stage": "talks",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-      "summary": "Everton bid to trigger buyout clause and talk to Espanyol striker Roberto Fernández.",
       "date": "2026-12-31"
     }
   ]
